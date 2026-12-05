@@ -2506,6 +2506,548 @@
 "о → письма"
 ]
 ]
+},
+{
+"id": "ru-a1-5",
+"lv": "A1",
+"o": 5,
+"t": "Grammatika: Qayerda? в Москве, на работе",
+"s": "Telefonda: «Qayerdasan?» — «Uydaman», «Ishdaman», «Bozordaman»",
+"rule": [
+[
+"b",
+"bino, shahar, xona ichida",
+"в … -е",
+"в школе"
+],
+[
+"r",
+"ish, ko'cha, bozor, vokzal",
+"на … -е",
+"на работе"
+],
+[
+"y",
+"oxiri: -а → -е, undosh + е",
+"-е",
+"Москва → в Москве"
+]
+],
+"rnote": "O'zbekchadagi «-da» = в / на + oxiriga -е",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📱",
+"t": "Ты где?"
+},
+"say": "Salom! Telefon jiringladi: «Ты где?» — «Qayerdasan?» Bu ruschada eng ko'p beriladigan savollardan biri. Bugun unga javob berishni o'rganamiz: uydaman, ishdaman, Moskvadaman. O'zbekcha bilan solishtirsak, juda oson."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Moskva[da] · uy[da]",
+"o'zbekcha: -da",
+"b"
+],
+"b": [
+"в Москв[е] · в дом[е]",
+"ruscha: в + -е",
+"r"
+]
+},
+"say": "O'zbekchada joyni bildirish uchun so'z oxiriga «-da» qo'shamiz: Moskvada, uyda. Ruschada «-da» ikki qismga bo'linadi: oldiga в qo'yamiz, oxiriga е qo'shamiz. в Москве — Moskvada. в доме — uyda.",
+"ask": {
+"q": "«Toshkentda» ruschada qanday?",
+"o": [
+"в Ташкенте",
+"в Ташкент",
+"на Ташкенте"
+],
+"ok": "Barakalla! в + Ташкент + е: в Ташкенте.",
+"no": "Oldiga в, oxiriga е: в Ташкенте."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"в Москв[е]",
+"Moskvada (а → е)",
+"b"
+],
+[
+"в школ[е]",
+"maktabda (а → е)",
+"b"
+],
+[
+"в офис[е]",
+"ofisda (+ е)",
+"b"
+]
+]
+},
+"say": "Oxiri qanday o'zgaradi? Agar so'z а bilan tugasa, а o'rniga е keladi: Москва — в Москве, школа — в школе. Agar undosh bilan tugasa, shunchaki е qo'shiladi: офис — в офисе, дом — в доме.",
+"ask": {
+"q": "школа → «maktabda»?",
+"o": [
+"в школе",
+"в школа",
+"в школу"
+],
+"ok": "Zo'r! а o'rniga е: в школе.",
+"no": "школа: а o'rniga е keladi — в школе."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[в] 📦",
+"ichida: bino, shahar, xona",
+"b"
+],
+"b": [
+"[на] 🌳",
+"ochiq joy yoki ish, tadbir",
+"r"
+]
+},
+"say": "Endi в va на farqi. В — ichida: binoda, shaharda, xonada. На — ochiq joyda yoki biror ishda: на улице — ko'chada, на работе — ishda, на рынке — bozorda, на вокзале — vokzalda. Bu so'zlarni на bilan juftlikda yodlang."
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"📦",
+"в",
+"ichida"
+],
+[
+"r",
+"🌳",
+"на",
+"ochiq / ish"
+]
+],
+"fly": [
+"работ[а]",
+"r",
+"ish"
+]
+},
+"say": "Masalan, работа — ish. Ish bino emas, faoliyat. Shuning uchun на: я на работе — men ishdaman. Улица — ko'cha, ochiq joy: на улице. Рынок — bozor: на рынке. Магазин esa bino: в магазине.",
+"ask": {
+"q": "«Men ishdaman» ruschada qanday?",
+"o": [
+"Я на работе.",
+"Я в работе.",
+"Я на работа."
+],
+"ok": "Qoyil! Ish — на, oxiri е: на работе.",
+"no": "Ish uchun doim на: я на работе."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Где Али? — Он [в] школ[е].",
+"Ali qayerda? — U maktabda.",
+"b"
+],
+[
+"Где мама? — Она [на] работ[е].",
+"Onam qayerda? — U ishda.",
+"r"
+]
+]
+},
+"say": "Endi savol-javob. Где? — qayerda? Где Али? Он в школе — u maktabda. Где мама? Она на работе — u ishda. Где ты? Я дома — men uydaman. Дома — maxsus so'z, uni shunday yodlang: uyda.",
+"ask": {
+"q": "Где папа? (bozorda)",
+"o": [
+"Он на рынке.",
+"Он в рынке.",
+"Он на рынок."
+],
+"ok": "Ajoyib! Bozor — на: на рынке.",
+"no": "Bozor ochiq joy — на, oxiri е: на рынке."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: «-da» = в yoki на, oxiriga е. Ichida — в: в школе, в Москве. Ish, ko'cha, bozor — на: на работе, на улице. Uyda — дома. Endi mashq va tezkor quti o'yini!"
+}
+],
+"i": [
+[
+910501,
+"Я в Москве.",
+"Men Moskvadaman.",
+"🏙️",
+"shahar → в, а → е",
+[
+"Я на Москве.",
+"Я в Москва."
+]
+],
+[
+910502,
+"Мама на работе.",
+"Onam ishda.",
+"💼",
+"ish → на, а → е",
+[
+"Мама в работе.",
+"Мама на работа."
+]
+],
+[
+910503,
+"Али в школе.",
+"Ali maktabda.",
+"🏫",
+"bino → в, а → е",
+[
+"Али на школе.",
+"Али в школа."
+]
+],
+[
+910504,
+"Мы на улице.",
+"Biz ko'chadamiz.",
+"🛣️",
+"ko'cha → на",
+[
+"Мы в улице.",
+"Мы на улица."
+]
+],
+[
+910505,
+"Папа на рынке.",
+"Otam bozorda.",
+"🧺",
+"bozor → на, + е",
+[
+"Папа в рынке.",
+"Папа на рынок."
+]
+],
+[
+910506,
+"Лола в магазине.",
+"Lola do'konda.",
+"🏪",
+"bino → в, + е",
+[
+"Лола на магазине.",
+"Лола в магазин."
+]
+],
+[
+910507,
+"Я дома.",
+"Men uydaman.",
+"🏠",
+"uyda = дома",
+[
+"Я в дом.",
+"Я на доме."
+]
+],
+[
+910508,
+"Брат в офисе.",
+"Akam ofisda.",
+"🏢",
+"bino → в, + е",
+[
+"Брат на офисе.",
+"Брат в офис."
+]
+],
+[
+910509,
+"Они на вокзале.",
+"Ular vokzalda.",
+"🚉",
+"vokzal → на, + е",
+[
+"Они в вокзале.",
+"Они на вокзал."
+]
+],
+[
+910510,
+"Где ты? Я в парке.",
+"Qayerdasan? Men bog'daman.",
+"🌳",
+"park → в, + е",
+[
+"Где ты? Я на парке.",
+"Где ты? Я в парк."
+]
+],
+[
+910511,
+"Мы живём в Ташкенте.",
+"Biz Toshkentda yashaymiz.",
+"🌇",
+"shahar → в, + е",
+[
+"Мы живём на Ташкенте.",
+"Мы живём в Ташкент."
+]
+],
+[
+910512,
+"Книга на столе.",
+"Kitob stol ustida.",
+"📕",
+"ustida → на, + е",
+[
+"Книга в столе.",
+"Книга на стол."
+]
+]
+],
+"q": [
+[
+"Я ___ Москве.",
+"в",
+"на",
+"о",
+"shahar → в",
+"Я в Москве.",
+"Men Moskvadaman."
+],
+[
+"Мама ___ работе.",
+"на",
+"в",
+"к",
+"ish → на",
+"Мама на работе.",
+"Onam ishda."
+],
+[
+"Али в ___. (школа)",
+"школе",
+"школа",
+"школу",
+"а → е",
+"Али в школе.",
+"Ali maktabda."
+],
+[
+"Мы ___ улице.",
+"на",
+"в",
+"у",
+"ko'cha → на",
+"Мы на улице.",
+"Biz ko'chadamiz."
+],
+[
+"Папа на ___. (рынок)",
+"рынке",
+"рынок",
+"рынка",
+"undosh + е",
+"Папа на рынке.",
+"Otam bozorda."
+],
+[
+"Лола ___ магазине.",
+"в",
+"на",
+"к",
+"bino → в",
+"Лола в магазине.",
+"Lola do'konda."
+],
+[
+"Я ___. (uyda)",
+"дома",
+"в дом",
+"на доме",
+"uyda = дома",
+"Я дома.",
+"Men uydaman."
+],
+[
+"Они на ___. (вокзал)",
+"вокзале",
+"вокзал",
+"вокзала",
+"undosh + е",
+"Они на вокзале.",
+"Ular vokzalda."
+],
+[
+"Мы живём в ___. (Ташкент)",
+"Ташкенте",
+"Ташкент",
+"Ташкента",
+"undosh + е",
+"Мы живём в Ташкенте.",
+"Biz Toshkentda yashaymiz."
+],
+[
+"Книга ___ столе.",
+"на",
+"в",
+"о",
+"ustida → на",
+"Книга на столе.",
+"Kitob stol ustida."
+]
+],
+"bins": [
+[
+"b",
+"📦",
+"в"
+],
+[
+"r",
+"🌳",
+"на"
+]
+],
+"box": [
+[
+"Москва",
+0,
+"Moskvada",
+"shahar → в Москве"
+],
+[
+"школа",
+0,
+"maktabda",
+"bino → в школе"
+],
+[
+"магазин",
+0,
+"do'konda",
+"bino → в магазине"
+],
+[
+"офис",
+0,
+"ofisda",
+"bino → в офисе"
+],
+[
+"парк",
+0,
+"bog'da",
+"в парке"
+],
+[
+"банк",
+0,
+"bankda",
+"bino → в банке"
+],
+[
+"кафе",
+0,
+"kafeda",
+"bino → в кафе"
+],
+[
+"Ташкент",
+0,
+"Toshkentda",
+"shahar → в Ташкенте"
+],
+[
+"комната",
+0,
+"xonada",
+"xona ichi → в комнате"
+],
+[
+"больница",
+0,
+"kasalxonada",
+"bino → в больнице"
+],
+[
+"работа",
+1,
+"ishda",
+"ish → на работе"
+],
+[
+"улица",
+1,
+"ko'chada",
+"ochiq joy → на улице"
+],
+[
+"рынок",
+1,
+"bozorda",
+"на рынке"
+],
+[
+"вокзал",
+1,
+"vokzalda",
+"на вокзале"
+],
+[
+"остановка",
+1,
+"bekatda",
+"на остановке"
+],
+[
+"урок",
+1,
+"darsda",
+"tadbir → на уроке"
+],
+[
+"концерт",
+1,
+"konsertda",
+"tadbir → на концерте"
+],
+[
+"стол",
+1,
+"stol ustida",
+"ustida → на столе"
+],
+[
+"стадион",
+1,
+"stadionda",
+"на стадионе"
+],
+[
+"почта",
+1,
+"pochtada",
+"на почте"
+]
+]
 }
 ]
 }
