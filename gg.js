@@ -1,0 +1,58 @@
+/* Grammatika o'yinlari (rus). Kalit = mavzu tartibi (gramatika.js dagi indeks).
+   say: tushuntirish kartasi · mc: savol (o[0] to'g'ri) + w (nega) · sort: so'zni qutiga · flash: tez savollar [savol, to'g'ri, xato, xato, nega] · boss: yakuniy tez sinov */
+window.GGAME={
+0:[
+ {t:"say",e:"🧸",h:"Ruscha so'zlarning «jinsi» bor",x:["O'zbekchada **stol** — shunchaki stol.","Ruschada esa har bir so'z 3 guruhdan biriga kiradi:","🔵 **o'g'il** · 🔴 **qiz** · 🟡 **o'rta**","Buni **rod** deyiladi. Topish juda oson: so'zning **oxirgi harfiga** qarash kifoya!"]},
+ {t:"say",e:"🔤",h:"Avval harflar: unli va undosh",x:["Ruschada **10 ta unli** harf bor:","**а о у ы э я ё ю и е**","Qolgan hamma harf — **undosh**:","б в г д ж з к л м н п р с т ф х ц ч ш щ","Farqi: unlini cho'zib aytsa bo'ladi (**aaaa**, **oooo**). Undoshni cho'zib bo'lmaydi (**t**, **k**)."]},
+ {t:"mc",q:"Qaysi harf **unli**?",o:["а","т","к"],w:"**а** ni cho'zib aytsa bo'ladi: aaaa. **т** va **к** — undosh."},
+ {t:"mc",q:"Qaysi harf **undosh**?",o:["л","о","я"],w:"**о** va **я** — unli (10 talikda bor). **л** — undosh."},
+ {t:"mc",q:"**стол** so'zining oxirgi harfi qanday?",o:["л — undosh","о — unli","а — unli"],w:"стол → oxirgi harf **л**. U undosh."},
+ {t:"say",e:"🔵",h:"1-qoida: oxiri undosh → o'g'il",x:["So'z **undosh** bilan tugasa → 🔵 **o'g'il**."],ex:[["стол","stol"],["дом","uy"],["брат","aka / uka"]]},
+ {t:"say",e:"🔴",h:"2-qoida: oxiri -а / -я → qiz",x:["So'z **-а** yoki **-я** bilan tugasa → 🔴 **qiz**."],ex:[["мама","ona"],["книга","kitob"],["неделя","hafta"]]},
+ {t:"say",e:"🟡",h:"3-qoida: oxiri -о / -е → o'rta",x:["So'z **-о** yoki **-е** bilan tugasa → 🟡 **o'rta**."],ex:[["окно","deraza"],["море","dengiz"],["молоко","sut"]]},
+ {t:"sort",h:"So'zni o'z rangiga yuboring!",bins:[["🔵","O'g'il"],["🔴","Qiz"],["🟡","O'rta"]],
+  why:["Oxiri **undosh** → 🔵 o'g'il","Oxiri **-а / -я** → 🔴 qiz","Oxiri **-о / -е** → 🟡 o'rta"],
+  items:[["дом",0,"uy"],["мама",1,"ona"],["окно",2,"deraza"],["брат",0,"aka"],["вода",1,"suv"],["море",2,"dengiz"],["телефон",0,"telefon"],["книга",1,"kitob"],["молоко",2,"sut"],["сестра",1,"opa / singil"],["город",0,"shahar"],["солнце",2,"quyosh"]]},
+ {t:"say",e:"⚠️",h:"Bitta hiyla bor!",x:["**папа** (ota) -а bilan tugaydi… lekin ota — **erkak**!","Shuning uchun u 🔵 **o'g'il**.","Erkak kishilar doim 🔵: **папа** (ota), **дедушка** (bobo), **дядя** (amaki)."]},
+ {t:"mc",q:"**дедушка** (bobo) — qaysi rod?",o:["🔵 o'g'il","🔴 qiz","🟡 o'rta"],w:"Oxiri -а bo'lsa ham, bobo — erkak. Erkaklar doim 🔵."},
+ {t:"say",e:"🔑",h:"Rod nimaga kerak?",x:["«**Mening**» so'zi rodga qarab 3 xil bo'ladi:","🔵 **мой** — o'g'il so'z oldidan","🔴 **моя** — qiz so'z oldidan","🟡 **моё** — o'rta so'z oldidan"],ex:[["мой дом","mening uyim"],["моя мама","mening onam"],["моё окно","mening derazam"]]},
+ {t:"mc",q:"Это ___ книга. (mening kitobim)",o:["моя","мой","моё"],w:"книга → oxiri -а → 🔴 qiz → **моя**"},
+ {t:"mc",q:"Это ___ дом. (mening uyim)",o:["мой","моя","моё"],w:"дом → oxiri undosh → 🔵 o'g'il → **мой**"},
+ {t:"mc",q:"Это ___ море. (mening dengizim)",o:["моё","мой","моя"],w:"море → oxiri -е → 🟡 o'rta → **моё**"},
+ {t:"say",e:"👯",h:"Ko'plik: bitta → ko'p",x:["🔵 va 🔴 so'zlar oxiriga **-ы** oladi:","стол → стол**ы** (stollar)","мама → мам**ы** (onalar) — **-а** tushib qoladi!"],ex:[["столы","stollar"],["мамы","onalar"]]},
+ {t:"mc",q:"**телефон** → ko'pligi?",o:["телефоны","телефона","телефони"],w:"🔵 oxiri undosh → **-ы** qo'shamiz: телефоны"},
+ {t:"say",e:"🚫",h:"Kichik qoida: 7 ta harfdan keyin «ы» yozilmaydi",x:["**г к х ж ш ч щ** dan keyin **ы** emas, **и** yoziladi.","книга → книг**и** (kitoblar)","Chunki «книгы» deb aytish noqulay."],ex:[["книги","kitoblar"],["ручки","ruchkalar"]]},
+ {t:"mc",q:"**книга** → ko'pligi?",o:["книги","книгы","книга"],w:"Oxirida **г** bor → **ы** emas, **и**: книги"},
+ {t:"say",e:"🟡",h:"O'rta so'zlar boshqacha",x:["**-о → -а**: окно → окн**а** (derazalar)","**-е → -я**: море → мор**я** (dengizlar)"],ex:[["окна","derazalar"],["моря","dengizlar"]]},
+ {t:"flash",h:"Ko'pligini toping!",items:[["стол →","столы","столи","стола","🔵 → **-ы**"],["окно →","окна","окны","окни","🟡 -о → **-а**"],["мама →","мамы","мами","мама","🔴 -а → **-ы**"],["книга →","книги","книгы","книга","г dan keyin → **и**"],["море →","моря","моры","мори","🟡 -е → **-я**"]]},
+ {t:"boss"}
+],
+1:[
+ {t:"say",e:"🙋",h:"Olmosh — ism o'rniga so'z",x:["«Ali o'qiyapti. **Ali** uyda. **Ali** charchadi.» — zerikarli!","«Ali o'qiyapti. **U** uyda. **U** charchadi.» — yaxshi!","Mana shu **men, sen, u, biz** — **olmosh**."]},
+ {t:"say",e:"👥",h:"Hammasi 7 ta",x:["Har birini bosib eshiting 👇"],ex:[["я","men"],["ты","sen"],["он","u (erkak)"],["она","u (ayol)"],["мы","biz"],["вы","siz"],["они","ular"]]},
+ {t:"flash",h:"Ruschasini toping!",items:[["men","я","мы","ты"],["biz","мы","вы","они"],["ular","они","она","он"],["sen","ты","я","вы"],["siz","вы","мы","ты"]]},
+ {t:"say",e:"👫",h:"O'zbekchada «u» — ruschada ikkita!",x:["**он** — erkak uchun: aka, ota, bola","**она** — ayol uchun: opa, ona, qiz","O'zbekchada ikkalasi ham shunchaki «u»."],ex:[["Брат дома. Он дома.","Aka uyda. U uyda."],["Мама дома. Она дома.","Ona uyda. U uyda."]]},
+ {t:"mc",q:"Мама работает. ___ работает.",o:["Она","Он","Мы"],w:"мама — ayol → **она**"},
+ {t:"mc",q:"Папа дома. ___ дома.",o:["Он","Она","Они"],w:"папа — erkak → **он**"},
+ {t:"say",e:"🔗",h:"Sirli bog'liqlik: narsalar ham он / она!",x:["Rodni eslaysizmi? 🔵🔴🟡","🔵 стол → **он**","🔴 книга → **она**","🟡 окно → **оно**","Ruschada narsa ham «u (erkak)» yoki «u (ayol)» bo'ladi."],ex:[["Где книга? — Она здесь.","Kitob qani? — U shu yerda."]]},
+ {t:"mc",q:"Где книга? — ___ здесь.",o:["Она","Он","Оно"],w:"книга → oxiri -а → 🔴 → **она**"},
+ {t:"mc",q:"Где стол? — ___ здесь.",o:["Он","Она","Оно"],w:"стол → oxiri undosh → 🔵 → **он**"},
+ {t:"say",e:"🎩",h:"«ты» va «вы» — sen va siz",x:["**ты** — do'st, oila, tengdosh bilan (sen)","**вы** — kattalar, o'qituvchi, notanish bilan (siz)","Adashsangiz, **вы** deng — bu xavfsiz va hurmatli!"]},
+ {t:"mc",q:"O'qituvchingizga qanday murojaat qilasiz?",o:["вы","ты","они"],w:"Kattalarga va o'qituvchiga — **вы** (hurmat)."},
+ {t:"mc",q:"Do'stingizga: «___ дома?» (Sen uydamisan?)",o:["Ты","Вы","Он"],w:"Do'stga — **ты**."},
+ {t:"boss"}
+],
+2:[
+ {t:"say",e:"🏃",h:"Fe'l — harakat so'zi",x:["**o'qimoq**, **ishlamoq**, **bilmoq** — fe'llar.","Ruschada lug'atdagi fe'l doim **-ть** bilan tugaydi:"],ex:[["читать","o'qimoq"],["работать","ishlamoq"],["знать","bilmoq"]]},
+ {t:"mc",q:"Qaysi so'z **fe'l**?",o:["читать","книга","мама"],w:"**-ть** bilan tugaydi va harakatni bildiradi → fe'l."},
+ {t:"say",e:"🔧",h:"Xuddi o'zbekchadagidek!",x:["o'qi**yman**, o'qi**ysan**, o'qi**ydi** — o'zbekchada fe'l dumi o'zgaradi.","Ruschada ham shunday: **-ть** ni olib tashlaymiz → **чита-**","Keyin kimligiga qarab **dum** qo'yamiz."]},
+ {t:"say",e:"📋",h:"Dumlar jadvali",x:["Bosib eshiting 👇"],ex:[["я читаю","men o'qiyman"],["ты читаешь","sen o'qiysan"],["он / она читает","u o'qiydi"],["мы читаем","biz o'qiymiz"],["вы читаете","siz o'qiysiz"],["они читают","ular o'qiydi"]]},
+ {t:"mc",q:"Я ___ книгу. (читать)",o:["читаю","читает","читать"],w:"**я** → dum **-ю**: читаю"},
+ {t:"mc",q:"Она ___ книгу. (читать)",o:["читает","читаю","читают"],w:"**он / она** → dum **-ет**: читает"},
+ {t:"mc",q:"Они ___ . (читать)",o:["читают","читаем","читает"],w:"**они** → dum **-ют**: читают"},
+ {t:"say",e:"🎁",h:"Sovg'a: bu qoida yuzlab fe'lga ishlaydi!",x:["работать → я работа**ю**, ты работа**ешь**","знать → я зна**ю**, мы зна**ем**","делать (qilmoq) → они дела**ют**"]},
+ {t:"flash",h:"To'g'ri dumni tanlang!",items:[["Ты ___ (работать)","работаешь","работаю","работает","ты → **-ешь**"],["Мы ___ (знать)","знаем","знают","знаю","мы → **-ем**"],["Они ___ (делать)","делают","делаем","делает","они → **-ют**"],["Вы ___ (читать)","читаете","читаем","читаешь","вы → **-ете**"],["Я ___ (делать)","делаю","делает","делать","я → **-ю**"]]},
+ {t:"say",e:"🚶",h:"Bitta injiq fe'l: идти (bormoq)",x:["U qoidaga bo'ysunmaydi — shunchaki yodlab oling.","Juda ko'p ishlatiladi!"],ex:[["я иду","men boryapman"],["ты идёшь","sen boryapsan"],["он идёт","u boryapti"],["мы идём","biz boryapmiz"],["они идут","ular boryapti"]]},
+ {t:"mc",q:"Ты ___ домой. (sen uyga ketyapsan)",o:["идёшь","иду","идти"],w:"**ты** → идёшь"},
+ {t:"boss"}
+]};
