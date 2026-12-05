@@ -3627,6 +3627,572 @@
 "иду → куда"
 ]
 ]
+},
+{
+"id": "ru-a1-7",
+"lv": "A1",
+"o": 7,
+"t": "Grammatika: хочу, мне нравится, можно, надо",
+"s": "Kafeda va do'konda: xohishingizni, yoqqan narsani va ruxsatni so'rash",
+"rule": [
+[
+"b",
+"xohlayman",
+"я хочу",
+"я хочу чай"
+],
+[
+"r",
+"menga yoqadi",
+"мне нравится",
+"мне нравится Москва"
+],
+[
+"y",
+"mumkin · mumkin emas",
+"можно · нельзя",
+"можно войти?"
+],
+[
+"y",
+"menga kerak",
+"мне надо",
+"мне надо работать"
+]
+],
+"rnote": "Мне нравится = menga yoqadi: o'zbekcha bilan aynan bir xil tuzilish!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "☕",
+"t": "Ali kafeda"
+},
+"say": "Salom! Ali kafega kirdi. U «Men choy xohlayman», «Menga bu yer yoqadi», «O'tirsam bo'ladimi?» demoqchi. Bugun to'rtta sehrli ibora o'rganamiz. Ular bilan kafeda ham, do'konda ham, ishda ham bemalol gaplasha olasiz."
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"я [хочу] чай",
+"men choy xohlayman",
+"b"
+],
+[
+"я [хочу] спать",
+"uxlagim keladi",
+"b"
+],
+[
+"ты [хочешь] кофе?",
+"kofe xohlaysanmi?",
+"b"
+]
+]
+},
+"say": "Birinchisi: хочу — xohlayman. Я хочу чай — men choy xohlayman. Я хочу спать — uxlagim keladi. Do'stingizdan so'rasangiz: ты хочешь кофе? Bitta sir bor: вода — suv, lekin «suv xohlayman» — я хочу воду. а o'rniga у, xuddi «qayerga» dagidek!",
+"ask": {
+"q": "«Men suv xohlayman» ruschada qanday?",
+"o": [
+"Я хочу воду.",
+"Я хочет воду.",
+"Мне хочу воду."
+],
+"ok": "Barakalla! Я хочу воду, вода → воду.",
+"no": "Men — я хочу; suvni — воду: я хочу воду."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Menga] yoqadi",
+"o'zbekcha",
+"b"
+],
+"b": [
+"[Мне] нравится",
+"ruscha — xuddi shunday!",
+"r"
+]
+},
+"say": "Endi eng qiziq ibora. O'zbekchada «menga yoqadi» deymiz, «men yoqaman» emas. Ruschada ham aynan shunday: мне нравится — menga yoqadi. Мне — menga. Нравится — yoqadi. Мне нравится Москва — menga Moskva yoqadi.",
+"ask": {
+"q": "«Menga Moskva yoqadi»?",
+"o": [
+"Мне нравится Москва.",
+"Я нравится Москва.",
+"Мне нравится Москву."
+],
+"ok": "Zo'r! Xuddi o'zbekchadagidek: мне нравится Москва.",
+"no": "«Menga» — мне: мне нравится Москва. Москва o'zgarmaydi."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[мне] нравится",
+"menga yoqadi",
+"r"
+],
+[
+"[тебе] нравится?",
+"senga yoqadimi?",
+"r"
+],
+[
+"мне [не] нравится",
+"menga yoqmaydi",
+"r"
+]
+]
+},
+"say": "Мне — menga, тебе — senga. Тебе нравится? — senga yoqadimi? Yoqmasa, oldiga не qo'shamiz: мне не нравится — menga yoqmaydi. Oddiy, to'g'rimi?",
+"ask": {
+"q": "«Senga yoqadimi?»",
+"o": [
+"Тебе нравится?",
+"Ты нравится?",
+"Мне нравится?"
+],
+"ok": "Qoyil! Senga — тебе: тебе нравится?",
+"no": "«Senga» — тебе: тебе нравится?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[можно] ✅",
+"mumkin, bo'ladi",
+"b"
+],
+"b": [
+"[нельзя] ⛔",
+"mumkin emas",
+"r"
+]
+},
+"say": "Uchinchisi — ruxsat so'rash. Можно — mumkin. Можно войти? — kirsam bo'ladimi? Можно воду? — suv olsam bo'ladimi? Teskarisi — нельзя: mumkin emas. Здесь нельзя курить — bu yerda chekish mumkin emas.",
+"ask": {
+"q": "«Kirsam bo'ladimi?»",
+"o": [
+"Можно войти?",
+"Нельзя войти?",
+"Хочу войти?"
+],
+"ok": "Ajoyib! Можно войти? Eng muloyim so'rov.",
+"no": "Ruxsat so'rash — можно: можно войти?"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[мне надо] работать",
+"menga ishlash kerak",
+"y"
+],
+[
+"[мне надо] домой",
+"men uyga borishim kerak",
+"y"
+]
+]
+},
+"say": "To'rtinchisi: мне надо — menga kerak. Yana «menga» bilan, o'zbekchadagidek! Мне надо работать — ishlashim kerak. Мне надо домой — uyga borishim kerak.",
+"ask": {
+"q": "«Ishlashim kerak»?",
+"o": [
+"Мне надо работать.",
+"Я надо работать.",
+"Мне нравится работать."
+],
+"ok": "To'ppa-to'g'ri! Мне надо работать.",
+"no": "«Menga kerak» — мне надо: мне надо работать."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: я хочу — xohlayman. Мне нравится — menga yoqadi. Можно — mumkin, нельзя — mumkin emas. Мне надо — menga kerak. Endi mashq va o'yin: o'zbekcha gap tushadi, siz to'g'ri iborani tanlaysiz!"
+}
+],
+"i": [
+[
+910701,
+"Я хочу чай.",
+"Men choy xohlayman.",
+"🍵",
+"xohlayman = я хочу",
+[
+"Мне хочу чай.",
+"Я хочет чай."
+]
+],
+[
+910702,
+"Я хочу воду.",
+"Men suv xohlayman.",
+"💧",
+"вода → воду",
+[
+"Я хочу вода.",
+"Я хочу воде."
+]
+],
+[
+910703,
+"Мне нравится Москва.",
+"Menga Moskva yoqadi.",
+"🏙️",
+"menga yoqadi = мне нравится",
+[
+"Я нравится Москва.",
+"Мне нравится Москву."
+]
+],
+[
+910704,
+"Тебе нравится кофе?",
+"Senga kofe yoqadimi?",
+"☕",
+"senga = тебе",
+[
+"Ты нравится кофе?",
+"Тебе нравишься кофе?"
+]
+],
+[
+910705,
+"Мне не нравится дождь.",
+"Menga yomg'ir yoqmaydi.",
+"🌧️",
+"yoqmaydi = не нравится",
+[
+"Мне нет нравится дождь.",
+"Я не нравится дождь."
+]
+],
+[
+910706,
+"Можно войти?",
+"Kirsam bo'ladimi?",
+"🚪",
+"ruxsat = можно",
+[
+"Нельзя войти?",
+"Можно входить я?"
+]
+],
+[
+910707,
+"Здесь нельзя курить.",
+"Bu yerda chekish mumkin emas.",
+"🚭",
+"mumkin emas = нельзя",
+[
+"Здесь можно не курить.",
+"Здесь не можно курить."
+]
+],
+[
+910708,
+"Мне надо работать.",
+"Ishlashim kerak.",
+"💼",
+"menga kerak = мне надо",
+[
+"Я надо работать.",
+"Мне надо работаю."
+]
+],
+[
+910709,
+"Ты хочешь кофе?",
+"Kofe xohlaysanmi?",
+"☕",
+"sen xohlaysan = ты хочешь",
+[
+"Ты хочу кофе?",
+"Тебе хочешь кофе?"
+]
+],
+[
+910710,
+"Мне надо домой.",
+"Uyga borishim kerak.",
+"🏠",
+"kerak = надо; uyga = домой",
+[
+"Мне надо дома.",
+"Я надо домой."
+]
+],
+[
+910711,
+"Можно воду, пожалуйста?",
+"Suv olsam bo'ladimi, iltimos?",
+"🥤",
+"можно + воду",
+[
+"Можно вода, пожалуйста?",
+"Нельзя воду, пожалуйста?"
+]
+],
+[
+910712,
+"Я хочу спать.",
+"Uxlagim keladi.",
+"😴",
+"xohlayman = я хочу",
+[
+"Я хочу сплю.",
+"Мне хочу спать."
+]
+]
+],
+"q": [
+[
+"Я ___ чай.",
+"хочу",
+"хочет",
+"нравится",
+"men xohlayman = я хочу",
+"Я хочу чай.",
+"Men choy xohlayman."
+],
+[
+"___ нравится Москва.",
+"Мне",
+"Я",
+"Ты",
+"menga = мне",
+"Мне нравится Москва.",
+"Menga Moskva yoqadi."
+],
+[
+"___ нравится кофе?",
+"Тебе",
+"Ты",
+"Твой",
+"senga = тебе",
+"Тебе нравится кофе?",
+"Senga kofe yoqadimi?"
+],
+[
+"___ войти?",
+"Можно",
+"Нельзя",
+"Хочу",
+"ruxsat so'rash = можно",
+"Можно войти?",
+"Kirsam bo'ladimi?"
+],
+[
+"Здесь ___ курить.",
+"нельзя",
+"можно",
+"надо",
+"mumkin emas = нельзя",
+"Здесь нельзя курить.",
+"Bu yerda chekish mumkin emas."
+],
+[
+"Мне ___ работать.",
+"надо",
+"хочу",
+"можно",
+"kerak = надо",
+"Мне надо работать.",
+"Ishlashim kerak."
+],
+[
+"Я хочу ___. (вода)",
+"воду",
+"вода",
+"воде",
+"вода → воду",
+"Я хочу воду.",
+"Men suv xohlayman."
+],
+[
+"Ты ___ кофе?",
+"хочешь",
+"хочу",
+"хочет",
+"sen = ты хочешь",
+"Ты хочешь кофе?",
+"Kofe xohlaysanmi?"
+],
+[
+"Мне ___ нравится дождь.",
+"не",
+"нет",
+"ни",
+"yoqmaydi = не нравится",
+"Мне не нравится дождь.",
+"Menga yomg'ir yoqmaydi."
+],
+[
+"Мне надо ___. (uyga)",
+"домой",
+"дома",
+"в доме",
+"uyga = домой",
+"Мне надо домой.",
+"Uyga borishim kerak."
+]
+],
+"bins": [
+[
+"b",
+"",
+"хочу"
+],
+[
+"r",
+"",
+"нравится"
+],
+[
+"y",
+"",
+"можно"
+],
+[
+"g",
+"",
+"надо"
+]
+],
+"box": [
+[
+"Choy xohlayman",
+0,
+"",
+"xohlayman → я хочу"
+],
+[
+"Uxlagim keladi",
+0,
+"",
+"xohlayman → я хочу спать"
+],
+[
+"Kofe xohlayman",
+0,
+"",
+"я хочу кофе"
+],
+[
+"Non xohlayman",
+0,
+"",
+"я хочу хлеб"
+],
+[
+"Uyga borgim keladi",
+0,
+"",
+"я хочу домой"
+],
+[
+"Menga Moskva yoqadi",
+1,
+"",
+"menga yoqadi → мне нравится"
+],
+[
+"Menga musiqa yoqadi",
+1,
+"",
+"мне нравится музыка"
+],
+[
+"Senga yoqadimi?",
+1,
+"",
+"тебе нравится?"
+],
+[
+"Menga bu kitob yoqadi",
+1,
+"",
+"мне нравится книга"
+],
+[
+"Menga choy yoqadi",
+1,
+"",
+"мне нравится чай"
+],
+[
+"Kirsam bo'ladimi?",
+2,
+"",
+"ruxsat → можно войти?"
+],
+[
+"Suv olsam bo'ladimi?",
+2,
+"",
+"можно воду?"
+],
+[
+"O'tirsam bo'ladimi?",
+2,
+"",
+"можно сесть?"
+],
+[
+"Savol bersam bo'ladimi?",
+2,
+"",
+"можно вопрос?"
+],
+[
+"Ishlashim kerak",
+3,
+"",
+"kerak → мне надо работать"
+],
+[
+"Uyga borishim kerak",
+3,
+"",
+"мне надо домой"
+],
+[
+"Shifokorga borishim kerak",
+3,
+"",
+"мне надо к врачу"
+],
+[
+"O'qishim kerak",
+3,
+"",
+"мне надо читать"
+],
+[
+"Qo'ng'iroq qilishim kerak",
+3,
+"",
+"мне надо позвонить"
+],
+[
+"Choy ichgim keladi",
+0,
+"",
+"я хочу пить чай"
+]
+]
 }
 ]
 }
