@@ -4735,6 +4735,577 @@
 "emas → не"
 ]
 ]
+},
+{
+"id": "ru-a1-9",
+"lv": "A1",
+"o": 9,
+"t": "Grammatika: O'tgan zamon — был, работал, работала",
+"s": "Kecha nima qildingiz: «ishladim», «uyda edim», «Moskvada bo'ldim»",
+"rule": [
+[
+"b",
+"erkak (он, Али, я — erkak)",
+"-л",
+"он работал"
+],
+[
+"r",
+"ayol (она, Лола, я — ayol)",
+"-ла",
+"она работала"
+],
+[
+"y",
+"ko'p (мы, вы, они)",
+"-ли",
+"мы работали"
+],
+[
+"y",
+"edi / bo'ldi",
+"был · была · были",
+"я был дома"
+]
+],
+"rnote": "-ть ni olib tashlang: читать → чита → читал / читала / читали",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📅",
+"t": "Kecha"
+},
+"say": "Salom! A1 ning oxirgi grammatikasiga xush kelibsiz! Bugun «kecha nima qildingiz?» degan savolga javob berishni o'rganamiz: ishladim, o'qidim, uyda edim. Bu qoidani bilsangiz, o'tgan kunlaringiz haqida bemalol gapira olasiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ali o'qi[di] · Lola o'qi[di]",
+"o'zbekcha: hamma uchun bir xil",
+"b"
+],
+"b": [
+"Али чита[л] · Лола чита[ла]",
+"ruscha: erkak va ayol farq qiladi",
+"r"
+]
+},
+"say": "O'zbekchada «o'qidi» hamma uchun bir xil. Ruschada esa kim qilganiga qarab oxiri o'zgaradi: erkak bo'lsa — читал, ayol bo'lsa — читала, ko'p bo'lsa — читали. Он va она ni eslaysizmi? Xuddi o'sha!"
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"чита[ть] → чита[л]",
+"o'qidi (erkak)",
+"b"
+],
+[
+"работа[ть] → работа[л]",
+"ishladi (erkak)",
+"b"
+],
+[
+"дела[ть] → дела[л]",
+"qildi (erkak)",
+"b"
+]
+]
+},
+"say": "Qoida oddiy: fe'ldan -ть ni olib tashlaymiz va л qo'yamiz. Читать — читал, работать — работал, делать — делал. Bu erkak uchun: Али работал — Ali ishladi. Он читал — u o'qidi.",
+"ask": {
+"q": "«Ali kecha ishladi»?",
+"o": [
+"Али вчера работал.",
+"Али вчера работала.",
+"Али вчера работали."
+],
+"ok": "Barakalla! Ali — erkak: работал.",
+"no": "Ali erkak, shuning uchun -л: Али работал."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"она чита[ла]",
+"u o'qidi (ayol)",
+"r"
+],
+[
+"Лола работа[ла]",
+"Lola ishladi",
+"r"
+],
+[
+"мама дела[ла]",
+"onam qildi",
+"r"
+]
+]
+},
+"say": "Ayol uchun л ga а qo'shamiz: читала, работала, делала. Лола читала — Lola o'qidi. Мама делала обед — onam tushlik qildi. Мой, моя ni eslang: ayolga doim а qo'shiladi!",
+"ask": {
+"q": "«Lola kitob o'qidi»?",
+"o": [
+"Лола читала книгу.",
+"Лола читал книгу.",
+"Лола читали книгу."
+],
+"ok": "Zo'r! Lola — ayol: читала.",
+"no": "Lola ayol, shuning uchun -ла: Лола читала."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"мы чита[ли]",
+"biz o'qidik",
+"y"
+],
+[
+"вы работа[ли]",
+"siz ishladingiz",
+"y"
+],
+[
+"они дела[ли]",
+"ular qildi",
+"y"
+]
+]
+},
+"say": "Ko'p kishi bo'lsa — ли: мы читали, вы работали, они делали. Erkak-ayolga qaralmaydi, ko'plik doim ли. Eng muhim fe'l — быть, «bo'lmoq»: был, была, были. Я был дома — men uyda edim.",
+"ask": {
+"q": "«Biz uyda edik»?",
+"o": [
+"Мы были дома.",
+"Мы был дома.",
+"Мы была дома."
+],
+"ok": "Qoyil! Ko'plik — были.",
+"no": "Biz — ko'p, demak были: мы были дома."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👨",
+"был",
+"erkak"
+],
+[
+"r",
+"👩",
+"была",
+"ayol"
+],
+[
+"y",
+"👥",
+"были",
+"ko'p"
+]
+],
+"fly": [
+"мам[а]",
+"r",
+"ona"
+]
+},
+"say": "Eng qiziq joyi: я — «men». Agar siz erkak bo'lsangiz — я был, я работал. Agar ayol bo'lsangiz — я была, я работала. Ya'ni ruschada «men» deganda ham jinsingiz bilinib turadi! Мама — ayol, demak: мама была дома.",
+"ask": {
+"q": "Lola aytyapti: «Men Moskvada edim»",
+"o": [
+"Я была в Москве.",
+"Я был в Москве.",
+"Я были в Москве."
+],
+"ok": "Ajoyib! Lola ayol, shuning uchun я была.",
+"no": "Gapiruvchi ayol — я была: я была в Москве."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: -ть ni olib, л qo'ying. Erkak — л: он работал. Ayol — ла: она работала. Ko'p — ли: мы работали. Был, была, были — edi. Siz A1 grammatikasini tugatdingiz, tabriklayman! Endi mashq va o'yin!"
+}
+],
+"i": [
+[
+910901,
+"Али вчера работал.",
+"Ali kecha ishladi.",
+"👨‍💼",
+"erkak → -л",
+[
+"Али вчера работала.",
+"Али вчера работали."
+]
+],
+[
+910902,
+"Лола читала книгу.",
+"Lola kitob o'qidi.",
+"📖",
+"ayol → -ла",
+[
+"Лола читал книгу.",
+"Лола читали книгу."
+]
+],
+[
+910903,
+"Мы были дома.",
+"Biz uyda edik.",
+"🏠",
+"ko'p → были",
+[
+"Мы был дома.",
+"Мы была дома."
+]
+],
+[
+910904,
+"Мама делала обед.",
+"Onam tushlik qildi.",
+"🍲",
+"ayol → -ла",
+[
+"Мама делал обед.",
+"Мама делали обед."
+]
+],
+[
+910905,
+"Папа был на работе.",
+"Otam ishda edi.",
+"💼",
+"erkak → был",
+[
+"Папа была на работе.",
+"Папа были на работе."
+]
+],
+[
+910906,
+"Они читали газету.",
+"Ular gazeta o'qidi.",
+"📰",
+"ko'p → -ли",
+[
+"Они читал газету.",
+"Они читала газету."
+]
+],
+[
+910907,
+"Где ты был вчера?",
+"Kecha qayerda eding? (erkakka)",
+"❓",
+"erkakka → был",
+[
+"Где ты была вчера?",
+"Где ты были вчера?"
+]
+],
+[
+910908,
+"Я была в Москве.",
+"Men Moskvada edim. (ayol gapiryapti)",
+"👩",
+"ayol → была",
+[
+"Я был в Москве.",
+"Я были в Москве."
+]
+],
+[
+910909,
+"Вы знали это?",
+"Siz buni bilarmidingiz?",
+"🤔",
+"вы → -ли",
+[
+"Вы знал это?",
+"Вы знала это?"
+]
+],
+[
+910910,
+"Брат смотрел фильм.",
+"Akam film ko'rdi.",
+"🎬",
+"erkak → -л",
+[
+"Брат смотрела фильм.",
+"Брат смотрели фильм."
+]
+],
+[
+910911,
+"Сестра была в школе.",
+"Opam maktabda edi.",
+"🏫",
+"ayol → была",
+[
+"Сестра был в школе.",
+"Сестра были в школе."
+]
+],
+[
+910912,
+"Мы работали вместе.",
+"Biz birga ishladik.",
+"🤝",
+"ko'p → -ли",
+[
+"Мы работал вместе.",
+"Мы работала вместе."
+]
+]
+],
+"q": [
+[
+"Али вчера ___. (работать)",
+"работал",
+"работала",
+"работали",
+"erkak → -л",
+"Али вчера работал.",
+"Ali kecha ishladi."
+],
+[
+"Лола ___ книгу. (читать)",
+"читала",
+"читал",
+"читали",
+"ayol → -ла",
+"Лола читала книгу.",
+"Lola kitob o'qidi."
+],
+[
+"Мы ___ дома.",
+"были",
+"был",
+"была",
+"ko'p → были",
+"Мы были дома.",
+"Biz uyda edik."
+],
+[
+"Мама ___ обед. (делать)",
+"делала",
+"делал",
+"делали",
+"ayol → -ла",
+"Мама делала обед.",
+"Onam tushlik qildi."
+],
+[
+"Папа ___ на работе.",
+"был",
+"была",
+"были",
+"erkak → был",
+"Папа был на работе.",
+"Otam ishda edi."
+],
+[
+"Они ___ газету. (читать)",
+"читали",
+"читал",
+"читала",
+"ko'p → -ли",
+"Они читали газету.",
+"Ular gazeta o'qidi."
+],
+[
+"Я ___ в Москве. (Lola)",
+"была",
+"был",
+"были",
+"ayol → была",
+"Я была в Москве.",
+"Men Moskvada edim."
+],
+[
+"Я ___ в Москве. (Ali)",
+"был",
+"была",
+"были",
+"erkak → был",
+"Я был в Москве.",
+"Men Moskvada edim."
+],
+[
+"Брат ___ фильм. (смотреть)",
+"смотрел",
+"смотрела",
+"смотрели",
+"erkak → -л",
+"Брат смотрел фильм.",
+"Akam film ko'rdi."
+],
+[
+"Вы ___ это? (знать)",
+"знали",
+"знал",
+"знала",
+"вы → -ли",
+"Вы знали это?",
+"Siz buni bilarmidingiz?"
+]
+],
+"bins": [
+[
+"b",
+"👨",
+"был"
+],
+[
+"r",
+"👩",
+"была"
+],
+[
+"y",
+"👥",
+"были"
+]
+],
+"box": [
+[
+"папа",
+0,
+"ota",
+"erkak → был"
+],
+[
+"мама",
+1,
+"ona",
+"ayol → была"
+],
+[
+"мы",
+2,
+"biz",
+"ko'p → были"
+],
+[
+"Али",
+0,
+"Ali",
+"erkak → был"
+],
+[
+"Лола",
+1,
+"Lola",
+"ayol → была"
+],
+[
+"они",
+2,
+"ular",
+"ko'p → были"
+],
+[
+"брат",
+0,
+"aka",
+"erkak → был"
+],
+[
+"сестра",
+1,
+"opa",
+"ayol → была"
+],
+[
+"вы",
+2,
+"siz",
+"вы → были"
+],
+[
+"он",
+0,
+"u (erkak)",
+"он → был"
+],
+[
+"она",
+1,
+"u (ayol)",
+"она → была"
+],
+[
+"дети",
+2,
+"bolalar",
+"ko'p → были"
+],
+[
+"я (Ali)",
+0,
+"men — erkak",
+"erkak → я был"
+],
+[
+"я (Lola)",
+1,
+"men — ayol",
+"ayol → я была"
+],
+[
+"бабушка",
+1,
+"buvi",
+"ayol → была"
+],
+[
+"дедушка",
+0,
+"bobo",
+"erkak → был"
+],
+[
+"друзья",
+2,
+"do'stlar",
+"ko'p → были"
+],
+[
+"учитель",
+0,
+"o'qituvchi (erkak)",
+"erkak → был"
+],
+[
+"девочка",
+1,
+"qiz bola",
+"ayol → была"
+],
+[
+"студенты",
+2,
+"talabalar",
+"ko'p → были"
+]
+]
 }
 ]
 }
