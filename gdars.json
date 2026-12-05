@@ -3048,6 +3048,585 @@
 "на почте"
 ]
 ]
+},
+{
+"id": "ru-a1-6",
+"lv": "A1",
+"o": 6,
+"t": "Grammatika: Qayerga? иду в школу, еду на работу",
+"s": "Taksida va yo'lda: «Qayerga?» — «Ishga», «Maktabga», «Uyga»",
+"rule": [
+[
+"b",
+"Где? — qayerda (joy)",
+"-е",
+"в школе"
+],
+[
+"r",
+"Куда? — qayerga (yo'nalish): -а → -у",
+"-у",
+"в школу"
+],
+[
+"y",
+"undosh, -о bilan tugasa",
+"o'zgarmaydi",
+"в парк"
+],
+[
+"y",
+"uyda · uyga",
+"дома · домой",
+"иду домой"
+]
+],
+"rnote": "Иду — piyoda boraman, еду — transportda boraman",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🚕",
+"t": "Куда?"
+},
+"say": "Salom! Ali taksiga o'tirdi. Haydovchi so'radi: «Куда?» — «Qayerga?» Ali «Ishga!» demoqchi. O'tgan darsda «qayerda» ni o'rgandik. Bugun «qayerga» ni o'rganamiz. Ikkalasi bir-biriga juda o'xshaydi, faqat oxirgi harf boshqacha."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"maktab[da] → в школ[е]",
+"Где? — qayerda",
+"b"
+],
+"b": [
+"maktab[ga] → в школ[у]",
+"Куда? — qayerga",
+"r"
+]
+},
+"say": "O'zbekchada «maktabda» va «maktabga» — farqi oxirgi qo'shimchada. Ruschada ham xuddi shunday! Qayerda — в школе, oxiri е. Qayerga — в школу, oxiri у. Oldidagi в yoki на o'sha-o'sha qoladi.",
+"ask": {
+"q": "«Maktabga» ruschada qanday?",
+"o": [
+"в школу",
+"в школе",
+"в школа"
+],
+"ok": "Barakalla! Qayerga — oxiri у: в школу.",
+"no": "Qayerga — у: в школу. «В школе» — maktabda degani."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"в школ[у]",
+"maktabga",
+"r"
+],
+[
+"на работ[у]",
+"ishga",
+"r"
+],
+[
+"в Москв[у]",
+"Moskvaga",
+"r"
+]
+]
+},
+"say": "Qoida: so'z а bilan tugasa, «qayerga» da а o'rniga у keladi. Школа — в школу. Работа — на работу. Москва — в Москву. В va на qoidasi o'tgan darsdagidek: ish, ko'cha, bozor — на, qolganlari — в.",
+"ask": {
+"q": "«Moskvaga» ruschada qanday?",
+"o": [
+"в Москву",
+"в Москве",
+"в Москва"
+],
+"ok": "Zo'r! а → у: в Москву.",
+"no": "Москва: а o'rniga у — в Москву."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"в парк",
+"bog'ga",
+"y"
+],
+[
+"в магазин",
+"do'konga",
+"y"
+],
+[
+"на рынок",
+"bozorga",
+"y"
+]
+]
+},
+"say": "Eng oson joyi: so'z undosh bilan tugasa, hech narsa o'zgarmaydi! Парк — в парк. Магазин — в магазин. Рынок — на рынок. Oxiri о bo'lsa ham o'zgarmaydi: в кино — kinoga.",
+"ask": {
+"q": "«Do'konga» ruschada qanday?",
+"o": [
+"в магазин",
+"в магазине",
+"в магазину"
+],
+"ok": "Qoyil! Undosh — o'zgarmaydi: в магазин.",
+"no": "Магазин undosh bilan tugaydi, o'zgarmaydi: в магазин."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"я [иду] 🚶",
+"piyoda boraman",
+"b"
+],
+"b": [
+"я [еду] 🚗",
+"transportda boraman",
+"r"
+]
+},
+"say": "«Boraman» uchun ikkita so'z bor. Я иду — piyoda boraman. Я еду — mashina, avtobus yoki metroda boraman. Я иду в школу — maktabga piyoda ketyapman. Я еду на работу — ishga transportda ketyapman.",
+"ask": {
+"q": "«Men avtobusda ishga ketyapman»?",
+"o": [
+"Я еду на работу.",
+"Я иду на работу.",
+"Я еду на работе."
+],
+"ok": "Ajoyib! Avtobus — еду, ishga — на работу.",
+"no": "Avtobusda — еду; qayerga — на работу."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[дома]",
+"uyda",
+"b"
+],
+"b": [
+"[домой]",
+"uyga",
+"r"
+]
+},
+"say": "Uy bilan bog'liq ikkita maxsus so'z bor, ularni yodlab oling. Дома — uyda: я дома. Домой — uyga: я иду домой. В va на kerak emas!",
+"ask": {
+"q": "«Uyga ketyapman»?",
+"o": [
+"Я иду домой.",
+"Я иду дома.",
+"Я иду в дом."
+],
+"ok": "To'ppa-to'g'ri! Uyga — домой.",
+"no": "Uyga — домой: я иду домой."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"📍",
+"Где?",
+"qayerda"
+],
+[
+"r",
+"➡️",
+"Куда?",
+"qayerga"
+]
+],
+"fly": [
+"в школ[у]",
+"r",
+"maktabga"
+]
+},
+"say": "Endi farqni his qiling. В школе — maktabda, ya'ni turibman. В школу — maktabga, ya'ni ketyapman. Где — joy, oxiri е. Куда — yo'nalish, oxiri у. O'yinda gapni to'g'ri qutiga yuborasiz."
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: qayerda — е, qayerga — у. Школа: в школе, в школу. Undosh o'zgarmaydi: в парк. Uyda — дома, uyga — домой. Piyoda — иду, transportda — еду. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+910601,
+"Я иду в школу.",
+"Men maktabga ketyapman.",
+"🏫",
+"qayerga: а → у",
+[
+"Я иду в школе.",
+"Я иду в школа."
+]
+],
+[
+910602,
+"Мама едет на работу.",
+"Onam ishga ketyapti (transportda).",
+"🚌",
+"qayerga: а → у",
+[
+"Мама едет на работе.",
+"Мама едет на работа."
+]
+],
+[
+910603,
+"Мы едем в Москву.",
+"Biz Moskvaga ketyapmiz.",
+"🚆",
+"qayerga: а → у",
+[
+"Мы едем в Москве.",
+"Мы едем в Москва."
+]
+],
+[
+910604,
+"Я иду в магазин.",
+"Men do'konga ketyapman.",
+"🏪",
+"undosh — o'zgarmaydi",
+[
+"Я иду в магазине.",
+"Я иду в магазину."
+]
+],
+[
+910605,
+"Папа идёт на рынок.",
+"Otam bozorga ketyapti.",
+"🧺",
+"undosh — o'zgarmaydi",
+[
+"Папа идёт на рынке.",
+"Папа идёт в рынок."
+]
+],
+[
+910606,
+"Я иду домой.",
+"Men uyga ketyapman.",
+"🏠",
+"uyga = домой",
+[
+"Я иду дома.",
+"Я иду в дом."
+]
+],
+[
+910607,
+"Куда ты идёшь?",
+"Qayerga ketyapsan?",
+"❓",
+"qayerga = куда",
+[
+"Где ты идёшь?",
+"Кто ты идёшь?"
+]
+],
+[
+910608,
+"Мы идём в парк.",
+"Biz bog'ga ketyapmiz.",
+"🌳",
+"undosh — o'zgarmaydi",
+[
+"Мы идём в парке.",
+"Мы идём на парк."
+]
+],
+[
+910609,
+"Лола едет на вокзал.",
+"Lola vokzalga ketyapti.",
+"🚉",
+"undosh — o'zgarmaydi",
+[
+"Лола едет на вокзале.",
+"Лола едет в вокзал."
+]
+],
+[
+910610,
+"Я еду в Ташкент.",
+"Men Toshkentga ketyapman.",
+"🌇",
+"undosh — o'zgarmaydi",
+[
+"Я еду в Ташкенте.",
+"Я еду на Ташкент."
+]
+],
+[
+910611,
+"Дети идут в кино.",
+"Bolalar kinoga ketyapti.",
+"🎬",
+"кино — o'zgarmaydi",
+[
+"Дети идут в кине.",
+"Дети идут на кино."
+]
+],
+[
+910612,
+"Брат едет на работу.",
+"Akam ishga ketyapti.",
+"🚗",
+"qayerga: а → у",
+[
+"Брат едет на работе.",
+"Брат едет в работу."
+]
+]
+],
+"q": [
+[
+"Я иду в ___. (школа)",
+"школу",
+"школе",
+"школа",
+"qayerga: а → у",
+"Я иду в школу.",
+"Men maktabga ketyapman."
+],
+[
+"Мама едет на ___. (работа)",
+"работу",
+"работе",
+"работа",
+"qayerga: а → у",
+"Мама едет на работу.",
+"Onam ishga ketyapti."
+],
+[
+"Мы едем в ___. (Москва)",
+"Москву",
+"Москве",
+"Москва",
+"qayerga: а → у",
+"Мы едем в Москву.",
+"Biz Moskvaga ketyapmiz."
+],
+[
+"Я иду в ___. (магазин)",
+"магазин",
+"магазине",
+"магазину",
+"undosh — o'zgarmaydi",
+"Я иду в магазин.",
+"Men do'konga ketyapman."
+],
+[
+"Я иду ___. (uyga)",
+"домой",
+"дома",
+"в дом",
+"uyga = домой",
+"Я иду домой.",
+"Men uyga ketyapman."
+],
+[
+"Я ___. (uydaman)",
+"дома",
+"домой",
+"в доме",
+"uyda = дома",
+"Я дома.",
+"Men uydaman."
+],
+[
+"___ ты идёшь? (qayerga)",
+"Куда",
+"Где",
+"Что",
+"qayerga = куда",
+"Куда ты идёшь?",
+"Qayerga ketyapsan?"
+],
+[
+"___ ты? (qayerdasan)",
+"Где",
+"Куда",
+"Кто",
+"qayerda = где",
+"Где ты?",
+"Qayerdasan?"
+],
+[
+"Я ___ на работу. (avtobusda)",
+"еду",
+"иду",
+"еда",
+"transportda = еду",
+"Я еду на работу.",
+"Men ishga ketyapman."
+],
+[
+"Папа идёт на ___. (рынок)",
+"рынок",
+"рынке",
+"рынку",
+"undosh — o'zgarmaydi",
+"Папа идёт на рынок.",
+"Otam bozorga ketyapti."
+]
+],
+"bins": [
+[
+"b",
+"📍",
+"Где?"
+],
+[
+"r",
+"➡️",
+"Куда?"
+]
+],
+"box": [
+[
+"в школе",
+0,
+"maktabda",
+"е — joy → где"
+],
+[
+"в школу",
+1,
+"maktabga",
+"у — yo'nalish → куда"
+],
+[
+"на работе",
+0,
+"ishda",
+"е — joy → где"
+],
+[
+"на работу",
+1,
+"ishga",
+"у — yo'nalish → куда"
+],
+[
+"в Москве",
+0,
+"Moskvada",
+"е → где"
+],
+[
+"в Москву",
+1,
+"Moskvaga",
+"у → куда"
+],
+[
+"дома",
+0,
+"uyda",
+"дома = uyda → где"
+],
+[
+"домой",
+1,
+"uyga",
+"домой = uyga → куда"
+],
+[
+"в парке",
+0,
+"bog'da",
+"е → где"
+],
+[
+"иду в парк",
+1,
+"bog'ga ketyapman",
+"иду → куда"
+],
+[
+"на рынке",
+0,
+"bozorda",
+"е → где"
+],
+[
+"еду на рынок",
+1,
+"bozorga ketyapman",
+"еду → куда"
+],
+[
+"в магазине",
+0,
+"do'konda",
+"е → где"
+],
+[
+"иду в магазин",
+1,
+"do'konga ketyapman",
+"иду → куда"
+],
+[
+"на улице",
+0,
+"ko'chada",
+"е → где"
+],
+[
+"в Ташкенте",
+0,
+"Toshkentda",
+"е → где"
+],
+[
+"еду в Ташкент",
+1,
+"Toshkentga ketyapman",
+"еду → куда"
+],
+[
+"на вокзале",
+0,
+"vokzalda",
+"е → где"
+],
+[
+"еду на вокзал",
+1,
+"vokzalga ketyapman",
+"еду → куда"
+],
+[
+"иду в кино",
+1,
+"kinoga ketyapman",
+"иду → куда"
+]
+]
 }
 ]
 }
