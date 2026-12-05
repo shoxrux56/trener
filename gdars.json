@@ -1925,6 +1925,587 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-a1-4",
+"lv": "A1",
+"o": 4,
+"t": "Grammatika: Ko'plik — столы, книги, окна",
+"s": "Bozorda va uyda: bitta emas, ko'p narsa haqida gapirish",
+"rule": [
+[
+"b",
+"undosh harf yoki -а",
+"-ы",
+"стол → столы"
+],
+[
+"r",
+"г к х ж ш ч щ dan keyin, yoki -я",
+"-и",
+"книга → книги"
+],
+[
+"y",
+"-о → -а, -е → -я",
+"-а / -я",
+"окно → окна"
+]
+],
+"rnote": "O'zbekchada «-lar» qo'shiladi, ruschada so'zning oxiri o'zgaradi",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🛒",
+"t": "Ali bozorda"
+},
+"say": "Salom! Ali bozorga keldi. U bitta olma emas, ko'p olma olmoqchi. Bitta stol emas, ikkita stol. Bugun ruschada «ko'p» narsani qanday aytishni o'rganamiz. Bu siz o'ylagandan ham oson."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"stol → stol[lar]",
+"o'zbekcha: -lar qo'shamiz",
+"b"
+],
+"b": [
+"стол → стол[ы]",
+"ruscha: oxiri o'zgaradi",
+"r"
+]
+},
+"say": "O'zbekchada hammasi oddiy: stol — stollar, kitob — kitoblar. Doim -lar. Ruschada esa so'zning oxiriga qaraymiz va uchta yo'ldan birini tanlaymiz. Uchta qoida, uchta rang. Ketdik!"
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🔵",
+"-ы",
+"ko'pincha"
+],
+[
+"r",
+"🔴",
+"-и",
+"7 harf"
+],
+[
+"y",
+"🟡",
+"-а / -я",
+"o'rta"
+]
+],
+"fly": [
+"стол[ы]",
+"b",
+"stollar"
+]
+},
+"say": "Birinchi qoida, eng ko'p uchraydi. So'z undosh bilan tugasa — oxiriga ы qo'shamiz: стол — столы. Oxiri а bo'lsa — а o'rniga ы: мама — мамы, машина — машины. Ko'k quti: ы.",
+"ask": {
+"q": "машина → ko'pligi?",
+"o": [
+"машины",
+"машини",
+"машина"
+],
+"ok": "Barakalla! машина → машины, а o'rniga ы.",
+"no": "Oxiri а: uni ы ga almashtiramiz — машины."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🔵",
+"-ы",
+"ko'pincha"
+],
+[
+"r",
+"🔴",
+"-и",
+"7 harf"
+],
+[
+"y",
+"🟡",
+"-а / -я",
+"o'rta"
+]
+],
+"fly": [
+"книг[и]",
+"r",
+"kitoblar"
+]
+},
+"say": "Ikkinchi qoida — yetti harf sirri. г, к, х, ж, ш, ч, щ dan keyin ы yozilmaydi, uning o'rniga и yoziladi. Книга — книги, ручка — ручки. Oxiri я bo'lsa ham и: неделя — недели. Qizil quti: и.",
+"ask": {
+"q": "ручка (ruchka) → ko'pligi?",
+"o": [
+"ручки",
+"ручкы",
+"ручка"
+],
+"ok": "Zo'r! к dan keyin ы emas, и: ручки.",
+"no": "к — yetti harfdan biri. Undan keyin и: ручки."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🔵",
+"-ы",
+"ko'pincha"
+],
+[
+"r",
+"🔴",
+"-и",
+"7 harf"
+],
+[
+"y",
+"🟡",
+"-а / -я",
+"o'rta"
+]
+],
+"fly": [
+"окн[а]",
+"y",
+"derazalar"
+]
+},
+"say": "Uchinchi qoida, o'rta so'zlar uchun. Oxiri о bo'lsa — а ga aylanadi: окно — окна, место — места. Oxiri е bo'lsa — я ga aylanadi: море — моря. Sariq quti.",
+"ask": {
+"q": "место (joy) → ko'pligi?",
+"o": [
+"места",
+"месты",
+"мести"
+],
+"ok": "Qoyil! о → а: места.",
+"no": "Oxiri о: uni а ga almashtiramiz — места."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Это стол. → Это стол[ы].",
+"Bu stol. → Bu stollar.",
+"b"
+],
+[
+"Это книга. → Это книг[и].",
+"Bu kitob. → Bu kitoblar.",
+"r"
+],
+[
+"Это окно. → Это окн[а].",
+"Bu deraza. → Bu derazalar.",
+"y"
+]
+]
+},
+"say": "Endi gapda. Это стол — bu stol. Это столы — bu stollar. Это книга — это книги. Это окно — это окна. Это so'zi o'zgarmaydi, faqat narsaning oxiri o'zgaradi.",
+"ask": {
+"q": "«Bu kitoblar» ruschada qanday?",
+"o": [
+"Это книги.",
+"Это книгы.",
+"Это книга."
+],
+"ok": "Ajoyib! г dan keyin и: книги.",
+"no": "Книга: г dan keyin и keladi — это книги."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: ko'p narsa uchun oxiriga qarang. Undosh yoki а — ы. Yetti harf yoki я — и. О — а, е — я. Endi mashq va tezkor quti o'yini! Ketdik!"
+}
+],
+"i": [
+[
+910401,
+"Это столы.",
+"Bu stollar.",
+"🪑",
+"undosh → +ы",
+[
+"Это столи.",
+"Это стола."
+]
+],
+[
+910402,
+"Это мои книги.",
+"Bular mening kitoblarim.",
+"📚",
+"г dan keyin → и",
+[
+"Это мои книгы.",
+"Это мои книга."
+]
+],
+[
+910403,
+"Там большие окна.",
+"U yerda katta derazalar bor.",
+"🪟",
+"о → а",
+[
+"Там большие окны.",
+"Там большие окно."
+]
+],
+[
+910404,
+"Мамы работают.",
+"Onalar ishlaydi.",
+"👩",
+"а → ы",
+[
+"Мами работают.",
+"Мама работают."
+]
+],
+[
+910405,
+"Где ручки?",
+"Ruchkalar qayerda?",
+"🖊️",
+"к dan keyin → и",
+[
+"Где ручкы?",
+"Где ручка?"
+]
+],
+[
+910406,
+"Здесь новые машины.",
+"Bu yerda yangi mashinalar.",
+"🚗",
+"а → ы",
+[
+"Здесь новые машини.",
+"Здесь новые машина."
+]
+],
+[
+910407,
+"Это наши места.",
+"Bular bizning joylarimiz.",
+"💺",
+"о → а",
+[
+"Это наши месты.",
+"Это наши мести."
+]
+],
+[
+910408,
+"Две недели.",
+"Ikki hafta.",
+"📅",
+"я → и",
+[
+"Две неделы.",
+"Две неделя."
+]
+],
+[
+910409,
+"Телефоны тут.",
+"Telefonlar shu yerda.",
+"📱",
+"undosh → +ы",
+[
+"Телефони тут.",
+"Телефона тут."
+]
+],
+[
+910410,
+"Я люблю моря.",
+"Men dengizlarni yaxshi ko'raman.",
+"🌊",
+"е → я",
+[
+"Я люблю мори.",
+"Я люблю моры."
+]
+],
+[
+910411,
+"Это магазины.",
+"Bular do'konlar.",
+"🏪",
+"undosh → +ы",
+[
+"Это магазини.",
+"Это магазина."
+]
+],
+[
+910412,
+"Девочки читают книги.",
+"Qizlar kitob o'qiyapti.",
+"👧",
+"к, г dan keyin → и",
+[
+"Девочкы читают книгы.",
+"Девочка читают книга."
+]
+]
+],
+"q": [
+[
+"Это ___. (стол — ko'p)",
+"столы",
+"столи",
+"стола",
+"undosh → +ы",
+"Это столы.",
+"Bu stollar."
+],
+[
+"Это мои ___. (книга — ko'p)",
+"книги",
+"книгы",
+"книга",
+"г dan keyin → и",
+"Это мои книги.",
+"Bular mening kitoblarim."
+],
+[
+"Там большие ___. (окно — ko'p)",
+"окна",
+"окны",
+"окно",
+"о → а",
+"Там большие окна.",
+"U yerda katta derazalar."
+],
+[
+"Где ___? (ручка — ko'p)",
+"ручки",
+"ручкы",
+"ручка",
+"к dan keyin → и",
+"Где ручки?",
+"Ruchkalar qayerda?"
+],
+[
+"Здесь новые ___. (машина — ko'p)",
+"машины",
+"машини",
+"машина",
+"а → ы",
+"Здесь новые машины.",
+"Bu yerda yangi mashinalar."
+],
+[
+"Это наши ___. (место — ko'p)",
+"места",
+"месты",
+"мести",
+"о → а",
+"Это наши места.",
+"Bular bizning joylarimiz."
+],
+[
+"Две ___. (неделя)",
+"недели",
+"неделы",
+"неделя",
+"я → и",
+"Две недели.",
+"Ikki hafta."
+],
+[
+"___ тут. (телефон — ko'p)",
+"Телефоны",
+"Телефони",
+"Телефона",
+"undosh → +ы",
+"Телефоны тут.",
+"Telefonlar shu yerda."
+],
+[
+"Я люблю ___. (море — ko'p)",
+"моря",
+"мори",
+"моры",
+"е → я",
+"Я люблю моря.",
+"Men dengizlarni yaxshi ko'raman."
+],
+[
+"___ читают. (девочка — ko'p)",
+"Девочки",
+"Девочкы",
+"Девочка",
+"к dan keyin → и",
+"Девочки читают.",
+"Qizlar o'qiyapti."
+]
+],
+"bins": [
+[
+"b",
+"🔵",
+"-ы"
+],
+[
+"r",
+"🔴",
+"-и"
+],
+[
+"y",
+"🟡",
+"-а / -я"
+]
+],
+"box": [
+[
+"стол",
+0,
+"stol",
+"undosh → столы"
+],
+[
+"мама",
+0,
+"ona",
+"а → мамы"
+],
+[
+"машина",
+0,
+"mashina",
+"а → машины"
+],
+[
+"телефон",
+0,
+"telefon",
+"undosh → телефоны"
+],
+[
+"магазин",
+0,
+"do'kon",
+"undosh → магазины"
+],
+[
+"школа",
+0,
+"maktab",
+"а → школы"
+],
+[
+"студент",
+0,
+"talaba",
+"undosh → студенты"
+],
+[
+"книга",
+1,
+"kitob",
+"г → книги"
+],
+[
+"ручка",
+1,
+"ruchka",
+"к → ручки"
+],
+[
+"неделя",
+1,
+"hafta",
+"я → недели"
+],
+[
+"девочка",
+1,
+"qiz bola",
+"к → девочки"
+],
+[
+"нож",
+1,
+"pichoq",
+"ж → ножи"
+],
+[
+"врач",
+1,
+"shifokor",
+"ч → врачи"
+],
+[
+"язык",
+1,
+"til",
+"к → языки"
+],
+[
+"окно",
+2,
+"deraza",
+"о → окна"
+],
+[
+"место",
+2,
+"joy",
+"о → места"
+],
+[
+"море",
+2,
+"dengiz",
+"е → моря"
+],
+[
+"слово",
+2,
+"so'z",
+"о → слова"
+],
+[
+"поле",
+2,
+"dala",
+"е → поля"
+],
+[
+"письмо",
+2,
+"xat",
+"о → письма"
+]
+]
 }
 ]
 }
