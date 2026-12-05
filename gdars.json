@@ -10,6 +10,599 @@
 },
 "L": [
 {
+"id": "ru-a1-1",
+"lv": "A1",
+"o": 1,
+"t": "Grammatika: Это, я, ты, он, она",
+"s": "O'zingizni va boshqalarni tanishtirish: «Bu — mening akam», «U — shifokor»",
+"rule": [
+[
+"y",
+"bu",
+"это"
+],
+[
+"b",
+"men · sen",
+"я · ты"
+],
+[
+"b",
+"u (erkak)",
+"он"
+],
+[
+"r",
+"u (ayol)",
+"она"
+],
+[
+"y",
+"biz · siz · ular",
+"мы · вы · они"
+]
+],
+"rnote": "Ruschada «-man, -san» yo'q: я студент = men talabaman",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🙋",
+"t": "Tanishuv"
+},
+"say": "Salom! Men Rumiyo. Bugun ruscha gapirishning eng birinchi kalitini beraman. Tasavvur qiling: Ali Moskvada yangi do'sti bilan tanishyapti. U «Bu mening akam», «U shifokor» demoqchi. Ruschada bu juda oson, hatto o'zbekchadan ham oson! Hozir ko'rasiz."
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Это] Али.",
+"Bu — Ali.",
+"y"
+],
+[
+"[Это] мама.",
+"Bu — ona.",
+"y"
+],
+[
+"[Это] стол.",
+"Bu — stol.",
+"y"
+]
+]
+},
+"say": "Birinchi so'z: это. Ma'nosi — «bu». Biror narsani yoki odamni ko'rsatganda shunchaki это deysiz. Это Али — bu Ali. Это мама — bu ona. Это стол — bu stol. Odam uchun ham, narsa uchun ham bitta so'z, hech qachon o'zgarmaydi!",
+"ask": {
+"q": "«Bu — kitob» ruschada qanday?",
+"o": [
+"Это книга.",
+"Он книга.",
+"Я книга."
+],
+"ok": "Barakalla! Это книга — bu kitob.",
+"no": "To'g'risi: это книга. «Bu» degani doim это."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Я] студент",
+"Men talaba-man",
+"b"
+],
+"b": [
+"[Ты] студент",
+"Sen talaba-san",
+"r"
+]
+},
+"say": "Endi eng qiziq sir. O'zbekchada «talabaman», «talabasan» deymiz: oxiriga -man, -san qo'shamiz. Ruschada bunday qo'shimcha umuman yo'q! Faqat oldiga kimligini qo'yasiz: я студент — men talabaman. Ты студент — sen talabasan. Hech narsa qo'shilmaydi.",
+"ask": {
+"q": "«Men shifokorman» ruschada qanday?",
+"o": [
+"Я врач.",
+"Я врачман.",
+"Это я врач."
+],
+"ok": "Zo'r! Я врач. Hech qanday «-man» kerak emas.",
+"no": "Ruschada «-man» yo'q: я врач — men shifokorman."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[я] · [ты]",
+"men · sen",
+"b"
+],
+[
+"[он] · [она]",
+"u (erkak) · u (ayol)",
+"r"
+],
+[
+"[мы] · [вы] · [они]",
+"biz · siz · ular",
+"y"
+]
+]
+},
+"say": "Mana, hamma «kim» so'zlari. Я — men. Ты — sen. Он — u, erkak uchun. Она — u, ayol uchun. Мы — biz. Вы — siz. Они — ular. Kartochkalarni bosib, har birini eshiting."
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👨",
+"он",
+"erkak"
+],
+[
+"r",
+"👩",
+"она",
+"ayol"
+],
+[
+"y",
+"👥",
+"они",
+"ko'p"
+]
+],
+"fly": [
+"пап[а]",
+"b",
+"ota"
+]
+},
+"say": "O'zbekchada «u» bitta. Ruschada esa ikkita: он — erkak uchun, она — ayol uchun. Ko'p odam bo'lsa — они. Masalan, папа — ota, ya'ni erkak. Shuning uchun: папа дома, он дома — otam uyda, u uyda.",
+"ask": {
+"q": "Мама — врач. ___ врач. Bo'sh joyga qaysi biri?",
+"o": [
+"Она",
+"Он",
+"Они"
+],
+"ok": "To'g'ri! Ona — ayol, demak она.",
+"no": "Ona — ayol. Ayol uchun doim она: она врач."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[ты]",
+"do'st, oila",
+"b"
+],
+"b": [
+"[вы]",
+"katta, notanish",
+"r"
+]
+},
+"say": "Yana bir muhim narsa: ты va вы. Xuddi o'zbekchadagi «sen» va «siz». Do'stingizga, ukangizga — ты. Kattalarga, o'qituvchiga, notanish odamga — вы. Ikkilansangiz, вы deng: bu doim hurmatli.",
+"ask": {
+"q": "O'qituvchiga qanday murojaat qilasiz?",
+"o": [
+"вы",
+"ты",
+"он"
+],
+"ok": "Qoyil! O'qituvchiga — вы, hurmat bilan.",
+"no": "Kattalarga va o'qituvchiga — вы. Ты faqat do'st va oila uchun."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Это] Ахмед. [Он] врач.",
+"Bu Ahmad. U shifokor.",
+"b"
+],
+[
+"[Это] Лола. [Она] студентка.",
+"Bu Lola. U talaba.",
+"r"
+]
+]
+},
+"say": "Endi hammasini birlashtiramiz. Это Ахмед. Он врач — bu Ahmad, u shifokor. Это Лола. Она студентка — bu Lola, u talaba. Ko'rdingizmi? Hech qanday qo'shimcha yo'q, so'zlarni shunchaki yonma-yon qo'yasiz.",
+"ask": {
+"q": "«Bu Lola. U talaba.» qaysi biri to'g'ri?",
+"o": [
+"Это Лола. Она студентка.",
+"Это Лола. Он студентка.",
+"Она Лола. Это студентка."
+],
+"ok": "Ajoyib! Bu — это, ayol — она.",
+"no": "«Bu» — это, Lola ayol — она: Это Лола. Она студентка."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang. Это — bu. Я, ты, он, она, мы, вы, они — kimligini aytadi. «-man, -san» yo'q: я студент. Erkak — он, ayol — она, ko'p — они. Endi mashq va tezkor o'yin! Ketdik!"
+}
+],
+"i": [
+[
+910101,
+"Я студент.",
+"Men talabaman.",
+"🧑‍🎓",
+"men = я; «-man» qo'shilmaydi",
+[
+"Ты студент.",
+"Он студент."
+]
+],
+[
+910102,
+"Ты мой друг.",
+"Sen mening do'stimsan.",
+"🤝",
+"sen = ты",
+[
+"Он мой друг.",
+"Я мой друг."
+]
+],
+[
+910103,
+"Он врач.",
+"U (erkak) shifokor.",
+"👨‍⚕️",
+"erkak → он",
+[
+"Она врач.",
+"Они врач."
+]
+],
+[
+910104,
+"Она учитель.",
+"U (ayol) o'qituvchi.",
+"👩‍🏫",
+"ayol → она",
+[
+"Он учитель.",
+"Я учитель."
+]
+],
+[
+910105,
+"Мы дома.",
+"Biz uydamiz.",
+"🏠",
+"biz = мы",
+[
+"Вы дома.",
+"Они дома."
+]
+],
+[
+910106,
+"Вы врач?",
+"Siz shifokormisiz?",
+"🩺",
+"siz = вы",
+[
+"Ты врач?",
+"Мы врач?"
+]
+],
+[
+910107,
+"Они студенты.",
+"Ular talabalar.",
+"👥",
+"ular = они",
+[
+"Он студенты.",
+"Мы студенты."
+]
+],
+[
+910108,
+"Это мой брат.",
+"Bu mening akam.",
+"👦",
+"bu = это",
+[
+"Я мой брат.",
+"Ты мой брат."
+]
+],
+[
+910109,
+"Папа дома. Он дома.",
+"Otam uyda. U uyda.",
+"👨",
+"ota — erkak → он",
+[
+"Папа дома. Она дома.",
+"Папа дома. Они дома."
+]
+],
+[
+910110,
+"Мама тут. Она тут.",
+"Onam shu yerda. U shu yerda.",
+"👩",
+"ona — ayol → она",
+[
+"Мама тут. Он тут.",
+"Мама тут. Они тут."
+]
+],
+[
+910111,
+"Это Лола. Она студентка.",
+"Bu Lola. U talaba.",
+"👧",
+"Lola — ayol → она",
+[
+"Это Лола. Он студентка.",
+"Это Лола. Они студентка."
+]
+],
+[
+910112,
+"Это Ахмед. Он врач.",
+"Bu Ahmad. U shifokor.",
+"🧔",
+"Ahmad — erkak → он",
+[
+"Это Ахмед. Она врач.",
+"Это Ахмед. Мы врач."
+]
+]
+],
+"q": [
+[
+"___ студент.",
+"Я",
+"Ты",
+"Он",
+"men = я; «-man» qo'shilmaydi",
+"Я студент.",
+"Men talabaman."
+],
+[
+"___ мой друг.",
+"Ты",
+"Я",
+"Мы",
+"sen = ты",
+"Ты мой друг.",
+"Sen mening do'stimsan."
+],
+[
+"Папа дома. ___ дома.",
+"Он",
+"Она",
+"Они",
+"ota — erkak → он",
+"Папа дома. Он дома.",
+"Otam uyda. U uyda."
+],
+[
+"Мама тут. ___ тут.",
+"Она",
+"Он",
+"Они",
+"ona — ayol → она",
+"Мама тут. Она тут.",
+"Onam shu yerda. U shu yerda."
+],
+[
+"___ дома.",
+"Мы",
+"Вы",
+"Они",
+"biz = мы",
+"Мы дома.",
+"Biz uydamiz."
+],
+[
+"___ студенты.",
+"Они",
+"Он",
+"Она",
+"ular = они",
+"Они студенты.",
+"Ular talabalar."
+],
+[
+"___ мой брат.",
+"Это",
+"Он",
+"Я",
+"bu = это",
+"Это мой брат.",
+"Bu mening akam."
+],
+[
+"___ врач? (siz)",
+"Вы",
+"Ты",
+"Мы",
+"siz = вы",
+"Вы врач?",
+"Siz shifokormisiz?"
+],
+[
+"Это Лола. ___ студентка.",
+"Она",
+"Он",
+"Они",
+"Lola — ayol → она",
+"Это Лола. Она студентка.",
+"Bu Lola. U talaba."
+],
+[
+"Это Ахмед. ___ врач.",
+"Он",
+"Она",
+"Мы",
+"Ahmad — erkak → он",
+"Это Ахмед. Он врач.",
+"Bu Ahmad. U shifokor."
+]
+],
+"bins": [
+[
+"b",
+"👨",
+"он"
+],
+[
+"r",
+"👩",
+"она"
+],
+[
+"y",
+"👥",
+"они"
+]
+],
+"box": [
+[
+"папа",
+0,
+"ota",
+"erkak → он"
+],
+[
+"мама",
+1,
+"ona",
+"ayol → она"
+],
+[
+"брат",
+0,
+"aka",
+"erkak → он"
+],
+[
+"сестра",
+1,
+"opa",
+"ayol → она"
+],
+[
+"мама и папа",
+2,
+"onam va otam",
+"ikki kishi → они"
+],
+[
+"друзья",
+2,
+"do'stlar",
+"ko'p → они"
+],
+[
+"бабушка",
+1,
+"buvi",
+"ayol → она"
+],
+[
+"дедушка",
+0,
+"bobo",
+"erkak → он"
+],
+[
+"Али",
+0,
+"Ali",
+"erkak → он"
+],
+[
+"Лола",
+1,
+"Lola",
+"ayol → она"
+],
+[
+"Али и Лола",
+2,
+"Ali va Lola",
+"ikki kishi → они"
+],
+[
+"мальчик",
+0,
+"o'g'il bola",
+"erkak → он"
+],
+[
+"девочка",
+1,
+"qiz bola",
+"ayol → она"
+],
+[
+"дети",
+2,
+"bolalar",
+"ko'p → они"
+],
+[
+"сын",
+0,
+"o'g'il",
+"erkak → он"
+],
+[
+"дочь",
+1,
+"qiz",
+"ayol → она"
+],
+[
+"студенты",
+2,
+"talabalar",
+"ko'p → они"
+],
+[
+"дядя",
+0,
+"amaki",
+"erkak → он"
+],
+[
+"тётя",
+1,
+"xola",
+"ayol → она"
+],
+[
+"соседи",
+2,
+"qo'shnilar",
+"ko'p → они"
+]
+]
+},
+{
 "id": "ru-a1-2",
 "lv": "A1",
 "t": "Grammatika: мой · моя · моё",
