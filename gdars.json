@@ -4193,6 +4193,548 @@
 "я хочу пить чай"
 ]
 ]
+},
+{
+"id": "ru-a1-8",
+"lv": "A1",
+"o": 8,
+"t": "Grammatika: Savol va inkor — не, нет, кто, что",
+"s": "Savol berish va «yo'q», «emas», «-ma» deyish",
+"rule": [
+[
+"b",
+"-mi? savoli: so'z o'zgarmaydi, ovoz ko'tariladi",
+"Ты дома?",
+"Sen uydamisan?"
+],
+[
+"r",
+"yo'q (javob)",
+"нет",
+"Нет, спасибо."
+],
+[
+"r",
+"-ma, emas (so'z oldida)",
+"не",
+"я не знаю"
+],
+[
+"y",
+"kim · nima · qayerda · qachon · nega · qanday",
+"кто · что · где · когда · почему · как",
+""
+]
+],
+"rnote": "Нет — alohida javob; не — so'z oldiga qo'yiladi",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🤔",
+"t": "Savol-javob"
+},
+"say": "Salom! Bugun gaplashishning eng qiziq qismini o'rganamiz: savol berish va «yo'q» deyish. Bularsiz suhbat bo'lmaydi. Bir sir aytaman: ruschada savol berish o'zbekchadan ham oson!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Sen uyda[san]. → Sen uyda[misan]?",
+"o'zbekcha: -mi qo'shamiz",
+"b"
+],
+"b": [
+"Ты дома. → Ты дома?",
+"ruscha: faqat ovoz ko'tariladi",
+"r"
+]
+},
+"say": "O'zbekchada savol uchun «-mi» qo'shamiz: uydasan — uydamisan? Ruschada hech narsa qo'shilmaydi! So'zlar o'sha-o'sha, faqat oxirida ovozni ko'tarasiz. Ты дома. — sen uydasan. Ты дома? — sen uydamisan? Shuning uchun eshitganda ohangga e'tibor bering.",
+"ask": {
+"q": "«Sen talabamisan?» ruschada qanday?",
+"o": [
+"Ты студент?",
+"Ты студентми?",
+"Ли ты студент?"
+],
+"ok": "Barakalla! So'zlar o'sha-o'sha, faqat savol ohangi: ты студент?",
+"no": "Ruschada «-mi» yo'q: ты студент? — faqat ovoz ko'tariladi."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[нет]",
+"yo'q — alohida javob",
+"r"
+],
+"b": [
+"[не]",
+"-ma, emas — so'z oldida",
+"b"
+]
+},
+"say": "Endi «yo'q». Ruschada ikkita so'z bor. Нет — alohida javob: Ты студент? — Нет. Yo'q. Не esa so'z oldiga qo'yiladi va o'zbekchadagi -ma yoki «emas» vazifasini bajaradi: я не знаю — men bilmayman. Ikkalasi bitta gapda ham keladi: Нет, я не студент — yo'q, men talaba emasman.",
+"ask": {
+"q": "«Men bilmayman»?",
+"o": [
+"Я не знаю.",
+"Я нет знаю.",
+"Нет я знаю."
+],
+"ok": "Zo'r! Fe'l oldida — не: я не знаю.",
+"no": "So'z oldida doim не: я не знаю. Нет — faqat alohida javob."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"я [не] понимаю",
+"men tushunmayman",
+"b"
+],
+[
+"это [не] мой дом",
+"bu mening uyim emas",
+"b"
+],
+[
+"[Нет], спасибо.",
+"Yo'q, rahmat.",
+"r"
+]
+]
+},
+"say": "Mana misollar. Я не понимаю — tushunmayman. Это не мой дом — bu mening uyim emas. Choy taklif qilishsa: Нет, спасибо — yo'q, rahmat. Qoida oddiy: javob — нет, so'z oldida — не.",
+"ask": {
+"q": "«Bu mening uyim emas»?",
+"o": [
+"Это не мой дом.",
+"Это нет мой дом.",
+"Не это мой дом."
+],
+"ok": "Qoyil! «Emas» — не, so'z oldida.",
+"no": "«Emas» — не, inkor qilinadigan so'z oldida: это не мой дом."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[кто]? · [что]?",
+"kim? · nima?",
+"y"
+],
+[
+"[где]? · [когда]?",
+"qayerda? · qachon?",
+"y"
+],
+[
+"[как]? · [почему]?",
+"qanday? · nega?",
+"y"
+]
+]
+},
+"say": "Savol so'zlari. Кто — kim. Что — nima. Где — qayerda. Когда — qachon. Как — qanday. Почему — nega. Ular gapning boshida turadi: Что это? — Bu nima? Где ты? — Qayerdasan? Как дела? — Ishlar qalay?",
+"ask": {
+"q": "«Bu nima?»",
+"o": [
+"Что это?",
+"Кто это?",
+"Где это?"
+],
+"ok": "Ajoyib! Narsa haqida — что.",
+"no": "Nima — что: что это?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Кто] это? — Это Али.",
+"odam haqida: kim",
+"b"
+],
+"b": [
+"[Что] это? — Это стол.",
+"narsa haqida: nima",
+"r"
+]
+},
+"say": "Кто va что ni adashtirmang. Odam yoki hayvon haqida — кто: кто это? — Это Али. Narsa haqida — что: что это? — Это стол. O'zbekchadagi «kim» va «nima» bilan aynan bir xil.",
+"ask": {
+"q": "Rasmda odam bor. «Bu kim?»",
+"o": [
+"Кто это?",
+"Что это?",
+"Как это?"
+],
+"ok": "To'ppa-to'g'ri! Odam — кто.",
+"no": "Odam haqida — кто: кто это?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: savolda so'z o'zgarmaydi, faqat ovoz ko'tariladi. Нет — yo'q, alohida javob. Не — so'z oldida: я не знаю. Кто — kim, что — nima, где — qayerda. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+910801,
+"Я не знаю.",
+"Men bilmayman.",
+"🤷",
+"-ma → не",
+[
+"Я нет знаю.",
+"Нет я знаю."
+]
+],
+[
+910802,
+"Нет, спасибо.",
+"Yo'q, rahmat.",
+"🙅",
+"yo'q (javob) → нет",
+[
+"Не, спасибо.",
+"Ни, спасибо."
+]
+],
+[
+910803,
+"Это не мой дом.",
+"Bu mening uyim emas.",
+"🏠",
+"emas → не",
+[
+"Это нет мой дом.",
+"Не это мой дом."
+]
+],
+[
+910804,
+"Ты дома?",
+"Sen uydamisan?",
+"🏡",
+"savol: so'z o'zgarmaydi",
+[
+"Ты домами?",
+"Ли ты дома?"
+]
+],
+[
+910805,
+"Что это?",
+"Bu nima?",
+"❓",
+"nima → что",
+[
+"Кто это?",
+"Где это?"
+]
+],
+[
+910806,
+"Кто это?",
+"Bu kim?",
+"🧑",
+"kim → кто",
+[
+"Что это?",
+"Как это?"
+]
+],
+[
+910807,
+"Где ты?",
+"Qayerdasan?",
+"📍",
+"qayerda → где",
+[
+"Куда ты?",
+"Когда ты?"
+]
+],
+[
+910808,
+"Нет, я не студент.",
+"Yo'q, men talaba emasman.",
+"🙅‍♂️",
+"нет (javob) + не (emas)",
+[
+"Не, я нет студент.",
+"Нет, я нет студент."
+]
+],
+[
+910809,
+"Когда урок?",
+"Dars qachon?",
+"⏰",
+"qachon → когда",
+[
+"Где урок?",
+"Кто урок?"
+]
+],
+[
+910810,
+"Как дела?",
+"Ishlar qalay?",
+"😊",
+"qanday → как",
+[
+"Что дела?",
+"Где дела?"
+]
+],
+[
+910811,
+"Почему ты не спишь?",
+"Nega uxlamayapsan?",
+"😳",
+"nega → почему; -ma → не",
+[
+"Почему ты нет спишь?",
+"Когда ты не спишь?"
+]
+],
+[
+910812,
+"Я не понимаю.",
+"Men tushunmayman.",
+"😕",
+"-ma → не",
+[
+"Я нет понимаю.",
+"Нет понимаю я."
+]
+]
+],
+"q": [
+[
+"Я ___ знаю.",
+"не",
+"нет",
+"ни",
+"-ma → не",
+"Я не знаю.",
+"Men bilmayman."
+],
+[
+"___, спасибо.",
+"Нет",
+"Не",
+"Ни",
+"yo'q (javob) → нет",
+"Нет, спасибо.",
+"Yo'q, rahmat."
+],
+[
+"Это ___ мой дом.",
+"не",
+"нет",
+"ни",
+"emas → не",
+"Это не мой дом.",
+"Bu mening uyim emas."
+],
+[
+"___ это? (nima)",
+"Что",
+"Кто",
+"Где",
+"nima → что",
+"Что это?",
+"Bu nima?"
+],
+[
+"___ это? (kim)",
+"Кто",
+"Что",
+"Как",
+"kim → кто",
+"Кто это?",
+"Bu kim?"
+],
+[
+"___ ты? (qayerda)",
+"Где",
+"Куда",
+"Когда",
+"qayerda → где",
+"Где ты?",
+"Qayerdasan?"
+],
+[
+"___ урок? (qachon)",
+"Когда",
+"Где",
+"Кто",
+"qachon → когда",
+"Когда урок?",
+"Dars qachon?"
+],
+[
+"___ дела? (qanday)",
+"Как",
+"Что",
+"Где",
+"qanday → как",
+"Как дела?",
+"Ishlar qalay?"
+],
+[
+"Нет, я ___ студент.",
+"не",
+"нет",
+"ни",
+"emas → не",
+"Нет, я не студент.",
+"Yo'q, men talaba emasman."
+],
+[
+"___ ты не спишь? (nega)",
+"Почему",
+"Когда",
+"Кто",
+"nega → почему",
+"Почему ты не спишь?",
+"Nega uxlamayapsan?"
+]
+],
+"bins": [
+[
+"b",
+"",
+"не"
+],
+[
+"r",
+"",
+"нет"
+]
+],
+"box": [
+[
+"Я … знаю.",
+0,
+"bilmayman",
+"fe'l oldida → не"
+],
+[
+"…, спасибо.",
+1,
+"yo'q, rahmat",
+"alohida javob → нет"
+],
+[
+"Это … мой дом.",
+0,
+"uyim emas",
+"emas → не"
+],
+[
+"Я … понимаю.",
+0,
+"tushunmayman",
+"fe'l oldida → не"
+],
+[
+"Ты студент? — …",
+1,
+"yo'q",
+"alohida javob → нет"
+],
+[
+"Он … врач.",
+0,
+"shifokor emas",
+"emas → не"
+],
+[
+"…, я не хочу.",
+1,
+"yo'q, xohlamayman",
+"javob → нет"
+],
+[
+"Мне … нравится.",
+0,
+"yoqmaydi",
+"so'z oldida → не"
+],
+[
+"Я … работаю.",
+0,
+"ishlamayman",
+"fe'l oldida → не"
+],
+[
+"Это чай? — …, это кофе.",
+1,
+"yo'q, bu kofe",
+"javob → нет"
+],
+[
+"Мы … дома.",
+0,
+"uyda emasmiz",
+"emas → не"
+],
+[
+"Ты хочешь? — …",
+1,
+"yo'q",
+"javob → нет"
+],
+[
+"Она … студентка.",
+0,
+"talaba emas",
+"emas → не"
+],
+[
+"Я … курю.",
+0,
+"chekmayman",
+"fe'l oldida → не"
+],
+[
+"…, это не так.",
+1,
+"yo'q, unday emas",
+"javob → нет"
+],
+[
+"Они … знают.",
+0,
+"bilishmaydi",
+"fe'l oldida → не"
+],
+[
+"Это Москва? — …",
+1,
+"yo'q",
+"javob → нет"
+],
+[
+"Здесь … холодно.",
+0,
+"sovuq emas",
+"emas → не"
+]
+]
 }
 ]
 }
