@@ -10534,6 +10534,569 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-a2-10",
+"lv": "A2",
+"o": 10,
+"t": "Grammatika: делать или сделать?",
+"s": "Fe'l turi: jarayon yoki natija. «O'qidim» va «o'qib bo'ldim» farqi",
+"rule": [
+[
+"b",
+"jarayon, takror, odat (НСВ)",
+"делать · читать",
+"Я читал два часа."
+],
+[
+"r",
+"natija, bir marta, tugadi (СВ)",
+"сделать · прочитать",
+"Я прочитал книгу."
+],
+[
+"g",
+"juftlar: old qo'shimcha yoki boshqa so'z",
+"писать — написать",
+"покупать — купить"
+],
+[
+"y",
+"СВ ning kelasi zamoni — буду siz!",
+"прочитаю",
+"Завтра я позвоню."
+]
+],
+"rnote": "Signal so'zlar: каждый день, часто, долго → jarayon. Уже, наконец, вчера (bir marta) → natija",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🎯",
+"t": "Делал или сделал?"
+},
+"say": "Salom! Bu — rus tilining eng mashhur siri. Har bir fe'lning ikkita «egizagi» bor: **делать** va **сделать**, **читать** va **прочитать**. Ikkalasi ham «qilmoq», «o'qimoq». Farqi nimada? Xursand bo'ling: o'zbek tilida ham xuddi shu farq bor! Hozir ko'rsataman."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"kitob [o'qidim] (ikki soat)",
+"jarayon — читал",
+"b"
+],
+"b": [
+"kitobni [o'qib chiqdim]",
+"natija — прочитал",
+"r"
+]
+},
+"say": "O'zbekchada ayting: «Kecha ikki soat kitob o'qidim» — jarayon haqida, tugatganmi noma'lum. «Kitobni o'qib chiqdim» — natija, tugadi! Ruschada xuddi shu: **Я читал два часа** — jarayon. **Я прочитал книгу** — o'qib chiqdim, natija bor.",
+"ask": {
+"q": "«Uy vazifasini qilib bo'ldim» (natija)?",
+"o": [
+"Я сделал домашнее задание.",
+"Я делал домашнее задание.",
+"Я буду делать домашнее задание."
+],
+"ok": "Barakalla! Natija — сделал.",
+"no": "«Qilib bo'ldim» — natija: сделал."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[каждый день] читаю",
+"har kuni — jarayon",
+"b"
+],
+[
+"[часто] звонил",
+"tez-tez — takror",
+"b"
+],
+[
+"[уже] прочитал",
+"allaqachon — natija",
+"r"
+],
+[
+"[наконец] купил",
+"nihoyat — natija",
+"r"
+]
+]
+},
+"say": "Signal so'zlar yordam beradi. **каждый день** — har kuni, **часто** — tez-tez, **долго** — uzoq vaqt: bular jarayon, demak **делать**. **уже** — allaqachon, **наконец** — nihoyat: bular natija, demak **сделать**.",
+"ask": {
+"q": "Я каждый день ___ маме. (qo'ng'iroq qilaman)",
+"o": [
+"звоню",
+"позвоню",
+"позвонил"
+],
+"ok": "Zo'r! Har kuni — takror: звоню.",
+"no": "каждый день — takror: звоню."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"делать → [с]делать",
+"qilmoq",
+"b"
+],
+[
+"писать → [на]писать",
+"yozmoq",
+"b"
+],
+[
+"звонить → [по]звонить",
+"qo'ng'iroq qilmoq",
+"b"
+],
+[
+"покупать → [купить]",
+"sotib olmoq — boshqa so'z",
+"r"
+]
+]
+},
+"say": "Juftlar qanday yasaladi? Ko'pincha oldiga kichik qo'shimcha: **с-делать, на-писать, про-читать, по-звонить**. Ba'zan esa butunlay boshqacha: **покупать — купить**, **говорить — сказать**. Bularni juft-juft yodlash kerak."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Я [буду] звонить.",
+"jarayon: qo'ng'iroq qilib turaman",
+"b"
+],
+"b": [
+"Я [позвоню].",
+"bir marta: qo'ng'iroq qilaman",
+"r"
+]
+},
+"say": "Eng qiziq joyi — kelasi zamon. Natija turi **буду** siz ishlaydi: **Я позвоню тебе завтра** — ertaga senga qo'ng'iroq qilaman (bir marta). **Я прочитаю книгу** — kitobni o'qib chiqaman. «Буду позвонить» — xato!",
+"ask": {
+"q": "«Ertaga qo'ng'iroq qilaman» (bir marta)?",
+"o": [
+"Завтра я позвоню.",
+"Завтра я буду позвонить.",
+"Завтра я позвонил."
+],
+"ok": "Ajoyib! позвоню — буду siz.",
+"no": "Natija turi буду siz: Завтра я позвоню."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🔄",
+"jarayon",
+"делать"
+],
+[
+"r",
+"✅",
+"natija",
+"сделать"
+]
+],
+"fly": [
+"уже",
+"r",
+"natija"
+]
+},
+"say": "Oddiy savol bering: «Natija bormi? Tugadimi? Bir martami?» — ha bo'lsa **сделать**. «Jarayonmi, takrormi, odatmi?» — ha bo'lsa **делать**. Shu ikki quti bilan o'ynaymiz!",
+"ask": {
+"q": "Он долго ___ письмо. (uzoq yozdi)",
+"o": [
+"писал",
+"написал",
+"напишет"
+],
+"ok": "Qoyil! долго — jarayon: писал.",
+"no": "долго — jarayon: Он долго писал письмо."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **jarayon, takror, odat** — делать, читать, звонить. **Natija, bir marta, tugadi** — сделать, прочитать, позвонить. Signal: каждый день, часто, долго — jarayon; уже, наконец — natija. Natija turining kelasi zamoni **буду** siz: позвоню. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+931001,
+"Я прочитал эту книгу.",
+"Bu kitobni o'qib chiqdim.",
+"📗",
+"natija → прочитал",
+[
+"Я читал эту книгу вчера весь.",
+"Я буду прочитать эту книгу."
+]
+],
+[
+931002,
+"Я читал два часа.",
+"Ikki soat o'qidim.",
+"⏳",
+"jarayon → читал",
+[
+"Я прочитал два часа.",
+"Я прочитаю два часа."
+]
+],
+[
+931003,
+"Я каждый день звоню маме.",
+"Har kuni onamga qo'ng'iroq qilaman.",
+"📞",
+"takror → звоню",
+[
+"Я каждый день позвоню маме.",
+"Я каждый день позвонил маме."
+]
+],
+[
+931004,
+"Завтра я позвоню тебе.",
+"Ertaga senga qo'ng'iroq qilaman.",
+"📱",
+"bir marta, kelasi → позвоню",
+[
+"Завтра я буду позвонить тебе.",
+"Завтра я позвонил тебе."
+]
+],
+[
+931005,
+"Я уже сделал задание.",
+"Vazifani allaqachon qilib bo'ldim.",
+"✅",
+"уже → сделал",
+[
+"Я уже делаю задание.",
+"Я уже буду сделать задание."
+]
+],
+[
+931006,
+"Наконец я купил машину.",
+"Nihoyat mashina sotib oldim.",
+"🚗",
+"наконец → купил",
+[
+"Наконец я покупал машину.",
+"Наконец я буду купить машину."
+]
+],
+[
+931007,
+"Она часто писала письма.",
+"U tez-tez xat yozardi.",
+"✉️",
+"часто → писала",
+[
+"Она часто написала письма.",
+"Она часто напишет письма."
+]
+],
+[
+931008,
+"Что ты делаешь?",
+"Nima qilyapsan?",
+"❓",
+"hozir, jarayon → делаешь",
+[
+"Что ты сделаешь сейчас?",
+"Что ты сделал сейчас делаешь?"
+]
+],
+[
+931009,
+"Скажи мне правду.",
+"Menga rostini ayt.",
+"🗣️",
+"bir marta → скажи",
+[
+"Говори мне правду один раз.",
+"Скажешь мне правду вчера."
+]
+],
+[
+931010,
+"Я напишу тебе вечером.",
+"Kechqurun senga yozaman.",
+"✍️",
+"bir marta → напишу",
+[
+"Я буду написать тебе вечером.",
+"Я написал тебе вечером завтра."
+]
+],
+[
+931011,
+"Мы долго ждали автобус.",
+"Avtobusni uzoq kutdik.",
+"🚌",
+"долго → ждали",
+[
+"Мы долго подождали автобус.",
+"Мы долго подождём автобус."
+]
+],
+[
+931012,
+"Я обычно покупаю хлеб здесь.",
+"Odatda nonni shu yerdan olaman.",
+"🍞",
+"odat → покупаю",
+[
+"Я обычно куплю хлеб здесь.",
+"Я обычно купил хлеб здесь."
+]
+]
+],
+"q": [
+[
+"Я ___ эту книгу. (o'qib chiqdim)",
+"прочитал",
+"читал",
+"читаю",
+"natija",
+"Я прочитал эту книгу.",
+"Kitobni o'qib chiqdim."
+],
+[
+"Я ___ два часа. (o'qidim)",
+"читал",
+"прочитал",
+"прочитаю",
+"jarayon",
+"Я читал два часа.",
+"Ikki soat o'qidim."
+],
+[
+"Я каждый день ___ маме.",
+"звоню",
+"позвоню",
+"позвонил",
+"takror",
+"Я каждый день звоню маме.",
+"Har kuni qo'ng'iroq qilaman."
+],
+[
+"Завтра я ___ тебе.",
+"позвоню",
+"позвонил",
+"буду позвонить",
+"bir marta, kelasi",
+"Завтра я позвоню тебе.",
+"Ertaga qo'ng'iroq qilaman."
+],
+[
+"Я уже ___ задание.",
+"сделал",
+"делаю",
+"делал долго",
+"уже → natija",
+"Я уже сделал задание.",
+"Vazifani qilib bo'ldim."
+],
+[
+"Наконец я ___ машину.",
+"купил",
+"покупал",
+"покупаю",
+"наконец → natija",
+"Наконец я купил машину.",
+"Nihoyat mashina oldim."
+],
+[
+"Она часто ___ письма.",
+"писала",
+"написала",
+"напишет",
+"часто → jarayon",
+"Она часто писала письма.",
+"Tez-tez xat yozardi."
+],
+[
+"Я ___ тебе вечером. (yozaman)",
+"напишу",
+"написал",
+"буду написать",
+"bir marta, kelasi",
+"Я напишу тебе вечером.",
+"Kechqurun yozaman."
+],
+[
+"Мы долго ___ автобус.",
+"ждали",
+"подождали",
+"подождём",
+"долго → jarayon",
+"Мы долго ждали автобус.",
+"Uzoq kutdik."
+],
+[
+"Я обычно ___ хлеб здесь.",
+"покупаю",
+"куплю",
+"купил",
+"odat → jarayon",
+"Я обычно покупаю хлеб здесь.",
+"Odatda shu yerdan olaman."
+]
+],
+"bins": [
+[
+"b",
+"🔄",
+"jarayon: делать"
+],
+[
+"r",
+"✅",
+"natija: сделать"
+]
+],
+"box": [
+[
+"каждый день …",
+0,
+"har kuni",
+"takror"
+],
+[
+"уже …",
+1,
+"allaqachon",
+"natija"
+],
+[
+"долго …",
+0,
+"uzoq vaqt",
+"jarayon"
+],
+[
+"наконец …",
+1,
+"nihoyat",
+"natija"
+],
+[
+"часто …",
+0,
+"tez-tez",
+"takror"
+],
+[
+"я прочитал всю книгу",
+1,
+"o'qib chiqdim",
+"natija"
+],
+[
+"обычно …",
+0,
+"odatda",
+"odat"
+],
+[
+"завтра позвоню (bir marta)",
+1,
+"qo'ng'iroq qilaman",
+"bir marta"
+],
+[
+"весь вечер …",
+0,
+"kech bo'yi",
+"jarayon"
+],
+[
+"я написал письмо — вот оно!",
+1,
+"yozib bo'ldim",
+"natija"
+],
+[
+"иногда …",
+0,
+"ba'zan",
+"takror"
+],
+[
+"сразу …",
+1,
+"darhol",
+"bir marta"
+],
+[
+"я читал, когда ты пришёл",
+0,
+"o'qiyotgan edim",
+"jarayon"
+],
+[
+"вдруг …",
+1,
+"birdan",
+"bir marta"
+],
+[
+"всегда …",
+0,
+"doim",
+"odat"
+],
+[
+"я купил хлеб, вот он",
+1,
+"olib keldim",
+"natija"
+],
+[
+"два часа …",
+0,
+"ikki soat",
+"jarayon"
+],
+[
+"за час сделал",
+1,
+"bir soatda bitirdim",
+"natija"
+],
+[
+"раньше часто …",
+0,
+"ilgari tez-tez",
+"takror"
+],
+[
+"один раз …",
+1,
+"bir marta",
+"bir marta"
+]
+]
 }
 ]
 }
