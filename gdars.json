@@ -5306,6 +5306,564 @@
 "ko'p → были"
 ]
 ]
+},
+{
+"id": "ru-a2-1",
+"lv": "A2",
+"o": 1,
+"t": "Grammatika: Кого? Что? — вижу маму, люблю брата",
+"s": "Tushum kelishigi: o'zbekchadagi «-ni». «Onamni ko'ryapman», «kitobni o'qiyapman»",
+"rule": [
+[
+"r",
+"-а → -у, -я → -ю (ayol)",
+"маму",
+"Я вижу маму."
+],
+[
+"b",
+"jonli erkak: + а / -я",
+"брата",
+"Я люблю брата."
+],
+[
+"g",
+"jonsiz erkak, o'rta, -ь: o'zgarmaydi",
+"дом",
+"Я вижу дом."
+]
+],
+"rnote": "Кого? Что? = Kimni? Nimani? — fe'l «kimni/nimani» so'rasa, so'z o'zgaradi",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "👀",
+"t": "Я вижу маму!"
+},
+"say": "Salom! Men Rumiyo. Bugun rus tilining eng ko'p ishlatiladigan qoidalaridan birini ochamiz. Lola bozorda onasini ko'rib qoldi va do'stiga aytmoqchi: «Onamni ko'ryapman!» Ruschada bu «Я вижу маму». Diqqat qiling: мама emas, маму! Nega? Hozir bilib olasiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ona[ni] ko'ryapman",
+"o'zbekcha: -ni",
+"b"
+],
+"b": [
+"вижу мам[у]",
+"ruscha: -а → -у",
+"r"
+]
+},
+"say": "O'zbekchada ham shunday: «ona» emas, «onaNI ko'ryapman» deymiz. Ruschada «-ni» o'rniga so'z oxiri o'zgaradi: **мама — маму**, **книга — книгу**, **вода — воду**. Savol: **Кого? Что?** — kimni? nimani?",
+"ask": {
+"q": "«Men kitobni o'qiyapman» — Я читаю ___.",
+"o": [
+"книгу",
+"книга",
+"книги"
+],
+"ok": "Barakalla! Nimani? — книгу.",
+"no": "Nimani o'qiyapman? -а → -у: книгу."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"мам[а] → мам[у]",
+"-а → -у",
+"r"
+],
+[
+"Тан[я] → Тан[ю]",
+"-я → -ю",
+"r"
+],
+[
+"пес[ня] → пес[ню]",
+"qo'shiq",
+"r"
+]
+]
+},
+"say": "Ayol jinsidagi so'zlar: **-а** bo'lsa **-у** ga, **-я** bo'lsa **-ю** ga aylanadi. **Я люблю Таню**, **Я слушаю песню** — qo'shiqni tinglayapman. Juda oddiy: oxirgi harf almashadi xolos.",
+"ask": {
+"q": "Я жду ___. (Таня)",
+"o": [
+"Таню",
+"Таня",
+"Тану"
+],
+"ok": "Zo'r! -я → -ю: Таню.",
+"no": "-я bilan tugasa -ю: Я жду Таню."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Я вижу [дом].",
+"uy — jonsiz: o'zgarmaydi",
+"g"
+],
+"b": [
+"Я вижу брат[а].",
+"aka — jonli: + а",
+"b"
+]
+},
+"say": "Erkak jinsi bilan qiziq: jonsiz narsa — o'zgarmaydi: **Я вижу дом**, **Я читаю журнал**. Lekin jonli bo'lsa — odam yoki hayvon — **-а** qo'shiladi: **Я вижу брата**, **Я жду друга**, **Я вижу кота**. Rus tili jonli va jonsizni shunday ajratadi.",
+"ask": {
+"q": "Я жду ___. (друг)",
+"o": [
+"друга",
+"друг",
+"другу"
+],
+"ok": "Ajoyib! Do'st — jonli, + а: друга.",
+"no": "друг — jonli erkak, -а qo'shiladi: Я жду друга."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[окно] → окно",
+"o'rta jins — o'zgarmaydi",
+"g"
+],
+[
+"[дверь] → дверь",
+"-ь ayol — o'zgarmaydi",
+"g"
+],
+[
+"[учител]ь → учител[я]",
+"jonli, -ь erkak: -я",
+"b"
+]
+]
+},
+"say": "O'rta jins — **окно, письмо** — o'zgarmaydi: **Я пишу письмо**. Yumshoq belgili ayol so'zlari ham o'zgarmaydi: **Я открываю дверь**. Jonli erkak -ь bilan tugasa — **-я**: **Я знаю учителя** — o'qituvchini taniyman.",
+"ask": {
+"q": "Я открываю ___. (окно)",
+"o": [
+"окно",
+"окна",
+"окну"
+],
+"ok": "Qoyil! O'rta jins o'zgarmaydi.",
+"no": "окно — o'rta jins, o'zgarmaydi: Я открываю окно."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"r",
+"👩",
+"-у / -ю",
+"мама → маму"
+],
+[
+"b",
+"👨",
+"+ а / -я",
+"брат → брата"
+],
+[
+"g",
+"🏠",
+"o'zgarmaydi",
+"дом, окно"
+]
+],
+"fly": [
+"папа",
+"r",
+"папу"
+]
+},
+"say": "Eng muhim sir: qoida so'zning OXIRIGA qaraydi. **-а** bilan tugagan har qanday so'z — hatto erkak bo'lsa ham — **-у** ga o'zgaradi: **папа — папу**, **дедушка — дедушку**. Uchta quti: -у/-ю, + а, va o'zgarmaydi."
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: fe'l «kimni? nimani?» so'rasa: **-а → -у**, **-я → -ю**: маму, Таню. Jonli erkak: **+ а**: брата, друга. Jonsiz erkak, o'rta jins va **-ь** — o'zgarmaydi: дом, окно, дверь. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+930101,
+"Я вижу маму.",
+"Men onamni ko'ryapman.",
+"👩",
+"мама → маму",
+[
+"Я вижу мама.",
+"Я вижу маме."
+]
+],
+[
+930102,
+"Я читаю книгу.",
+"Men kitob o'qiyapman.",
+"📖",
+"книга → книгу",
+[
+"Я читаю книга.",
+"Я читаю книги."
+]
+],
+[
+930103,
+"Я люблю брата.",
+"Men akamni yaxshi ko'raman.",
+"👦",
+"jonli erkak: брат → брата",
+[
+"Я люблю брат.",
+"Я люблю брату."
+]
+],
+[
+930104,
+"Мы ждём друга.",
+"Biz do'stimizni kutyapmiz.",
+"⏳",
+"друг → друга",
+[
+"Мы ждём друг.",
+"Мы ждём другу."
+]
+],
+[
+930105,
+"Я пью воду.",
+"Men suv ichyapman.",
+"💧",
+"вода → воду",
+[
+"Я пью вода.",
+"Я пью воды."
+]
+],
+[
+930106,
+"Он открывает окно.",
+"U derazani ochyapti.",
+"🪟",
+"окно — o'zgarmaydi",
+[
+"Он открывает окну.",
+"Он открывает окна."
+]
+],
+[
+930107,
+"Я слушаю музыку.",
+"Men musiqa tinglayapman.",
+"🎵",
+"музыка → музыку",
+[
+"Я слушаю музыка.",
+"Я слушаю музыке."
+]
+],
+[
+930108,
+"Ты знаешь Таню?",
+"Tanyani taniysanmi?",
+"🙋‍♀️",
+"Таня → Таню",
+[
+"Ты знаешь Таня?",
+"Ты знаешь Тану?"
+]
+],
+[
+930109,
+"Я покупаю хлеб.",
+"Men non sotib olyapman.",
+"🍞",
+"хлеб — jonsiz, o'zgarmaydi",
+[
+"Я покупаю хлеба.",
+"Я покупаю хлебу."
+]
+],
+[
+930110,
+"Она любит папу.",
+"U dadasini yaxshi ko'radi.",
+"👨",
+"папа → папу (-а → -у)",
+[
+"Она любит папа.",
+"Она любит папы."
+]
+],
+[
+930111,
+"Я знаю учителя.",
+"Men o'qituvchini taniyman.",
+"👨‍🏫",
+"учитель → учителя",
+[
+"Я знаю учитель.",
+"Я знаю учителю."
+]
+],
+[
+930112,
+"Закрой дверь, пожалуйста.",
+"Eshikni yopib qo'y, iltimos.",
+"🚪",
+"дверь — o'zgarmaydi",
+[
+"Закрой дверю, пожалуйста.",
+"Закрой двери, пожалуйста."
+]
+]
+],
+"q": [
+[
+"Я вижу ___. (мама)",
+"маму",
+"мама",
+"маме",
+"-а → -у",
+"Я вижу маму.",
+"Onamni ko'ryapman."
+],
+[
+"Я читаю ___. (книга)",
+"книгу",
+"книга",
+"книги",
+"-а → -у",
+"Я читаю книгу.",
+"Kitob o'qiyapman."
+],
+[
+"Я люблю ___. (брат)",
+"брата",
+"брат",
+"брату",
+"jonli erkak → + а",
+"Я люблю брата.",
+"Akamni yaxshi ko'raman."
+],
+[
+"Мы ждём ___. (друг)",
+"друга",
+"друг",
+"другу",
+"jonli erkak → + а",
+"Мы ждём друга.",
+"Do'stimizni kutyapmiz."
+],
+[
+"Он открывает ___. (окно)",
+"окно",
+"окну",
+"окна",
+"o'rta jins — o'zgarmaydi",
+"Он открывает окно.",
+"U derazani ochyapti."
+],
+[
+"Ты знаешь ___? (Таня)",
+"Таню",
+"Таня",
+"Тану",
+"-я → -ю",
+"Ты знаешь Таню?",
+"Tanyani taniysanmi?"
+],
+[
+"Я покупаю ___. (хлеб)",
+"хлеб",
+"хлеба",
+"хлебу",
+"jonsiz erkak — o'zgarmaydi",
+"Я покупаю хлеб.",
+"Non sotib olyapman."
+],
+[
+"Она любит ___. (папа)",
+"папу",
+"папа",
+"папы",
+"-а → -у (erkak bo'lsa ham)",
+"Она любит папу.",
+"U dadasini yaxshi ko'radi."
+],
+[
+"Я пью ___. (вода)",
+"воду",
+"вода",
+"воды",
+"-а → -у",
+"Я пью воду.",
+"Suv ichyapman."
+],
+[
+"Закрой ___. (дверь)",
+"дверь",
+"дверю",
+"двери",
+"-ь ayol — o'zgarmaydi",
+"Закрой дверь.",
+"Eshikni yop."
+]
+],
+"bins": [
+[
+"r",
+"👩",
+"-у / -ю"
+],
+[
+"b",
+"👨",
+"+ а / -я"
+],
+[
+"g",
+"🏠",
+"o'zgarmaydi"
+]
+],
+"box": [
+[
+"вижу (мама)",
+0,
+"onamni",
+"мама → маму"
+],
+[
+"люблю (брат)",
+1,
+"akamni",
+"брат → брата"
+],
+[
+"вижу (дом)",
+2,
+"uyni",
+"jonsiz — дом"
+],
+[
+"читаю (книга)",
+0,
+"kitobni",
+"книга → книгу"
+],
+[
+"жду (друг)",
+1,
+"do'stni",
+"друг → друга"
+],
+[
+"открываю (окно)",
+2,
+"derazani",
+"o'rta — окно"
+],
+[
+"знаю (Таня)",
+0,
+"Tanyani",
+"Таня → Таню"
+],
+[
+"знаю (учитель)",
+1,
+"o'qituvchini",
+"учитель → учителя"
+],
+[
+"закрываю (дверь)",
+2,
+"eshikni",
+"-ь — дверь"
+],
+[
+"люблю (папа)",
+0,
+"dadamni",
+"папа → папу"
+],
+[
+"вижу (кот)",
+1,
+"mushukni",
+"jonli: кот → кота"
+],
+[
+"покупаю (хлеб)",
+2,
+"nonni",
+"jonsiz — хлеб"
+],
+[
+"пью (вода)",
+0,
+"suvni",
+"вода → воду"
+],
+[
+"жду (Иван)",
+1,
+"Ivanni",
+"Иван → Ивана"
+],
+[
+"пишу (письмо)",
+2,
+"xatni",
+"o'rta — письмо"
+],
+[
+"слушаю (песня)",
+0,
+"qo'shiqni",
+"песня → песню"
+],
+[
+"встречаю (сын)",
+1,
+"o'g'limni",
+"сын → сына"
+],
+[
+"смотрю (фильм)",
+2,
+"filmni",
+"jonsiz — фильм"
+],
+[
+"люблю (бабушка)",
+0,
+"buvimni",
+"бабушка → бабушку"
+],
+[
+"вижу (врач)",
+1,
+"shifokorni",
+"врач → врача"
+]
+]
 }
 ]
 }
