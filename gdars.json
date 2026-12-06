@@ -21051,14 +21051,14 @@
 },
 "say": "Bir vaqtda bo'layotgan ikki harakat — **НСВ** fe'ldan **-я** (yoki **-а**): **они слушают → слушая** — tinglab, tinglayotib. **Слушая музыку, я работаю** — musiqa tinglab ishlayman. **читая** — o'qib, **гуляя** — sayr qilib, **улыбаясь** — jilmayib.",
 "ask": {
-"q": "«Choy ichib, gaplashdik» (bir vaqtda, пить → пьют)?",
+"q": "«Parkda sayr qilib, gaplashdik» (гулять → гуляют)?",
 "o": [
-"Мы разговаривали, пья чай.",
-"Мы разговаривали, выпив чай всё время.",
-"Мы разговаривали, пили чай пья."
+"Мы разговаривали, гуляя по парку.",
+"Мы разговаривали, погуляв по парку всё время.",
+"Мы разговаривали, гуляем по парку."
 ],
-"ok": "Barakalla! пьют → пья (bir vaqtda).",
-"no": "Bir vaqtda — НСВ + -я: пья."
+"ok": "Barakalla! гуляют → гуляя (bir vaqtda).",
+"no": "Bir vaqtda — НСВ + -я: гуляя."
 }
 },
 {
