@@ -24336,6 +24336,527 @@
 "кто-нибудь"
 ]
 ]
+},
+{
+"id": "ru-b2-10",
+"lv": "B2",
+"o": 10,
+"t": "Grammatika: никто не… и некого…",
+"s": "Inkor olmoshlar: «Hech kim kelmadi», «So'raydigan hech kim yo'q», «Qiladigan ish yo'q»",
+"rule": [
+[
+"r",
+"hech kim … -ma (ikki inkor!)",
+"никто не · ничего не · нигде не",
+"Никто не пришёл."
+],
+[
+"b",
+"…digan hech kim/narsa yo'q",
+"некого · нечего · некуда + -ть",
+"Мне некого спросить."
+],
+[
+"g",
+"kimga? + не- …",
+"мне нечего делать",
+"Ему некуда идти."
+],
+[
+"y",
+"predlog o'rtada",
+"ни с кем · не с кем",
+"Я ни с кем не говорил."
+]
+],
+"rnote": "Ruschada ikki inkor = inkor: Никто не пришёл (o'zbekcha ham: Hech kim kelMAdi)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🚫",
+"t": "Никто"
+},
+"say": "Salom! Lola ziyofat uyushtirdi, lekin: «Hech kim kelmadi!» Va keyin: «Gaplashadigan hech kimim yo'q». Ikkita o'xshash, lekin har xil tuzilma. Xushxabar: o'zbekcha kabi ruschada ham ikki inkor ishlatiladi — «hech kim kelMAdi» = **никто НЕ пришёл**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Hech kim] kel[ma]di.",
+"o'zbekcha: ikki inkor",
+"b"
+],
+"b": [
+"[Никто] [не] пришёл.",
+"ruscha ham: ни- + не",
+"r"
+]
+},
+"say": "**ни-** so'zlari doim **не** bilan: **Никто не пришёл** — hech kim kelmadi. **Я ничего не знаю** — hech narsa bilmayman. **Я нигде не был** — hech qayerda bo'lmaganman. **Я никогда не курил** — hech qachon chekmaganman. Ingliz tilidan farqli — bu to'g'ri!",
+"ask": {
+"q": "«Men hech narsa ko'rmadim»?",
+"o": [
+"Я ничего не видел.",
+"Я ничего видел.",
+"Я не что-то видел."
+],
+"ok": "Barakalla! ничего + не.",
+"no": "ни- doim не bilan: Я ничего не видел."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"So'ray[digan] hech kim yo'q.",
+"…digan hech kim yo'q",
+"b"
+],
+"b": [
+"[Некого] спросить.",
+"не- + -ть",
+"y"
+]
+},
+"say": "Ikkinchi tuzilma — «…digan hech kim/narsa yo'q»: **не-** (urg'u bilan!) + fe'lning **-ть** shakli: **Некого спросить** — so'raydigan hech kim yo'q. **Нечего делать** — qiladigan ish yo'q. **Некуда идти** — boradigan joy yo'q. Bu yerda **не** alohida yo'q!",
+"ask": {
+"q": "«Qiladigan ish yo'q»?",
+"o": [
+"Нечего делать.",
+"Ничего не делать.",
+"Нечего не делать."
+],
+"ok": "Zo'r! нечего + делать.",
+"no": "…digan narsa yo'q — нечего делать."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Мне] некого спросить.",
+"menda so'raydigan odam yo'q",
+"g"
+],
+[
+"[Ему] некуда идти.",
+"uning boradigan joyi yo'q",
+"g"
+],
+[
+"[Нам] нечего бояться.",
+"qo'rqadigan narsamiz yo'q",
+"g"
+]
+]
+},
+"say": "Kimda yo'q — **kimga?** kelishigi: **Мне некого спросить** — so'raydigan odamim yo'q. **Ему некуда идти** — uning boradigan joyi yo'q. **Нам нечего бояться** — bizning qo'rqadigan narsamiz yo'q. O'tgan zamon: **было**: **Мне нечего было сказать**.",
+"ask": {
+"q": "«Uning boradigan joyi yo'q»?",
+"o": [
+"Ему некуда идти.",
+"Он некуда идти.",
+"Ему никуда не идти."
+],
+"ok": "Ajoyib! Kimga? — ему некуда.",
+"no": "Ему некуда идти."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Я [ни с кем] не говорил.",
+"hech kim bilan gaplashmadim",
+"r"
+],
+"b": [
+"Мне [не с кем] говорить.",
+"gaplashadigan hech kimim yo'q",
+"y"
+]
+},
+"say": "Predlog bo'lsa — u o'rtaga kiradi: **ни с кем** — hech kim bilan, **ни о чём** — hech narsa haqida. **Я ни о чём не жалею** — hech narsadan afsuslanmayman. **не с кем, не о чем**: **Мне не с кем поговорить** — gaplashadigan hech kimim yo'q.",
+"ask": {
+"q": "«Hech narsadan afsuslanmayman»?",
+"o": [
+"Я ни о чём не жалею.",
+"Я о ничём не жалею.",
+"Я ни о чём жалею."
+],
+"ok": "Qoyil! ни о чём не.",
+"no": "Predlog o'rtada: ни о чём не жалею."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: «hech kim … -ma» — **ни- + не**: никто не пришёл, ничего не знаю. «…digan hech kim yo'q» — **не- + -ть**: некого спросить, нечего делать. Kimda — **мне, ему**. Predlog o'rtada: ни с кем, не с кем. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+951001,
+"Никто не пришёл.",
+"Hech kim kelmadi.",
+"🚫",
+"ни- + не",
+[
+"Никто пришёл.",
+"Некто не пришёл."
+]
+],
+[
+951002,
+"Я ничего не знаю.",
+"Hech narsa bilmayman.",
+"🤷",
+"ничего + не",
+[
+"Я ничего знаю.",
+"Я нечего не знаю."
+]
+],
+[
+951003,
+"Мне некого спросить.",
+"So'raydigan odamim yo'q.",
+"🙋",
+"некого + -ть",
+[
+"Мне никого не спросить.",
+"Я некого спросить."
+]
+],
+[
+951004,
+"Нечего делать.",
+"Qiladigan ish yo'q.",
+"😐",
+"нечего + делать",
+[
+"Ничего не делать.",
+"Нечего не делать."
+]
+],
+[
+951005,
+"Я никогда не курил.",
+"Hech qachon chekmaganman.",
+"🚭",
+"никогда + не",
+[
+"Я никогда курил.",
+"Я некогда не курил."
+]
+],
+[
+951006,
+"Ему некуда идти.",
+"Uning boradigan joyi yo'q.",
+"🏚️",
+"некуда + идти",
+[
+"Он некуда идти.",
+"Ему никуда не идти."
+]
+],
+[
+951007,
+"Я ни с кем не говорил.",
+"Hech kim bilan gaplashmadim.",
+"🤐",
+"ни с кем + не",
+[
+"Я с никем не говорил.",
+"Я ни с кем говорил."
+]
+],
+[
+951008,
+"Мне не с кем поговорить.",
+"Gaplashadigan hech kimim yo'q.",
+"😔",
+"не с кем + -ть",
+[
+"Мне ни с кем поговорить.",
+"Мне с некем поговорить."
+]
+],
+[
+951009,
+"Я ни о чём не жалею.",
+"Hech narsadan afsuslanmayman.",
+"😌",
+"ни о чём + не",
+[
+"Я о ничём не жалею.",
+"Я ни о чём жалею."
+]
+],
+[
+951010,
+"Нам нечего бояться.",
+"Qo'rqadigan narsamiz yo'q.",
+"💪",
+"нечего + бояться",
+[
+"Нам ничего не бояться.",
+"Мы нечего бояться."
+]
+],
+[
+951011,
+"Я нигде не был.",
+"Hech qayerda bo'lmadim.",
+"🏠",
+"нигде + не",
+[
+"Я нигде был.",
+"Я негде не был."
+]
+],
+[
+951012,
+"Мне нечего было сказать.",
+"Aytadigan gapim yo'q edi.",
+"😶",
+"нечего было",
+[
+"Мне ничего не было сказать.",
+"Я нечего было сказать."
+]
+]
+],
+"q": [
+[
+"Никто ___ пришёл.",
+"не",
+"ни",
+"—",
+"ни- + не",
+"Никто не пришёл.",
+"Hech kim kelmadi."
+],
+[
+"Я ___ не знаю.",
+"ничего",
+"нечего",
+"что-то",
+"hech narsa … -ma",
+"Я ничего не знаю.",
+"Hech narsa bilmayman."
+],
+[
+"Мне ___ спросить.",
+"некого",
+"никого не",
+"кого-то",
+"…digan hech kim yo'q",
+"Мне некого спросить.",
+"So'raydigan yo'q."
+],
+[
+"___ делать. (qiladigan ish yo'q)",
+"Нечего",
+"Ничего не",
+"Нечего не",
+"не- + -ть",
+"Нечего делать.",
+"Ish yo'q."
+],
+[
+"Я ___ не курил.",
+"никогда",
+"некогда",
+"когда-то",
+"hech qachon",
+"Я никогда не курил.",
+"Hech chekmaganman."
+],
+[
+"___ некуда идти.",
+"Ему",
+"Он",
+"Его",
+"kimga? → ему",
+"Ему некуда идти.",
+"Boradigan joyi yo'q."
+],
+[
+"Я ни с кем ___ говорил.",
+"не",
+"ни",
+"—",
+"ни- + не",
+"Я ни с кем не говорил.",
+"Hech kim bilan."
+],
+[
+"Мне ___ поговорить.",
+"не с кем",
+"ни с кем",
+"с некем",
+"…digan yo'q",
+"Мне не с кем поговорить.",
+"Gaplashadigan yo'q."
+],
+[
+"Я ни о чём ___ жалею.",
+"не",
+"ни",
+"—",
+"ни- + не",
+"Я ни о чём не жалею.",
+"Afsuslanmayman."
+],
+[
+"Нам ___ бояться.",
+"нечего",
+"ничего не",
+"что-то",
+"не- + -ть",
+"Нам нечего бояться.",
+"Qo'rqadigan narsa yo'q."
+]
+],
+"bins": [
+[
+"r",
+"🚫",
+"ни- … не (hech … -ma)"
+],
+[
+"y",
+"🕳️",
+"не- + -ть (…digan yo'q)"
+]
+],
+"box": [
+[
+"Hech kim kelmadi",
+0,
+"ни-",
+"никто не"
+],
+[
+"So'raydigan hech kim yo'q",
+1,
+"не-",
+"некого"
+],
+[
+"Hech narsa bilmayman",
+0,
+"ни-",
+"ничего не"
+],
+[
+"Qiladigan ish yo'q",
+1,
+"не-",
+"нечего"
+],
+[
+"Hech qachon chekmaganman",
+0,
+"ни-",
+"никогда не"
+],
+[
+"Boradigan joy yo'q",
+1,
+"не-",
+"некуда"
+],
+[
+"Hech qayerda bo'lmadim",
+0,
+"ни-",
+"нигде не"
+],
+[
+"Qo'rqadigan narsa yo'q",
+1,
+"не-",
+"нечего"
+],
+[
+"Hech kim bilan gaplashmadim",
+0,
+"ни-",
+"ни с кем не"
+],
+[
+"Gaplashadigan hech kim yo'q",
+1,
+"не-",
+"не с кем"
+],
+[
+"Hech narsadan afsuslanmayman",
+0,
+"ни-",
+"ни о чём не"
+],
+[
+"Aytadigan gap yo'q",
+1,
+"не-",
+"нечего"
+],
+[
+"Hech kimni ko'rmadim",
+0,
+"ни-",
+"никого не"
+],
+[
+"Kutadigan hech kim yo'q",
+1,
+"не-",
+"некого"
+],
+[
+"Hech qayerga bormadim",
+0,
+"ни-",
+"никуда не"
+],
+[
+"O'tiradigan joy yo'q",
+1,
+"не-",
+"негде"
+],
+[
+"Hech kimga aytmadim",
+0,
+"ни-",
+"никому не"
+],
+[
+"Yeydigan narsa yo'q",
+1,
+"не-",
+"нечего"
+],
+[
+"Hech narsa yemadim",
+0,
+"ни-",
+"ничего не"
+],
+[
+"Shoshiladigan joy yo'q",
+1,
+"не-",
+"некуда"
+]
+]
 }
 ]
 }
