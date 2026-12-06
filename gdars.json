@@ -17687,6 +17687,551 @@
 "выходите"
 ]
 ]
+},
+{
+"id": "ru-b1-10",
+"lv": "B1",
+"o": 10,
+"t": "Grammatika: через, назад, на, за — vaqt",
+"s": "«Bir soatdan keyin», «ikki kun oldin», «bir haftaga», «bir soat ichida», «shanbalari»",
+"rule": [
+[
+"g",
+"…dan keyin (kelajakda)",
+"через + vaqt",
+"через час"
+],
+[
+"r",
+"… oldin (o'tmishda)",
+"vaqt + назад",
+"два дня назад"
+],
+[
+"b",
+"…ga (muddatga)",
+"на + vaqt",
+"на неделю"
+],
+[
+"y",
+"… ichida (ulgurdim)",
+"за + vaqt",
+"за час"
+]
+],
+"rnote": "по + kun: по субботам — shanbalari. в + kun: в субботу — shanba kuni. назад — so'zdan KEYIN keladi!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⏳",
+"t": "через час"
+},
+"say": "Salom! Lola telefonda: «Bir soatdan keyin kelaman. Ikki kun oldin Moskvadan qaytdim. Bir haftaga Samarqandga ketyapman. Bu kitobni bir kunda o'qib chiqdim». Vaqt haqida gapirish uchun to'rtta kichik so'z kerak. Ular o'zbekcha qo'shimchalarga juda o'xshaydi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[через] час",
+"bir soatdan keyin",
+"g"
+],
+"b": [
+"час [назад]",
+"bir soat oldin",
+"r"
+]
+},
+"say": "**через** — …dan keyin, kelajakda: **Я приду через час** — bir soatdan keyin kelaman. **назад** — … oldin, o'tmishda, va u vaqtdan KEYIN turadi: **Он ушёл час назад** — u bir soat oldin ketdi. **Два года назад** — ikki yil oldin.",
+"ask": {
+"q": "«Uch kun oldin»?",
+"o": [
+"три дня назад",
+"назад три дня",
+"через три дня"
+],
+"ok": "Barakalla! назад — oxirida.",
+"no": "Oldin — назад, vaqtdan keyin: три дня назад."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[на] неделю",
+"bir haftaga (muddat)",
+"b"
+],
+"b": [
+"[за] неделю",
+"bir hafta ichida (ulgurish)",
+"y"
+]
+},
+"say": "**на** — qancha muddatga: **Я еду в Самарканд на неделю** — Samarqandga bir haftaga ketyapman. **Дай книгу на день** — kitobni bir kunga ber. **за** — qancha vaqtda ulgurdim: **Я прочитал книгу за день** — kitobni bir kunda o'qib chiqdim.",
+"ask": {
+"q": "«Ikki haftaga ta'tilga ketyapman»?",
+"o": [
+"Я еду в отпуск на две недели.",
+"Я еду в отпуск за две недели.",
+"Я еду в отпуск через две недели назад."
+],
+"ok": "Zo'r! Muddat — на.",
+"no": "Qancha muddatga — на две недели."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"g",
+"⏩",
+"через",
+"…dan keyin"
+],
+[
+"r",
+"⏪",
+"назад",
+"… oldin"
+],
+[
+"b",
+"📆",
+"на",
+"…ga (muddat)"
+],
+[
+"y",
+"⏱️",
+"за",
+"… ichida"
+]
+],
+"fly": [
+"за час",
+"y",
+"ulgurdim"
+]
+},
+"say": "To'rtta quti: **через** — kelajakka, **назад** — o'tmishga, **на** — muddat, **за** — tezlik, ulgurish. **За час я всё сделал, через час уйду на два дня** — bir soatda hammasini qildim, bir soatdan keyin ikki kunga ketaman!",
+"ask": {
+"q": "«U imtihonga bir oyda tayyorlandi»?",
+"o": [
+"Она подготовилась к экзамену за месяц.",
+"Она подготовилась к экзамену на месяц.",
+"Она подготовилась к экзамену месяц через."
+],
+"ok": "Ajoyib! Ulgurish — за.",
+"no": "Qancha vaqtda ulgurdi — за месяц."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[в] субботу",
+"shanba kuni (bir marta)",
+"b"
+],
+"b": [
+"[по] субботам",
+"shanbalari (har doim)",
+"g"
+]
+},
+"say": "Hafta kunlari: **в субботу** — shanba kuni (bu shanba). **по субботам** — shanbalari, har shanba: **По субботам я играю в футбол** — shanbalari futbol o'ynayman. O'zbekcha **-lari** = ruscha **по … -ам**.",
+"ask": {
+"q": "«Yakshanbalari dam olaman»?",
+"o": [
+"По воскресеньям я отдыхаю.",
+"В воскресенья я отдыхаю каждый.",
+"На воскресенье я отдыхаю всегда."
+],
+"ok": "Qoyil! Har yakshanba — по воскресеньям.",
+"no": "…lari — по воскресеньям."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **через час** — bir soatdan keyin. **час назад** — bir soat oldin. **на неделю** — bir haftaga. **за день** — bir kunda (ulgurdim). **в субботу** — shanba kuni, **по субботам** — shanbalari. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+941001,
+"Я приду через час.",
+"Bir soatdan keyin kelaman.",
+"⏩",
+"keyin → через",
+[
+"Я приду час назад.",
+"Я приду на час через."
+]
+],
+[
+941002,
+"Он ушёл час назад.",
+"U bir soat oldin ketdi.",
+"⏪",
+"oldin → назад",
+[
+"Он ушёл назад час.",
+"Он ушёл через час назад."
+]
+],
+[
+941003,
+"Я еду в Самарканд на неделю.",
+"Samarqandga bir haftaga ketyapman.",
+"📆",
+"muddat → на",
+[
+"Я еду в Самарканд за неделю.",
+"Я еду в Самарканд неделю назад на."
+]
+],
+[
+941004,
+"Я прочитал книгу за день.",
+"Kitobni bir kunda o'qib chiqdim.",
+"📖",
+"ulgurdim → за",
+[
+"Я прочитал книгу на день.",
+"Я прочитал книгу через день за."
+]
+],
+[
+941005,
+"Два года назад я жил в Бухаре.",
+"Ikki yil oldin Buxoroda yashardim.",
+"🕌",
+"oldin → назад",
+[
+"Назад два года я жил в Бухаре.",
+"Через два года я жил в Бухаре."
+]
+],
+[
+941006,
+"По субботам я играю в футбол.",
+"Shanbalari futbol o'ynayman.",
+"⚽",
+"har shanba → по",
+[
+"В субботам я играю в футбол.",
+"На субботы я играю в футбол."
+]
+],
+[
+941007,
+"Дай мне книгу на день.",
+"Kitobingni bir kunga ber.",
+"🤲",
+"muddat → на",
+[
+"Дай мне книгу за день.",
+"Дай мне книгу день назад."
+]
+],
+[
+941008,
+"Через неделю у меня экзамен.",
+"Bir haftadan keyin imtihonim bor.",
+"📝",
+"keyin → через",
+[
+"Неделю назад у меня будет экзамен.",
+"За неделю у меня экзамен будет потом."
+]
+],
+[
+941009,
+"В субботу мы идём в кино.",
+"Shanba kuni kinoga boramiz.",
+"🎬",
+"bu shanba → в",
+[
+"По субботу мы идём в кино.",
+"На субботу мы идём в кино сейчас."
+]
+],
+[
+941010,
+"Она выучила стихи за час.",
+"U she'rni bir soatda yodladi.",
+"📜",
+"ulgurdi → за",
+[
+"Она выучила стихи на час.",
+"Она выучила стихи час через."
+]
+],
+[
+941011,
+"Мы переехали сюда год назад.",
+"Bu yerga bir yil oldin ko'chib keldik.",
+"📦",
+"oldin → назад",
+[
+"Мы переехали сюда через год назад.",
+"Мы переехали сюда назад год."
+]
+],
+[
+941012,
+"Я взял машину на три дня.",
+"Mashinani uch kunga oldim.",
+"🚗",
+"muddat → на",
+[
+"Я взял машину за три дня.",
+"Я взял машину три дня через."
+]
+]
+],
+"q": [
+[
+"Я приду ___ час.",
+"через",
+"назад",
+"за",
+"keyin → через",
+"Я приду через час.",
+"Bir soatdan keyin."
+],
+[
+"Он ушёл час ___.",
+"назад",
+"через",
+"на",
+"oldin → назад",
+"Он ушёл час назад.",
+"Bir soat oldin."
+],
+[
+"Я еду в Самарканд ___ неделю.",
+"на",
+"за",
+"через назад",
+"muddat → на",
+"Я еду в Самарканд на неделю.",
+"Bir haftaga."
+],
+[
+"Я прочитал книгу ___ день.",
+"за",
+"на",
+"назад",
+"ulgurdim → за",
+"Я прочитал книгу за день.",
+"Bir kunda."
+],
+[
+"Два года ___ я жил в Бухаре.",
+"назад",
+"через",
+"за",
+"oldin → назад",
+"Два года назад я жил в Бухаре.",
+"Ikki yil oldin."
+],
+[
+"___ субботам я играю в футбол.",
+"По",
+"В",
+"На",
+"har shanba → по",
+"По субботам я играю в футбол.",
+"Shanbalari."
+],
+[
+"___ неделю у меня экзамен.",
+"Через",
+"Назад",
+"За",
+"keyin → через",
+"Через неделю у меня экзамен.",
+"Bir haftadan keyin."
+],
+[
+"___ субботу мы идём в кино.",
+"В",
+"По",
+"За",
+"bu shanba → в",
+"В субботу мы идём в кино.",
+"Shanba kuni."
+],
+[
+"Она выучила стихи ___ час.",
+"за",
+"на",
+"через назад",
+"ulgurdi → за",
+"Она выучила стихи за час.",
+"Bir soatda."
+],
+[
+"Я взял машину ___ три дня.",
+"на",
+"за",
+"назад",
+"muddat → на",
+"Я взял машину на три дня.",
+"Uch kunga."
+]
+],
+"bins": [
+[
+"g",
+"⏩",
+"через"
+],
+[
+"r",
+"⏪",
+"назад"
+],
+[
+"b",
+"📆",
+"на"
+],
+[
+"y",
+"⏱️",
+"за"
+]
+],
+"box": [
+[
+"bir soatdan keyin",
+0,
+"kelajak",
+"через час"
+],
+[
+"bir soat oldin",
+1,
+"o'tmish",
+"час назад"
+],
+[
+"bir haftaga (ketyapman)",
+2,
+"muddat",
+"на неделю"
+],
+[
+"bir kunda (o'qib chiqdim)",
+3,
+"ulgurish",
+"за день"
+],
+[
+"ikki kundan keyin",
+0,
+"kelajak",
+"через два дня"
+],
+[
+"uch yil oldin",
+1,
+"o'tmish",
+"три года назад"
+],
+[
+"bir oyga (ijaraga)",
+2,
+"muddat",
+"на месяц"
+],
+[
+"bir soatda (yetib keldik)",
+3,
+"ulgurish",
+"за час"
+],
+[
+"besh daqiqadan keyin",
+0,
+"kelajak",
+"через пять минут"
+],
+[
+"bir hafta oldin",
+1,
+"o'tmish",
+"неделю назад"
+],
+[
+"ikki kunga (kitob ber)",
+2,
+"muddat",
+"на два дня"
+],
+[
+"bir yilda (tilni o'rgandi)",
+3,
+"ulgurish",
+"за год"
+],
+[
+"bir yildan keyin",
+0,
+"kelajak",
+"через год"
+],
+[
+"o'n daqiqa oldin",
+1,
+"o'tmish",
+"десять минут назад"
+],
+[
+"yozga (dachaga ketdi)",
+2,
+"muddat",
+"на лето"
+],
+[
+"besh daqiqada (pishirdi)",
+3,
+"ulgurish",
+"за пять минут"
+],
+[
+"bir oydan keyin",
+0,
+"kelajak",
+"через месяц"
+],
+[
+"kecha emas, ikki kun oldin",
+1,
+"o'tmish",
+"два дня назад"
+],
+[
+"bir kechaga (mehmonxona)",
+2,
+"muddat",
+"на ночь"
+],
+[
+"bir haftada (ta'mirladi)",
+3,
+"ulgurish",
+"за неделю"
+]
+]
 }
 ]
 }
