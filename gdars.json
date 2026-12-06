@@ -23801,6 +23801,541 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-b2-9",
+"lv": "B2",
+"o": 9,
+"t": "Grammatika: кто-то или кто-нибудь?",
+"s": "Noaniq olmoshlar: «kimdir qo'ng'iroq qildi» va «birortasi qo'ng'iroq qildimi?»",
+"rule": [
+[
+"b",
+"-то: aniq bor, lekin noma'lum",
+"кто-то · что-то · где-то",
+"Кто-то звонил."
+],
+[
+"r",
+"-нибудь: istalgan, birorta (savol, buyruq, kelajak)",
+"кто-нибудь · что-нибудь",
+"Кто-нибудь звонил?"
+],
+[
+"g",
+"o'tgan zamon fakti → -то",
+"Он что-то сказал.",
+""
+],
+[
+"y",
+"savol, iltimos, kelajak → -нибудь",
+"Купи что-нибудь.",
+""
+]
+],
+"rnote": "-то = «kimdir» (bor, lekin bilmayman). -нибудь = «birorta, kim bo'lsa ham» (bormi-yo'qmi noma'lum)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "❓",
+"t": "Кто-то? Кто-нибудь?"
+},
+"say": "Salom! Lola uyga keldi: «Onajon, kimdir qo'ng'iroq qildi». Onasi kechqurun: «Birortasi qo'ng'iroq qildimi?» O'zbekchada **kimdir** va **birortasi** — ikki xil ma'no. Ruschada ham: **кто-то** va **кто-нибудь**. Farqni sezsangiz, nutqingiz juda tabiiy bo'ladi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Кто-то] звонил.",
+"kimdir qo'ng'iroq qildi (aniq bo'ldi)",
+"b"
+],
+"b": [
+"[Кто-нибудь] звонил?",
+"birortasi qo'ng'iroq qildimi?",
+"r"
+]
+},
+"say": "**-то** — aniq bor, faqat kimligini bilmayman: **Кто-то звонил** — kimdir qo'ng'iroq qildi (telefon jiringladi, fakt!). **-нибудь** — bormi-yo'qmi noma'lum, «birorta»: **Кто-нибудь звонил?** — birortasi qo'ng'iroq qildimi?",
+"ask": {
+"q": "Eshik taqilladi: «Kimdir keldi»",
+"o": [
+"Кто-то пришёл.",
+"Кто-нибудь пришёл.",
+"Никто пришёл."
+],
+"ok": "Barakalla! Fakt — кто-то.",
+"no": "Aniq kimdir keldi — кто-то."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[что-то] / [что-нибудь]",
+"nimadir / biror narsa",
+"b"
+],
+[
+"[где-то] / [где-нибудь]",
+"qayerdadir / biror joyda",
+"b"
+],
+[
+"[когда-то] / [когда-нибудь]",
+"qachondir / qachon bo'lsa ham",
+"b"
+],
+[
+"[какой-то] / [какой-нибудь]",
+"qandaydir / biror",
+"b"
+]
+]
+},
+"say": "Bu juft har bir so'roq so'zda bor: **что-то / что-нибудь**, **где-то / где-нибудь**, **когда-то / когда-нибудь**, **какой-то / какой-нибудь**. **Я где-то видел его** — uni qayerdadir ko'rganman. **Поедем куда-нибудь!** — biror joyga boraylik!",
+"ask": {
+"q": "«Uni qayerdadir ko'rganman»?",
+"o": [
+"Я где-то его видел.",
+"Я где-нибудь его видел.",
+"Я нигде его видел."
+],
+"ok": "Zo'r! Fakt — где-то.",
+"no": "Aniq ko'rganman, joy noma'lum — где-то."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"📍",
+"-то",
+"fakt, aniq bor"
+],
+[
+"r",
+"🎲",
+"-нибудь",
+"savol, iltimos, kelajak"
+]
+],
+"fly": [
+"Купи …!",
+"r",
+"что-нибудь"
+]
+},
+"say": "Oddiy belgi: o'tgan zamon, fakt — ko'pincha **-то**: **Он что-то сказал** — u nimadir dedi. Savol, buyruq, kelajak, «har qanday» — **-нибудь**: **Купи что-нибудь поесть** — yeyishga biror narsa ol. **Ты когда-нибудь был в Париже?** — hech Parijda bo'lganmisan?",
+"ask": {
+"q": "«Yeyishga biror narsa ol»?",
+"o": [
+"Купи что-нибудь поесть.",
+"Купи что-то поесть всегда.",
+"Купи ничего поесть."
+],
+"ok": "Ajoyib! Buyruq — что-нибудь.",
+"no": "Iltimos, istalgan narsa — что-нибудь."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ты [когда-нибудь] был в Москве?",
+"hech … bo'lganmisan?",
+"r"
+],
+"b": [
+"Я [когда-то] жил в Москве.",
+"qachondir yashaganman",
+"b"
+]
+},
+"say": "Tajriba savoli — **когда-нибудь**: **Ты когда-нибудь пробовал плов?** — hech palov tatib ko'rganmisan? (Inglizchadagi **ever**!) Javobda — **когда-то**: **Да, я когда-то жил в Ташкенте** — ha, qachondir Toshkentda yashaganman.",
+"ask": {
+"q": "«Hech dengizda suzganmisan?»",
+"o": [
+"Ты когда-нибудь плавал в море?",
+"Ты когда-то плавал в море?",
+"Ты никогда плавал в море?"
+],
+"ok": "Qoyil! Savol — когда-нибудь.",
+"no": "Tajriba savoli — когда-нибудь."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **-то** — aniq bor, lekin noma'lum (kimdir, nimadir): кто-то звонил. **-нибудь** — birorta, istalgan (savol, iltimos, kelajak): кто-нибудь звонил? Juftlar: что, где, когда, какой. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+950901,
+"Кто-то звонил тебе.",
+"Senga kimdir qo'ng'iroq qildi.",
+"📞",
+"fakt → кто-то",
+[
+"Кто-нибудь звонил тебе вчера точно.",
+"Никто звонил тебе."
+]
+],
+[
+950902,
+"Кто-нибудь звонил?",
+"Birortasi qo'ng'iroq qildimi?",
+"❓",
+"savol → кто-нибудь",
+[
+"Кто-то звонил ли?",
+"Никто звонил?"
+]
+],
+[
+950903,
+"Я где-то видел его.",
+"Uni qayerdadir ko'rganman.",
+"👀",
+"fakt → где-то",
+[
+"Я где-нибудь видел его.",
+"Я нигде видел его."
+]
+],
+[
+950904,
+"Купи что-нибудь поесть.",
+"Yeyishga biror narsa ol.",
+"🛒",
+"buyruq → что-нибудь",
+[
+"Купи что-то поесть всегда.",
+"Купи ничего поесть."
+]
+],
+[
+950905,
+"Он что-то сказал.",
+"U nimadir dedi.",
+"🗣️",
+"fakt → что-то",
+[
+"Он что-нибудь сказал.",
+"Он ничто сказал."
+]
+],
+[
+950906,
+"Ты когда-нибудь был в Париже?",
+"Hech Parijda bo'lganmisan?",
+"🗼",
+"tajriba savoli",
+[
+"Ты когда-то был в Париже?",
+"Ты никогда был в Париже?"
+]
+],
+[
+950907,
+"Поедем куда-нибудь!",
+"Biror joyga boraylik!",
+"🚗",
+"taklif → куда-нибудь",
+[
+"Поедем куда-то всегда!",
+"Поедем никуда!"
+]
+],
+[
+950908,
+"Я когда-то жил в Ташкенте.",
+"Qachondir Toshkentda yashaganman.",
+"🏙️",
+"fakt → когда-то",
+[
+"Я когда-нибудь жил в Ташкенте.",
+"Я никогда жил в Ташкенте."
+]
+],
+[
+950909,
+"Тебе звонил какой-то мужчина.",
+"Senga qandaydir erkak qo'ng'iroq qildi.",
+"👨",
+"fakt → какой-то",
+[
+"Тебе звонил какой-нибудь мужчина.",
+"Тебе звонил никакой мужчина."
+]
+],
+[
+950910,
+"Спроси кого-нибудь.",
+"Birortasidan so'ra.",
+"🙋",
+"buyruq → кого-нибудь",
+[
+"Спроси кого-то всегда.",
+"Спроси никого."
+]
+],
+[
+950911,
+"Мне кто-то помог.",
+"Menga kimdir yordam berdi.",
+"🤝",
+"fakt → кто-то",
+[
+"Мне кто-нибудь помог.",
+"Мне никто помог."
+]
+],
+[
+950912,
+"Если что-нибудь случится, позвони.",
+"Biror narsa bo'lsa, qo'ng'iroq qil.",
+"🆘",
+"shart → что-нибудь",
+[
+"Если что-то случится всегда, позвони.",
+"Если ничего случится, позвони."
+]
+]
+],
+"q": [
+[
+"___ звонил тебе. (kimdir, fakt)",
+"Кто-то",
+"Кто-нибудь",
+"Никто",
+"fakt → -то",
+"Кто-то звонил тебе.",
+"Kimdir qo'ng'iroq qildi."
+],
+[
+"___ звонил? (birortasi)",
+"Кто-нибудь",
+"Кто-то",
+"Никто",
+"savol → -нибудь",
+"Кто-нибудь звонил?",
+"Birortasi?"
+],
+[
+"Я ___ видел его.",
+"где-то",
+"где-нибудь",
+"нигде",
+"fakt → -то",
+"Я где-то видел его.",
+"Qayerdadir ko'rganman."
+],
+[
+"Купи ___ поесть.",
+"что-нибудь",
+"что-то всегда",
+"ничего",
+"buyruq → -нибудь",
+"Купи что-нибудь поесть.",
+"Biror narsa ol."
+],
+[
+"Он ___ сказал.",
+"что-то",
+"что-нибудь",
+"ничто",
+"fakt → -то",
+"Он что-то сказал.",
+"Nimadir dedi."
+],
+[
+"Ты ___ был в Париже?",
+"когда-нибудь",
+"когда-то",
+"никогда",
+"tajriba savoli",
+"Ты когда-нибудь был в Париже?",
+"Hech bo'lganmisan?"
+],
+[
+"Поедем ___!",
+"куда-нибудь",
+"куда-то всегда",
+"никуда",
+"taklif → -нибудь",
+"Поедем куда-нибудь!",
+"Biror joyga!"
+],
+[
+"Я ___ жил в Ташкенте.",
+"когда-то",
+"когда-нибудь",
+"никогда",
+"fakt → -то",
+"Я когда-то жил в Ташкенте.",
+"Qachondir yashaganman."
+],
+[
+"Спроси ___.",
+"кого-нибудь",
+"кого-то всегда",
+"никого",
+"buyruq → -нибудь",
+"Спроси кого-нибудь.",
+"Birortasidan so'ra."
+],
+[
+"Мне ___ помог.",
+"кто-то",
+"кто-нибудь",
+"никто",
+"fakt → -то",
+"Мне кто-то помог.",
+"Kimdir yordam berdi."
+]
+],
+"bins": [
+[
+"b",
+"📍",
+"-то (kimdir, fakt)"
+],
+[
+"r",
+"🎲",
+"-нибудь (birorta)"
+]
+],
+"box": [
+[
+"Kimdir qo'ng'iroq qildi",
+0,
+"fakt",
+"кто-то"
+],
+[
+"Birortasi keldimi?",
+1,
+"savol",
+"кто-нибудь"
+],
+[
+"Qayerdadir ko'rganman",
+0,
+"fakt",
+"где-то"
+],
+[
+"Biror joyga boraylik",
+1,
+"taklif",
+"куда-нибудь"
+],
+[
+"U nimadir dedi",
+0,
+"fakt",
+"что-то"
+],
+[
+"Biror narsa ol",
+1,
+"buyruq",
+"что-нибудь"
+],
+[
+"Qachondir yashaganman",
+0,
+"fakt",
+"когда-то"
+],
+[
+"Hech bo'lganmisan?",
+1,
+"tajriba savoli",
+"когда-нибудь"
+],
+[
+"Qandaydir erkak keldi",
+0,
+"fakt",
+"какой-то"
+],
+[
+"Biror kitob ber",
+1,
+"iltimos",
+"какую-нибудь"
+],
+[
+"Kimdir yordam berdi",
+0,
+"fakt",
+"кто-то"
+],
+[
+"Birortasidan so'ra",
+1,
+"buyruq",
+"кого-нибудь"
+],
+[
+"Kimdir eshikni taqillatyapti",
+0,
+"fakt",
+"кто-то"
+],
+[
+"Biror narsa bo'lsa, qo'ng'iroq qil",
+1,
+"shart",
+"что-нибудь"
+],
+[
+"Nimadir yonyapti (hid)",
+0,
+"fakt",
+"что-то"
+],
+[
+"Biror savol bormi?",
+1,
+"savol",
+"какие-нибудь"
+],
+[
+"Telefonimni qayergadir qo'ydim",
+0,
+"fakt",
+"куда-то"
+],
+[
+"Qachondir Parijga boraman",
+1,
+"kelajak",
+"когда-нибудь"
+],
+[
+"Kimdir sening ismingni aytdi",
+0,
+"fakt",
+"кто-то"
+],
+[
+"Birov biladimi?",
+1,
+"savol",
+"кто-нибудь"
+]
+]
 }
 ]
 }
