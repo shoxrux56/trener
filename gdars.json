@@ -17149,6 +17149,544 @@
 "своего"
 ]
 ]
+},
+{
+"id": "ru-b1-9",
+"lv": "B1",
+"o": 9,
+"t": "Grammatika: пришёл, ушёл, вошёл, вышел",
+"s": "Old qo'shimchali harakat fe'llari: kelmoq, ketmoq, kirmoq, chiqmoq, o'tmoq",
+"rule": [
+[
+"g",
+"kelmoq",
+"при-: пришёл, приехал",
+"Он пришёл домой."
+],
+[
+"r",
+"ketmoq (butunlay)",
+"у-: ушёл, уехал",
+"Она уехала в Москву."
+],
+[
+"b",
+"kirmoq · chiqmoq",
+"в-: вошёл · вы-: вышел",
+"Он вышел из дома."
+],
+[
+"y",
+"o'tmoq · yaqinlashmoq",
+"пере-: перешёл · под-: подошёл",
+"Перейди улицу."
+]
+],
+"rnote": "идти → пришёл/ушёл (piyoda), ехать → приехал/уехал (transport). Old qo'shimcha = yo'nalish",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🚪",
+"t": "Пришёл! Ушёл!"
+},
+"say": "Salom! A2 da **идти** va **ехать** ni o'rgandik. Endi ularga kichik «yo'nalish belgilari» qo'shamiz: **при-** — kelmoq, **у-** — ketmoq, **в-** — kirmoq, **вы-** — chiqmoq. O'zbekchada ham alohida fe'llar: keldi, ketdi, kirdi, chiqdi. Mantiq bir xil!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[при]шёл — keldi",
+"при- → bu yerga",
+"g"
+],
+"b": [
+"[у]шёл — ketdi",
+"у- → bu yerdan",
+"r"
+]
+},
+"say": "**при-** — kelish, yetib kelish: **Он пришёл домой** — u uyga keldi. **Мама приехала из Ташкента** — onam Toshkentdan keldi. **у-** — ketish, uzoqlashish: **Он ушёл** — u ketdi. **Она уехала в Москву** — u Moskvaga jo'nab ketdi.",
+"ask": {
+"q": "«Akam kecha Samarqanddan keldi» (poyezdda)?",
+"o": [
+"Брат вчера приехал из Самарканда.",
+"Брат вчера уехал из Самарканда.",
+"Брат вчера пришёл из Самарканда на поезде."
+],
+"ok": "Barakalla! Keldi, transport — приехал.",
+"no": "Keldi — при-, poyezd — ехать: приехал."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[во]шёл — kirdi",
+"в- → ichkariga",
+"b"
+],
+"b": [
+"[вы]шел — chiqdi",
+"вы- → tashqariga",
+"b"
+]
+},
+"say": "**в-** — ichkariga kirish: **Он вошёл в комнату** — u xonaga kirdi. **вы-** — tashqariga chiqish: **Она вышла из дома** — u uydan chiqdi. Eslang: kirdi — **в** (ichiga), chiqdi — **вы** (tashqariga).",
+"ask": {
+"q": "«U (ayol) do'kondan chiqdi»?",
+"o": [
+"Она вышла из магазина.",
+"Она вошла из магазина.",
+"Она ушла в магазина."
+],
+"ok": "Zo'r! Chiqdi — вышла.",
+"no": "Chiqdi — вы-: вышла из магазина."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[пере]шёл улицу",
+"ko'chani kesib o'tdi",
+"y"
+],
+[
+"[под]ошёл к двери",
+"eshikka yaqinlashdi",
+"y"
+],
+[
+"[за]шёл в магазин",
+"do'konga kirib o'tdi",
+"y"
+]
+]
+},
+"say": "Yana uchtasi: **пере-** — kesib o'tish: **Перейди улицу** — ko'chani kesib o't. **под-** — yaqinlashish: **Он подошёл ко мне** — u menga yaqinlashdi. **за-** — yo'l-yo'lakay kirib o'tish: **Я зашёл в магазин** — do'konga kirib o'tdim.",
+"ask": {
+"q": "«Uyga ketayotib, do'konga kirib o'tdim»?",
+"o": [
+"По дороге домой я зашёл в магазин.",
+"По дороге домой я вышел в магазин.",
+"По дороге домой я ушёл в магазин."
+],
+"ok": "Ajoyib! Yo'l-yo'lakay — зашёл.",
+"no": "Kirib o'tdim — за-: зашёл."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"я [приду] завтра",
+"ertaga kelaman",
+"g"
+],
+[
+"он [уйдёт] в шесть",
+"oltida ketadi",
+"r"
+],
+[
+"[Приходи]!",
+"kel!",
+"g"
+]
+]
+},
+"say": "Bu fe'llar natija turi, demak kelasi zamon **буду** siz: **Я приду завтра** — ertaga kelaman. **Он уйдёт в шесть**. Buyruq ham chiroyli: **Приходи в гости!** — mehmonga kel! **Уходи!** — ket! **Входите!** — kiring!",
+"ask": {
+"q": "«Ertaga soat beshda kelaman»?",
+"o": [
+"Я приду завтра в пять.",
+"Я буду прийти завтра в пять.",
+"Я пришёл завтра в пять."
+],
+"ok": "Qoyil! приду — буду siz.",
+"no": "СВ kelasi — буду siz: Я приду."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **при-** kelmoq, **у-** ketmoq, **в-** kirmoq, **вы-** chiqmoq, **пере-** kesib o'tmoq, **под-** yaqinlashmoq, **за-** kirib o'tmoq. Piyoda — **-шёл**, transport — **-ехал**. Kelasi: **приду, уйду**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+940901,
+"Он пришёл домой поздно.",
+"U uyga kech keldi.",
+"🏠",
+"kelmoq → при-",
+[
+"Он ушёл домой поздно пришёл.",
+"Он вышел домой поздно."
+]
+],
+[
+940902,
+"Она уехала в Москву.",
+"U Moskvaga jo'nab ketdi.",
+"✈️",
+"ketmoq, transport → уехала",
+[
+"Она приехала в Москву из тут.",
+"Она ушла в Москву на самолёте."
+]
+],
+[
+940903,
+"Он вошёл в комнату.",
+"U xonaga kirdi.",
+"🚪",
+"kirmoq → в-",
+[
+"Он вышел в комнату.",
+"Он ушёл в комнату вошёл."
+]
+],
+[
+940904,
+"Она вышла из магазина.",
+"U do'kondan chiqdi.",
+"🛍️",
+"chiqmoq → вы-",
+[
+"Она вошла из магазина.",
+"Она пришла из магазина вышла."
+]
+],
+[
+940905,
+"Мама приехала из Ташкента.",
+"Onam Toshkentdan keldi.",
+"🚆",
+"kelmoq, transport → приехала",
+[
+"Мама уехала из Ташкента сюда.",
+"Мама пришла из Ташкента на поезде."
+]
+],
+[
+940906,
+"Перейди улицу здесь.",
+"Ko'chani shu yerdan kesib o't.",
+"🚸",
+"kesib o'tmoq → пере-",
+[
+"Выйди улицу здесь.",
+"Уйди улицу здесь."
+]
+],
+[
+940907,
+"Он подошёл ко мне.",
+"U menga yaqinlashdi.",
+"🚶",
+"yaqinlashmoq → под-",
+[
+"Он ушёл ко мне.",
+"Он вышел ко мне."
+]
+],
+[
+940908,
+"Я зашёл в магазин за хлебом.",
+"Non olgani do'konga kirib o'tdim.",
+"🍞",
+"kirib o'tmoq → за-",
+[
+"Я ушёл в магазин за хлебом.",
+"Я вышел в магазин за хлебом."
+]
+],
+[
+940909,
+"Я приду завтра в пять.",
+"Ertaga beshda kelaman.",
+"🕔",
+"kelasi → приду",
+[
+"Я буду прийти завтра в пять.",
+"Я пришёл завтра в пять."
+]
+],
+[
+940910,
+"Приходи в гости!",
+"Mehmonga kel!",
+"🏡",
+"buyruq → приходи",
+[
+"Уходи в гости!",
+"Выходи в гости!"
+]
+],
+[
+940911,
+"Поезд уже ушёл.",
+"Poyezd allaqachon ketdi.",
+"🚂",
+"ketdi → ушёл",
+[
+"Поезд уже пришёл ушёл.",
+"Поезд уже вышел ушёл."
+]
+],
+[
+940912,
+"Входите, пожалуйста!",
+"Kiring, iltimos!",
+"🙌",
+"kiring → входите",
+[
+"Выходите, пожалуйста, внутрь!",
+"Уходите, пожалуйста!"
+]
+]
+],
+"q": [
+[
+"Он ___ домой поздно. (keldi)",
+"пришёл",
+"ушёл",
+"вышел",
+"kelmoq → при-",
+"Он пришёл домой поздно.",
+"Kech keldi."
+],
+[
+"Она ___ в Москву. (jo'nab ketdi)",
+"уехала",
+"приехала",
+"вошла",
+"ketmoq, transport → у-",
+"Она уехала в Москву.",
+"Moskvaga ketdi."
+],
+[
+"Он ___ в комнату. (kirdi)",
+"вошёл",
+"вышел",
+"ушёл",
+"kirmoq → в-",
+"Он вошёл в комнату.",
+"Xonaga kirdi."
+],
+[
+"Она ___ из магазина. (chiqdi)",
+"вышла",
+"вошла",
+"пришла",
+"chiqmoq → вы-",
+"Она вышла из магазина.",
+"Do'kondan chiqdi."
+],
+[
+"Мама ___ из Ташкента. (keldi, poyezd)",
+"приехала",
+"пришла",
+"уехала",
+"kelmoq, transport",
+"Мама приехала из Ташкента.",
+"Onam keldi."
+],
+[
+"___ улицу здесь. (kesib o't)",
+"Перейди",
+"Выйди",
+"Уйди",
+"kesib o'tmoq → пере-",
+"Перейди улицу здесь.",
+"Kesib o't."
+],
+[
+"Он ___ ко мне. (yaqinlashdi)",
+"подошёл",
+"ушёл",
+"вышел",
+"yaqinlashmoq → под-",
+"Он подошёл ко мне.",
+"Yaqinlashdi."
+],
+[
+"Я ___ в магазин за хлебом. (kirib o'tdim)",
+"зашёл",
+"ушёл",
+"вышел",
+"kirib o'tmoq → за-",
+"Я зашёл в магазин за хлебом.",
+"Kirib o'tdim."
+],
+[
+"Я ___ завтра в пять. (kelaman)",
+"приду",
+"буду прийти",
+"пришёл",
+"СВ kelasi",
+"Я приду завтра в пять.",
+"Ertaga kelaman."
+],
+[
+"Поезд уже ___. (ketdi)",
+"ушёл",
+"пришёл",
+"вошёл",
+"ketdi → у-",
+"Поезд уже ушёл.",
+"Poyezd ketdi."
+]
+],
+"bins": [
+[
+"g",
+"➡️🏠",
+"при- (keldi)"
+],
+[
+"r",
+"🏠➡️",
+"у- (ketdi)"
+],
+[
+"b",
+"🚪⬅️",
+"в- (kirdi)"
+],
+[
+"y",
+"🚪➡️",
+"вы- (chiqdi)"
+]
+],
+"box": [
+[
+"U uyga keldi",
+0,
+"kelmoq",
+"пришёл"
+],
+[
+"U ishdan ketdi",
+1,
+"ketmoq",
+"ушёл"
+],
+[
+"U xonaga kirdi",
+2,
+"kirmoq",
+"вошёл"
+],
+[
+"U uydan chiqdi",
+3,
+"chiqmoq",
+"вышел"
+],
+[
+"Onam Toshkentdan keldi",
+0,
+"kelmoq",
+"приехала"
+],
+[
+"Akam Moskvaga jo'nadi",
+1,
+"ketmoq",
+"уехал"
+],
+[
+"Avtobusga chiqdi (ichiga)",
+2,
+"kirmoq",
+"вошёл в автобус"
+],
+[
+"Mashinadan tushdi",
+3,
+"chiqmoq",
+"вышел из машины"
+],
+[
+"Mehmonlar keldi",
+0,
+"kelmoq",
+"пришли"
+],
+[
+"Poyezd ketdi",
+1,
+"ketmoq",
+"ушёл"
+],
+[
+"O'qituvchi sinfga kirdi",
+2,
+"kirmoq",
+"вошёл в класс"
+],
+[
+"Bolalar maktabdan chiqdi",
+3,
+"chiqmoq",
+"вышли"
+],
+[
+"Xat keldi",
+0,
+"kelmoq",
+"пришло"
+],
+[
+"Ular dengizga jo'nadi",
+1,
+"ketmoq",
+"уехали"
+],
+[
+"Metroga kirdim",
+2,
+"kirmoq",
+"вошёл в метро"
+],
+[
+"Hovliga chiqdim",
+3,
+"chiqmoq",
+"вышел во двор"
+],
+[
+"Ertaga kelaman",
+0,
+"kelmoq",
+"приду"
+],
+[
+"Oltida ketaman",
+1,
+"ketmoq",
+"уйду"
+],
+[
+"Kiring!",
+2,
+"kirmoq",
+"входите"
+],
+[
+"Chiqing!",
+3,
+"chiqmoq",
+"выходите"
+]
+]
 }
 ]
 }
