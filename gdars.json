@@ -16614,6 +16614,541 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-b1-8",
+"lv": "B1",
+"o": 8,
+"t": "Grammatika: свой — «o'zining»",
+"s": "«U o'z xotinini sevadi» va «U uning (boshqaning) xotinini sevadi» — katta farq!",
+"rule": [
+[
+"g",
+"egasi — gapning egasi o'zi",
+"свой · своя · своё · свои",
+"Он любит свою жену."
+],
+[
+"r",
+"egasi — boshqa odam",
+"его · её · их",
+"Он любит его жену."
+],
+[
+"b",
+"я, ты, мы bilan — ikkalasi ham mumkin",
+"мой = свой",
+"Я взял свою (мою) книгу."
+],
+[
+"y",
+"свой kelishiklarda o'zgaradi",
+"своего · своему · своим",
+"со своим другом"
+]
+],
+"rnote": "свой = o'zbekcha «o'z…», «o'zining». U/ular haqida gapirganda juda muhim!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🪞",
+"t": "свой"
+},
+"say": "Salom! Diqqat bilan eshiting: «Ali uning mashinasini haydayapti». Kimning mashinasi? Alining o'zinikimi yoki boshqa birovnikimi? O'zbekchada aniq qilish uchun «**o'z** mashinasini» deymiz. Ruschada buning uchun maxsus so'z bor: **свой**. Usiz kulgili, hatto xavfli xatolar chiqadi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ali [o'z] xotinini sevadi.",
+"o'zining — свою",
+"g"
+],
+"b": [
+"Ali [uning] xotinini sevadi.",
+"boshqa birovning — его",
+"r"
+]
+},
+"say": "**Али любит свою жену** — Ali o'z xotinini sevadi. Hammasi joyida! **Али любит его жену** — Ali uning (boshqa erkakning) xotinini sevadi. Mojaro! Bitta so'z — butunlay boshqa hikoya. Shuning uchun **свой** juda muhim.",
+"ask": {
+"q": "«Lola o'z onasiga qo'ng'iroq qildi»?",
+"o": [
+"Лола позвонила своей маме.",
+"Лола позвонила её маме.",
+"Лола позвонила свою маму."
+],
+"ok": "Barakalla! O'z onasi — своей.",
+"no": "Egasi Lolaning o'zi — свой: своей маме."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"g",
+"🪞",
+"свой",
+"egasi — o'zi"
+],
+[
+"r",
+"👉",
+"его / её / их",
+"egasi — boshqa"
+]
+],
+"fly": [
+"он взял … книгу (o'zinikini)",
+"g",
+"свою"
+]
+},
+"say": "Qoida: egasi — gapning egasi o'zi bo'lsa — **свой**. Egasi boshqa odam bo'lsa — **его, её, их**. **Он взял свою книгу** — u o'z kitobini oldi. **Он взял её книгу** — u uning (ayolning) kitobini oldi.",
+"ask": {
+"q": "Ular o'z bolalarini maktabga olib borishdi: Они отвели ___ детей.",
+"o": [
+"своих",
+"их",
+"свои"
+],
+"ok": "Zo'r! O'z bolalari — своих.",
+"no": "Egasi — ular o'zi: своих детей."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[свой] друг",
+"erkak",
+"g"
+],
+[
+"[своя] машина",
+"ayol",
+"g"
+],
+[
+"[своё] место",
+"o'rta",
+"g"
+],
+[
+"[свои] дети",
+"ko'plik",
+"g"
+]
+]
+},
+"say": "**свой** sifat kabi o'zgaradi — **мой** bilan bir xil: **свой, своя, своё, свои**. Kelishiklarda ham: **своего, своему, со своим, о своём**. **Он гордится своим сыном** — u o'z o'g'li bilan faxrlanadi.",
+"ask": {
+"q": "«U (ayol) o'z do'sti bilan keldi»?",
+"o": [
+"Она пришла со своим другом.",
+"Она пришла со своей другом.",
+"Она пришла с её другом сама."
+],
+"ok": "Ajoyib! друг — erkak: со своим.",
+"no": "друг — erkak: со своим другом."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Я взял [мою] книгу.",
+"men bilan — mumkin",
+"b"
+],
+"b": [
+"Я взял [свою] книгу.",
+"bu ham to'g'ri",
+"g"
+]
+},
+"say": "Yengillik: **я, ты, мы, вы** bilan ikkalasi ham to'g'ri: **Я взял мою книгу** = **Я взял свою книгу**. Chalkashlik faqat **он, она, они** da bo'ladi, chunki «uning» kimniki ekanini bilib bo'lmaydi. Ular bilan doim o'ylang: o'zinikimi?",
+"ask": {
+"q": "Ali boshqa odam (Sardor)ning mashinasini oldi: «Ali uning mashinasini oldi»",
+"o": [
+"Али взял его машину.",
+"Али взял свою машину.",
+"Али взял своя машину."
+],
+"ok": "Qoyil! Boshqaning — его.",
+"no": "Egasi Sardor, boshqa odam — его машину."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: egasi — gap egasining o'zi — **свой, своя, своё, свои** (o'z…). Egasi boshqa — **его, её, их**. он/она/они bilan ayniqsa muhim! Kelishikda: своего, своему, своим. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+940801,
+"Он любит свою жену.",
+"U o'z xotinini sevadi.",
+"💑",
+"o'ziniki → свою",
+[
+"Он любит его жену своя.",
+"Он любит своя жену."
+]
+],
+[
+940802,
+"Лола позвонила своей маме.",
+"Lola o'z onasiga qo'ng'iroq qildi.",
+"📞",
+"o'ziniki → своей",
+[
+"Лола позвонила свою маму.",
+"Лола позвонила своя маме."
+]
+],
+[
+940803,
+"Он взял свою книгу.",
+"U o'z kitobini oldi.",
+"📕",
+"o'ziniki → свою",
+[
+"Он взял своя книгу.",
+"Он взял своей книгу."
+]
+],
+[
+940804,
+"Она пришла со своим другом.",
+"U o'z do'sti bilan keldi.",
+"🧑‍🤝‍🧑",
+"со своим",
+[
+"Она пришла со своей другом.",
+"Она пришла со свой другом."
+]
+],
+[
+940805,
+"Они отвели своих детей в школу.",
+"Ular o'z bolalarini maktabga olib borishdi.",
+"🏫",
+"ko'plik → своих",
+[
+"Они отвели свои детей в школу.",
+"Они отвели своим детей в школу."
+]
+],
+[
+940806,
+"Каждый думает о своём.",
+"Har kim o'zinikini o'ylaydi.",
+"💭",
+"о своём",
+[
+"Каждый думает о своем его.",
+"Каждый думает о свой."
+]
+],
+[
+940807,
+"Он гордится своим сыном.",
+"U o'z o'g'li bilan faxrlanadi.",
+"🏅",
+"своим сыном",
+[
+"Он гордится своего сыном.",
+"Он гордится свой сыном."
+]
+],
+[
+940808,
+"Я забыл свой телефон дома.",
+"Telefonimni uyda unutibman.",
+"📱",
+"мой = свой",
+[
+"Я забыл своя телефон дома.",
+"Я забыл своего телефон дома."
+]
+],
+[
+940809,
+"Она продала свою машину.",
+"U o'z mashinasini sotdi.",
+"🚗",
+"o'ziniki → свою",
+[
+"Она продала своя машину.",
+"Она продала своей машину."
+]
+],
+[
+940810,
+"Али взял его машину.",
+"Ali uning (boshqaning) mashinasini oldi.",
+"🔑",
+"boshqaniki → его",
+[
+"Али взял своя его машину.",
+"Али взял его своей машину."
+]
+],
+[
+940811,
+"Расскажи о своей семье.",
+"Oilang haqida gapirib ber.",
+"👨‍👩‍👧",
+"о своей семье",
+[
+"Расскажи о своя семье.",
+"Расскажи о свою семье."
+]
+],
+[
+940812,
+"Каждый должен знать своё место.",
+"Har kim o'z o'rnini bilishi kerak.",
+"📍",
+"место → своё",
+[
+"Каждый должен знать свой место.",
+"Каждый должен знать своя место."
+]
+]
+],
+"q": [
+[
+"Он любит ___ жену. (o'z)",
+"свою",
+"его",
+"своя",
+"o'ziniki → свою",
+"Он любит свою жену.",
+"O'z xotinini sevadi."
+],
+[
+"Лола позвонила ___ маме. (o'z)",
+"своей",
+"её",
+"свою",
+"kimga? → своей",
+"Лола позвонила своей маме.",
+"O'z onasiga."
+],
+[
+"Али взял ___ машину. (Sardorniki)",
+"его",
+"свою",
+"своя",
+"boshqaniki → его",
+"Али взял его машину.",
+"Uning mashinasini."
+],
+[
+"Она пришла со ___ другом.",
+"своим",
+"своей",
+"свой",
+"им → своим",
+"Она пришла со своим другом.",
+"O'z do'sti bilan."
+],
+[
+"Они отвели ___ детей.",
+"своих",
+"свои",
+"их сами",
+"ko'plik → своих",
+"Они отвели своих детей.",
+"O'z bolalarini."
+],
+[
+"Он гордится ___ сыном.",
+"своим",
+"своего",
+"свой",
+"им → своим",
+"Он гордится своим сыном.",
+"O'g'li bilan faxrlanadi."
+],
+[
+"Она продала ___ машину. (o'z)",
+"свою",
+"её",
+"своя",
+"o'ziniki → свою",
+"Она продала свою машину.",
+"O'z mashinasini sotdi."
+],
+[
+"Расскажи о ___ семье.",
+"своей",
+"своя",
+"свою",
+"о ком? → своей",
+"Расскажи о своей семье.",
+"Oilang haqida."
+],
+[
+"Каждый должен знать ___ место.",
+"своё",
+"свой",
+"своя",
+"место → своё",
+"Каждый должен знать своё место.",
+"O'z o'rnini."
+],
+[
+"Каждый думает о ___.",
+"своём",
+"свой",
+"своим",
+"о чём? → своём",
+"Каждый думает о своём.",
+"O'zinikini o'ylaydi."
+]
+],
+"bins": [
+[
+"g",
+"🪞",
+"свой (o'ziniki)"
+],
+[
+"r",
+"👉",
+"его / её (boshqaniki)"
+]
+],
+"box": [
+[
+"Ali o'z xotinini sevadi",
+0,
+"o'ziniki",
+"свою"
+],
+[
+"Ali do'stining xotinini maqtadi (uning)",
+1,
+"boshqaniki",
+"его"
+],
+[
+"Lola o'z onasiga qo'ng'iroq qildi",
+0,
+"o'ziniki",
+"своей"
+],
+[
+"Lola dugonasining onasini ko'rdi (uning)",
+1,
+"boshqaniki",
+"её"
+],
+[
+"U o'z kitobini oldi",
+0,
+"o'ziniki",
+"свою"
+],
+[
+"Bu Alining mashinasi. Uning mashinasi yangi.",
+1,
+"boshqa gap egasi",
+"его"
+],
+[
+"Ular o'z bolalarini olib ketdi",
+0,
+"o'ziniki",
+"своих"
+],
+[
+"Men ularning bolalarini ko'rdim",
+1,
+"boshqaniki",
+"их"
+],
+[
+"U o'z o'g'li bilan faxrlanadi",
+0,
+"o'ziniki",
+"своим"
+],
+[
+"Sardor ketdi. Ali uning mashinasini oldi.",
+1,
+"boshqaniki",
+"его"
+],
+[
+"U o'z oilasi haqida gapirdi",
+0,
+"o'ziniki",
+"своей"
+],
+[
+"Uning (ayol) oilasi katta",
+1,
+"gap egasi — oila",
+"её"
+],
+[
+"Ular o'z uyini sotdi",
+0,
+"o'ziniki",
+"свой"
+],
+[
+"Ularning uyi chiroyli",
+1,
+"gap egasi — uy",
+"их"
+],
+[
+"U o'z telefonini unutdi",
+0,
+"o'ziniki",
+"свой"
+],
+[
+"Men uning telefonini topdim",
+1,
+"boshqaniki",
+"его"
+],
+[
+"Har kim o'z ishini qilsin",
+0,
+"o'ziniki",
+"своё"
+],
+[
+"U (ayol) o'z ismini yozdi",
+0,
+"o'ziniki",
+"своё"
+],
+[
+"Men uning (ayol) ismini bilmayman",
+1,
+"boshqaniki",
+"её"
+],
+[
+"U o'z do'stini kutdi",
+0,
+"o'ziniki",
+"своего"
+]
+]
 }
 ]
 }
