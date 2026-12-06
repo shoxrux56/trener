@@ -15463,6 +15463,536 @@
 "boshqa"
 ]
 ]
+},
+{
+"id": "ru-b1-6",
+"lv": "B1",
+"o": 6,
+"t": "Grammatika: если и если бы",
+"s": "Shart gaplar: «Yomg'ir yog'sa, uyda qolaman» va «Pulim bo'lganida, mashina olardim»",
+"rule": [
+[
+"b",
+"real shart: -sa (bo'lishi mumkin)",
+"если + kelasi zamon",
+"Если будет время, я приду."
+],
+[
+"r",
+"xayoliy shart: -sa edi, …ar edim",
+"если бы + o'tgan, … бы + o'tgan",
+"Если бы я знал, я бы сказал."
+],
+[
+"g",
+"бы — ikkala qismda",
+"бы + o'tgan shakl",
+"я бы купил"
+],
+[
+"y",
+"muloyim istak",
+"Я бы хотел…",
+"Я бы хотел кофе."
+]
+],
+"rnote": "Kelajak haqida real shartda ikkala qismda ham kelasi zamon: Если ты позвонишь, я приду",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔮",
+"t": "Если…"
+},
+"say": "Salom! Lola: «Ertaga havo yaxshi bo'lsa, parkka boraman». Va orzu qilib: «Agar pulim ko'p bo'lganida, butun dunyoni aylanardim». Birinchisi — real, bo'lishi mumkin. Ikkinchisi — xayol, orzu. Ruschada farq bitta kichik so'zda: **бы**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Vaqtim bo'l[sa], kelaman.",
+"o'zbekcha: -sa",
+"b"
+],
+"b": [
+"[Если] будет время, я приду.",
+"ruscha: если + kelasi",
+"r"
+]
+},
+"say": "Real shart: **если** + kelasi zamon: **Если будет время, я приду** — vaqtim bo'lsa, kelaman. Diqqat: o'zbekchada «bo'lsa» — hozirgi shaklga o'xshaydi, ruschada esa kelajak: **будет**, **позвонишь**. **Если ты позвонишь, я отвечу** — qo'ng'iroq qilsang, javob beraman.",
+"ask": {
+"q": "«Yomg'ir yog'sa, uyda qolaman»?",
+"o": [
+"Если будет дождь, я останусь дома.",
+"Если есть дождь, я остаюсь дома завтра.",
+"Если бы был дождь, я останусь дома."
+],
+"ok": "Barakalla! Real — если + будет.",
+"no": "Real kelajak — если будет дождь, я останусь."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Bil[ganimda], aytar [edim].",
+"xayol: -ganda, -ar edim",
+"b"
+],
+"b": [
+"Если [бы] я [знал], я [бы] сказал.",
+"бы + o'tgan, ikki joyda",
+"y"
+]
+},
+"say": "Xayoliy shart: haqiqatda yo'q, faqat tasavvur. **Если бы + o'tgan shakl**, ikkinchi qismda ham **бы + o'tgan**: **Если бы я знал, я бы сказал** — bilganimda aytar edim (lekin bilmadim). **Если бы у меня были деньги, я бы купил машину**.",
+"ask": {
+"q": "«Vaqtim bo'lganida, kelar edim»?",
+"o": [
+"Если бы у меня было время, я бы пришёл.",
+"Если у меня будет время, я бы пришёл.",
+"Если бы у меня было время, я приду."
+],
+"ok": "Zo'r! бы ikki joyda + o'tgan.",
+"no": "Xayol — если бы … было, я бы пришёл."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"✅",
+"real",
+"если + будет"
+],
+[
+"y",
+"💭",
+"xayol",
+"если бы + был"
+]
+],
+"fly": [
+"если бы я был богат",
+"y",
+"xayol"
+]
+},
+"say": "Savol bering: «Bu bo'lishi mumkinmi?» Ha — real: **если + kelasi**. Yo'q, orzu yoki o'tmishdagi afsus — **бы**. **Если бы я был президентом…** — prezident bo'lganimda… (xayol). **Если я сдам экзамен…** — imtihondan o'tsam… (real).",
+"ask": {
+"q": "Afsus: «Erta turganimda, kechikmas edim»",
+"o": [
+"Если бы я встал рано, я бы не опоздал.",
+"Если я встану рано, я не опоздаю вчера.",
+"Если бы я встану рано, я не опоздал."
+],
+"ok": "Ajoyib! O'tmishdagi afsus — бы.",
+"no": "Afsus, xayol — если бы встал, я бы не опоздал."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Я [бы] хотел кофе.",
+"qahva ichsam bo'lardi — muloyim",
+"g"
+],
+[
+"Я [бы] на твоём месте…",
+"sening o'rningda bo'lsam…",
+"g"
+],
+[
+"Помоги, [если] можешь.",
+"qo'lingdan kelsa, yordam ber",
+"b"
+]
+]
+},
+"say": "**бы** muloyimlik uchun ham: **Я бы хотел кофе** — qahva ichsam bo'lardi. Maslahatda: **Я бы на твоём месте позвонил** — sening o'rningda bo'lsam, qo'ng'iroq qilardim. Bu iboralar sizni juda madaniyatli qilib ko'rsatadi!",
+"ask": {
+"q": "«Sening o'rningda bo'lsam, kutardim»?",
+"o": [
+"Я бы на твоём месте подождал.",
+"Я на твоём месте подожду бы.",
+"Если я на твоём месте, подождал."
+],
+"ok": "Qoyil! бы + подождал.",
+"no": "Я бы на твоём месте подождал."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: real shart — **если + kelasi zamon**: Если будет время, я приду. Xayol, orzu, afsus — **если бы + o'tgan, … бы + o'tgan**: Если бы я знал, я бы сказал. Muloyim — **я бы хотел**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+940601,
+"Если будет время, я приду.",
+"Vaqtim bo'lsa, kelaman.",
+"⏰",
+"real → если + будет",
+[
+"Если есть время, я пришёл.",
+"Если бы будет время, я приду."
+]
+],
+[
+940602,
+"Если бы я знал, я бы сказал.",
+"Bilganimda aytardim.",
+"🤷",
+"xayol → бы + o'tgan",
+[
+"Если я знал, я сказал бы будет.",
+"Если бы я знаю, я бы скажу."
+]
+],
+[
+940603,
+"Если будет дождь, я останусь дома.",
+"Yomg'ir yog'sa, uyda qolaman.",
+"🌧️",
+"real",
+[
+"Если бы будет дождь, я останусь дома.",
+"Если дождь, я остался дома завтра."
+]
+],
+[
+940604,
+"Если бы у меня были деньги, я бы купил машину.",
+"Pulim bo'lganida, mashina olardim.",
+"💰",
+"xayol",
+[
+"Если у меня будут деньги, я бы купил машину.",
+"Если бы у меня будут деньги, я куплю машину."
+]
+],
+[
+940605,
+"Я бы хотел кофе.",
+"Qahva ichsam bo'lardi.",
+"☕",
+"muloyim → бы",
+[
+"Я хотел бы буду кофе.",
+"Я бы хочу кофе."
+]
+],
+[
+940606,
+"Если ты позвонишь, я отвечу.",
+"Qo'ng'iroq qilsang, javob beraman.",
+"📞",
+"real → kelasi",
+[
+"Если ты позвонил, я отвечу бы.",
+"Если бы ты позвонишь, я отвечу."
+]
+],
+[
+940607,
+"Я бы на твоём месте подождал.",
+"Sening o'rningda kutardim.",
+"🧘",
+"maslahat → бы",
+[
+"Я на твоём месте бы подожду.",
+"Я бы на твоём месте подожду."
+]
+],
+[
+940608,
+"Если бы я встал рано, я бы не опоздал.",
+"Erta turganimda kechikmasdim.",
+"⏰",
+"afsus → бы",
+[
+"Если я встану рано, я бы не опоздал.",
+"Если бы я встану рано, я не опоздаю."
+]
+],
+[
+940609,
+"Помоги мне, если можешь.",
+"Qo'lingdan kelsa, yordam ber.",
+"🙏",
+"real → если",
+[
+"Помоги мне, если бы можешь.",
+"Помоги мне, если мог бы будешь."
+]
+],
+[
+940610,
+"Если сдам экзамен, поеду на море.",
+"Imtihondan o'tsam, dengizga boraman.",
+"🏖️",
+"real → kelasi",
+[
+"Если бы сдам экзамен, поеду на море.",
+"Если сдал экзамен, поехал бы на море завтра."
+]
+],
+[
+940611,
+"Если бы я был богат, я бы путешествовал.",
+"Boy bo'lganimda sayohat qilardim.",
+"✈️",
+"xayol",
+[
+"Если я буду богат, я бы путешествовал.",
+"Если бы я буду богат, я путешествую."
+]
+],
+[
+940612,
+"Что бы ты сделал на моём месте?",
+"Mening o'rnimda nima qilarding?",
+"🤔",
+"xayol savol",
+[
+"Что ты сделаешь бы на моём месте?",
+"Что бы ты сделаешь на моём месте?"
+]
+]
+],
+"q": [
+[
+"Если ___ время, я приду.",
+"будет",
+"бы было",
+"есть был",
+"real → будет",
+"Если будет время, я приду.",
+"Vaqtim bo'lsa, kelaman."
+],
+[
+"Если бы я знал, я ___ сказал.",
+"бы",
+"буду",
+"был",
+"xayol → бы",
+"Если бы я знал, я бы сказал.",
+"Aytardim."
+],
+[
+"Если ___ я знал… (xayol)",
+"бы",
+"будет",
+"был бы будет",
+"если бы",
+"Если бы я знал…",
+"Bilganimda…"
+],
+[
+"Если ты ___, я отвечу.",
+"позвонишь",
+"позвонил бы",
+"звонил",
+"real → kelasi",
+"Если ты позвонишь, я отвечу.",
+"Qo'ng'iroq qilsang."
+],
+[
+"Я ___ хотел кофе.",
+"бы",
+"буду",
+"был",
+"muloyim → бы",
+"Я бы хотел кофе.",
+"Qahva ichsam bo'lardi."
+],
+[
+"Если бы у меня ___ деньги…",
+"были",
+"будут",
+"есть",
+"бы + o'tgan",
+"Если бы у меня были деньги…",
+"Pulim bo'lganida…"
+],
+[
+"Если будет дождь, я ___ дома.",
+"останусь",
+"остался бы",
+"остаюсь вчера",
+"real → kelasi",
+"Если будет дождь, я останусь дома.",
+"Uyda qolaman."
+],
+[
+"Я бы на твоём месте ___.",
+"подождал",
+"подожду",
+"подождать",
+"бы + o'tgan",
+"Я бы на твоём месте подождал.",
+"Kutardim."
+],
+[
+"Если сдам экзамен, ___ на море.",
+"поеду",
+"поехал бы",
+"поехал",
+"real → kelasi",
+"Если сдам экзамен, поеду на море.",
+"Dengizga boraman."
+],
+[
+"Что ___ ты сделал на моём месте?",
+"бы",
+"будет",
+"был",
+"xayol → бы",
+"Что бы ты сделал на моём месте?",
+"Nima qilarding?"
+]
+],
+"bins": [
+[
+"b",
+"✅",
+"real: если + будет"
+],
+[
+"y",
+"💭",
+"xayol: если бы + был"
+]
+],
+"box": [
+[
+"Ertaga vaqtim bo'lsa…",
+0,
+"bo'lishi mumkin",
+"real"
+],
+[
+"Qush bo'lganimda, uchardim…",
+1,
+"xayol",
+"бы"
+],
+[
+"Yomg'ir yog'sa, qolaman…",
+0,
+"mumkin",
+"real"
+],
+[
+"Bilganimda, aytardim (bilmadim)",
+1,
+"afsus",
+"бы"
+],
+[
+"Imtihondan o'tsam…",
+0,
+"mumkin",
+"real"
+],
+[
+"Prezident bo'lganimda…",
+1,
+"xayol",
+"бы"
+],
+[
+"Qo'ng'iroq qilsang, javob beraman",
+0,
+"mumkin",
+"real"
+],
+[
+"Erta turganimda, kechikmasdim",
+1,
+"afsus",
+"бы"
+],
+[
+"Pul topsam, mashina olaman",
+0,
+"mumkin",
+"real"
+],
+[
+"Million dollarim bo'lganida…",
+1,
+"orzu",
+"бы"
+],
+[
+"Charchasang, dam ol",
+0,
+"mumkin",
+"real"
+],
+[
+"Sening o'rningda bo'lsam…",
+1,
+"xayol",
+"бы"
+],
+[
+"Do'kon ochiq bo'lsa, non olaman",
+0,
+"mumkin",
+"real"
+],
+[
+"Rus tilini bilganimda, Moskvada ishlardim",
+1,
+"hozir bilmayman",
+"бы"
+],
+[
+"Ertaga kelsang, ko'rishamiz",
+0,
+"mumkin",
+"real"
+],
+[
+"Kecha kelganingda, ko'rishardik",
+1,
+"afsus",
+"бы"
+],
+[
+"Kerak bo'lsa, qo'ng'iroq qil",
+0,
+"mumkin",
+"real"
+],
+[
+"Uchishni bilganimda…",
+1,
+"xayol",
+"бы"
+],
+[
+"Vaqt topsam, yozaman",
+0,
+"mumkin",
+"real"
+],
+[
+"Yoshroq bo'lganimda…",
+1,
+"xayol",
+"бы"
+]
+]
 }
 ]
 }
