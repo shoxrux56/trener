@@ -29530,6 +29530,519 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-c1-7",
+"lv": "C1",
+"o": 7,
+"t": "Grammatika: нельзя открывать / нельзя открыть — vid nozikliklari",
+"s": "Fe'l turining nozik ma'nolari: taqiq yoki imkonsizlik, «kerak emas», «kim ochgan edi?»",
+"rule": [
+[
+"b",
+"нельзя + НСВ = mumkin emas (taqiq)",
+"нельзя открывать",
+"Здесь нельзя курить."
+],
+[
+"r",
+"нельзя + СВ = iloji yo'q (imkonsiz)",
+"нельзя открыть",
+"Окно нельзя открыть — сломано."
+],
+[
+"g",
+"не надо / не нужно + НСВ = kerak emas",
+"не надо звонить",
+"Не надо мне звонить."
+],
+[
+"y",
+"НСВ o'tgan = qilingan, lekin natija bekor",
+"Кто открывал окно?",
+"(ochib, yopib qo'yilgan)"
+]
+],
+"rnote": "Inkor va taqiqda deyarli doim НСВ. СВ inkorda — «qila olmaslik» yoki «ehtiyot bo'l, …ib qo'yma»",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔬",
+"t": "НСВ или СВ?"
+},
+"say": "Salom! A2 va B1 da fe'l turini o'rgandik: jarayon va natija. C1 da eng nozik qatlam: bitta harf ma'noni butunlay o'zgartiradi! «Здесь нельзя открывать окно» — bu yerda derazani ochish mumkin emas (taqiq). «Окно нельзя открыть» — derazani ochib bo'lmaydi (qotib qolgan). Tayyormisiz?"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Нельзя [открывать] окно.",
+"НСВ — taqiq: ochma!",
+"b"
+],
+"b": [
+"Окно нельзя [открыть].",
+"СВ — imkonsiz: ochib bo'lmaydi",
+"r"
+]
+},
+"say": "**нельзя + НСВ** — taqiq, qoida: **Здесь нельзя курить** — bu yerda chekish mumkin emas. **нельзя + СВ** — jismoniy imkonsizlik: **Окно нельзя открыть, оно сломано** — derazani ochib bo'lmaydi, u singan. **Эту задачу нельзя решить** — bu masalani yechib bo'lmaydi.",
+"ask": {
+"q": "«Bu eshikni ochib bo'lmaydi — kalit yo'q»",
+"o": [
+"Эту дверь нельзя открыть — ключа нет.",
+"Эту дверь нельзя открывать — ключа нет.",
+"Эту дверь нельзя открой — ключа нет."
+],
+"ok": "Barakalla! Imkonsiz — СВ: открыть.",
+"no": "Iloji yo'q — нельзя + СВ."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Не надо] звонить.",
+"kerak emas — НСВ",
+"g"
+],
+"b": [
+"[Не забудь] позвонить!",
+"unutma (ehtiyot bo'l) — СВ",
+"y"
+]
+},
+"say": "**не надо / не нужно / не стоит + НСВ** — kerak emas, shart emas: **Не надо мне звонить** — menga qo'ng'iroq qilish shart emas. **Не стоит волноваться** — xavotir olishga arzimaydi. Buyruq inkorida ham — НСВ: **Не звони!** СВ esa ogohlantirish: **Не упади!** — yiqilib tushma (ehtiyot bo'l)!",
+"ask": {
+"q": "«Menga yordam berish shart emas»",
+"o": [
+"Не надо мне помогать.",
+"Не надо мне помочь.",
+"Не надо мне поможешь."
+],
+"ok": "Zo'r! не надо + НСВ.",
+"no": "Kerak emas — не надо + НСВ: помогать."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Кто [открывал] окно?",
+"kim ochgan edi? (hozir yopiq)",
+"b"
+],
+"b": [
+"Кто [открыл] окно?",
+"kim ochdi? (hozir ochiq)",
+"r"
+]
+},
+"say": "Nozik ma'no: **НСВ o'tgan** — harakat bo'lgan, lekin natijasi bekor bo'lgan: **Кто открывал окно?** — kim derazani ochgan edi? (hozir yopiq, lekin xona sovuq). **СВ** — natija hozir ham bor: **Кто открыл окно?** — kim derazani ochdi? (hozir ochiq!). **Ко мне приезжал брат** — akam kelib ketdi.",
+"ask": {
+"q": "Deraza hozir ochiq: «Derazani kim ochdi?»",
+"o": [
+"Кто открыл окно?",
+"Кто открывал окно?",
+"Кто откроет окно вчера?"
+],
+"ok": "Ajoyib! Natija bor — открыл.",
+"no": "Hozir ham ochiq — СВ: открыл."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🔄",
+"НСВ",
+"taqiq, kerak emas, bekor natija"
+],
+[
+"r",
+"✅",
+"СВ",
+"imkonsiz, ogohlantirish, natija bor"
+]
+],
+"fly": [
+"Не упади!",
+"r",
+"СВ"
+]
+},
+"say": "Ikki quti: **НСВ** — taqiq (нельзя курить), kerak emas (не надо звонить), oddiy inkor buyruq (не открывай), bekor natija (открывал). **СВ** — imkonsiz (нельзя открыть), ogohlantirish (не упади, не опоздай), natija hozir ham bor (открыл)."
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **нельзя + НСВ** — mumkin emas (taqiq), **нельзя + СВ** — iloji yo'q. **не надо + НСВ** — kerak emas. Inkor buyruq — НСВ (не открывай), ogohlantirish — СВ (не упади). **открывал** — bekor natija, **открыл** — natija bor. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+960701,
+"Здесь нельзя курить.",
+"Bu yerda chekish mumkin emas.",
+"🚭",
+"taqiq → НСВ",
+[
+"Здесь нельзя покурить один раз.",
+"Здесь нельзя курит."
+]
+],
+[
+960702,
+"Окно нельзя открыть, оно сломано.",
+"Derazani ochib bo'lmaydi, singan.",
+"🪟",
+"imkonsiz → СВ",
+[
+"Окно нельзя открывать, оно сломано так.",
+"Окно нельзя открой, оно сломано."
+]
+],
+[
+960703,
+"Не надо мне звонить.",
+"Menga qo'ng'iroq qilish shart emas.",
+"📵",
+"не надо + НСВ",
+[
+"Не надо мне позвонить.",
+"Не надо мне звонишь."
+]
+],
+[
+960704,
+"Не упади!",
+"Yiqilib tushma!",
+"⚠️",
+"ogohlantirish → СВ",
+[
+"Не падай-ка всегда!",
+"Не упал!"
+]
+],
+[
+960705,
+"Кто открывал окно?",
+"Derazani kim ochgan edi? (hozir yopiq)",
+"❄️",
+"bekor natija → НСВ",
+[
+"Кто откроет окно вчера?",
+"Кто открывает окно вчера?"
+]
+],
+[
+960706,
+"Кто открыл окно?",
+"Derazani kim ochdi? (hozir ochiq)",
+"🌬️",
+"natija bor → СВ",
+[
+"Кто открывал окно сейчас открыто?",
+"Кто откроет окно вчера?"
+]
+],
+[
+960707,
+"Эту задачу нельзя решить.",
+"Bu masalani yechib bo'lmaydi.",
+"🧩",
+"imkonsiz → СВ",
+[
+"Эту задачу нельзя решать никогда так.",
+"Эту задачу нельзя реши."
+]
+],
+[
+960708,
+"Не стоит волноваться.",
+"Xavotir olishga arzimaydi.",
+"😌",
+"не стоит + НСВ",
+[
+"Не стоит взволноваться.",
+"Не стоит волнуешься."
+]
+],
+[
+960709,
+"Не опоздай на поезд!",
+"Poyezdga kechikib qolma!",
+"🚆",
+"ogohlantirish → СВ",
+[
+"Не опаздывай на поезд всегда!",
+"Не опоздал на поезд!"
+]
+],
+[
+960710,
+"Ко мне приезжал брат.",
+"Akam kelib ketdi.",
+"🚗",
+"bekor natija → НСВ",
+[
+"Ко мне приедет брат вчера.",
+"Ко мне приезжает брат вчера."
+]
+],
+[
+960711,
+"Не открывай дверь!",
+"Eshikni ochma!",
+"🚪",
+"inkor buyruq → НСВ",
+[
+"Не открой дверь!",
+"Не открыл дверь!"
+]
+],
+[
+960712,
+"Не нужно ничего покупать.",
+"Hech narsa sotib olish kerak emas.",
+"🛒",
+"не нужно + НСВ",
+[
+"Не нужно ничего купить.",
+"Не нужно ничего покупаешь."
+]
+]
+],
+"q": [
+[
+"Здесь нельзя ___. (taqiq)",
+"курить",
+"покурить",
+"курит",
+"taqiq → НСВ",
+"Здесь нельзя курить.",
+"Chekish mumkin emas."
+],
+[
+"Окно нельзя ___, оно сломано. (iloji yo'q)",
+"открыть",
+"открывать",
+"открой",
+"imkonsiz → СВ",
+"Окно нельзя открыть, оно сломано.",
+"Ochib bo'lmaydi."
+],
+[
+"Не надо мне ___.",
+"звонить",
+"позвонить",
+"звонишь",
+"не надо + НСВ",
+"Не надо мне звонить.",
+"Qo'ng'iroq shart emas."
+],
+[
+"Не ___! (yiqilib tushma — ehtiyot bo'l)",
+"упади",
+"падай всегда",
+"упал",
+"ogohlantirish → СВ",
+"Не упади!",
+"Yiqilma!"
+],
+[
+"Кто ___ окно? (hozir yopiq, lekin sovuq)",
+"открывал",
+"открыл",
+"откроет",
+"bekor natija → НСВ",
+"Кто открывал окно?",
+"Kim ochgan edi?"
+],
+[
+"Кто ___ окно? (hozir ochiq)",
+"открыл",
+"открывал",
+"откроет",
+"natija → СВ",
+"Кто открыл окно?",
+"Kim ochdi?"
+],
+[
+"Эту задачу нельзя ___. (iloji yo'q)",
+"решить",
+"решать",
+"реши",
+"imkonsiz → СВ",
+"Эту задачу нельзя решить.",
+"Yechib bo'lmaydi."
+],
+[
+"Не стоит ___.",
+"волноваться",
+"взволноваться",
+"волнуешься",
+"не стоит + НСВ",
+"Не стоит волноваться.",
+"Arzimaydi."
+],
+[
+"Не ___ дверь! (ochma)",
+"открывай",
+"открой",
+"открыл",
+"inkor buyruq → НСВ",
+"Не открывай дверь!",
+"Ochma!"
+],
+[
+"Не ___ на поезд! (kechikib qolma)",
+"опоздай",
+"опаздывай всегда",
+"опоздал",
+"ogohlantirish → СВ",
+"Не опоздай на поезд!",
+"Kechikma!"
+]
+],
+"bins": [
+[
+"b",
+"🔄",
+"НСВ"
+],
+[
+"r",
+"✅",
+"СВ"
+]
+],
+"box": [
+[
+"Chekish mumkin emas: нельзя …",
+0,
+"taqiq",
+"курить"
+],
+[
+"Ochib bo'lmaydi (singan): нельзя …",
+1,
+"imkonsiz",
+"открыть"
+],
+[
+"Qo'ng'iroq shart emas: не надо …",
+0,
+"kerak emas",
+"звонить"
+],
+[
+"Yiqilib tushma!: не …",
+1,
+"ogohlantirish",
+"упади"
+],
+[
+"Kim ochgan edi? (hozir yopiq)",
+0,
+"bekor natija",
+"открывал"
+],
+[
+"Kim ochdi? (hozir ochiq)",
+1,
+"natija bor",
+"открыл"
+],
+[
+"Ochma!: не …",
+0,
+"inkor buyruq",
+"открывай"
+],
+[
+"Yechib bo'lmaydi: нельзя …",
+1,
+"imkonsiz",
+"решить"
+],
+[
+"Xavotirga arzimaydi: не стоит …",
+0,
+"kerak emas",
+"волноваться"
+],
+[
+"Kechikib qolma!: не …",
+1,
+"ogohlantirish",
+"опоздай"
+],
+[
+"Akam kelib ketdi",
+0,
+"bekor natija",
+"приезжал"
+],
+[
+"Akam keldi (hozir shu yerda)",
+1,
+"natija bor",
+"приехал"
+],
+[
+"Bu yerda gaplashish mumkin emas",
+0,
+"taqiq",
+"разговаривать"
+],
+[
+"Uni tushunib bo'lmaydi",
+1,
+"imkonsiz",
+"понять"
+],
+[
+"Hech narsa olish kerak emas",
+0,
+"kerak emas",
+"покупать"
+],
+[
+"Unutib qo'yma!: не …",
+1,
+"ogohlantirish",
+"забудь"
+],
+[
+"Gapirma!: не …",
+0,
+"inkor buyruq",
+"говори"
+],
+[
+"Bu yerdan o'tib bo'lmaydi",
+1,
+"imkonsiz",
+"пройти"
+],
+[
+"Kim olgan edi kitobni? (qaytarilgan)",
+0,
+"bekor natija",
+"брал"
+],
+[
+"Sindirib qo'yma!: не …",
+1,
+"ogohlantirish",
+"разбей"
+]
+]
 }
 ]
 }
