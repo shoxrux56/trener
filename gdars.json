@@ -27860,6 +27860,519 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-c1-4",
+"lv": "C1",
+"o": 4,
+"t": "Grammatika: Sifatdosh oboroti va vergul",
+"s": "Qachon vergul qo'yiladi: «студент, сдавший экзамен,» va «сдавший экзамен студент»",
+"rule": [
+[
+"r",
+"oborot otdan KEYIN → vergul",
+"ot, sifatdosh + so'zlar,",
+"Девушка, сидящая у окна, улыбается."
+],
+[
+"g",
+"oborot otdan OLDIN → vergulsiz",
+"sifatdosh + so'zlar + ot",
+"Сидящая у окна девушка улыбается."
+],
+[
+"b",
+"ravishdosh oboroti → doim vergul",
+", читая книгу,",
+"Он, читая книгу, улыбался."
+],
+[
+"y",
+"yakka sifatdosh oldinda — vergulsiz",
+"спящий ребёнок",
+""
+]
+],
+"rnote": "Yozma rus tili uchun muhim: diktant, insho, rasmiy xat. O'zbekchada bunday vergul yo'q",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "✒️",
+"t": "Запятые"
+},
+"say": "Salom! B2 da sifatdosh va ravishdoshni o'rgandik. C1 da ularni to'g'ri yozishni o'rganamiz — vergul bilan. Ruslarning o'zlari ham bu yerda adashadi! Lekin qoida oddiy, faqat bitta savol: sifatdosh oboroti otdan oldinmi yoki keyinmi?"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Девушка[,] сидящая у окна[,] улыбается.",
+"ot + oborot → vergul",
+"r"
+],
+"b": [
+"Сидящая у окна девушка улыбается.",
+"oborot + ot → vergulsiz",
+"g"
+]
+},
+"say": "Oborot otdan KEYIN — ikki tomondan vergul: **Девушка, сидящая у окна, улыбается** — deraza yonida o'tirgan qiz jilmayyapti. Oborot otdan OLDIN — vergul yo'q: **Сидящая у окна девушка улыбается**. Ma'no bir xil, faqat tinish belgisi farq qiladi!",
+"ask": {
+"q": "To'g'ri yozilganini tanlang:",
+"o": [
+"Студент, сдавший экзамен, ушёл.",
+"Студент сдавший экзамен ушёл.",
+"Студент, сдавший экзамен ушёл."
+],
+"ok": "Barakalla! Otdan keyin — ikki vergul.",
+"no": "Ot + oborot — ikki tomondan vergul."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Сдавший экзамен студент ушёл.",
+"oldinda → vergulsiz ✓",
+"g"
+],
+"b": [
+"Сдавший экзамен, студент ушёл. ✗",
+"oldinda vergul — xato",
+"r"
+]
+},
+"say": "Oborot otdan oldin — hech qanday vergul yo'q: **Купленная вчера книга лежит на столе** — kecha sotib olingan kitob stolda yotibdi. **Приехавшие из Ташкента гости устали** — Toshkentdan kelgan mehmonlar charchadi. O'zbekcha tartibga o'xshaydi — vergul kerak emas!",
+"ask": {
+"q": "To'g'ri yozilganini tanlang:",
+"o": [
+"Купленная вчера книга лежит на столе.",
+"Купленная вчера, книга лежит на столе.",
+"Купленная, вчера книга, лежит на столе."
+],
+"ok": "Zo'r! Oldinda — vergulsiz.",
+"no": "Oborot otdan oldin — vergul yo'q."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Он[,] читая книгу[,] улыбался.",
+"ravishdosh → doim vergul",
+"b"
+],
+"b": [
+"Закончив работу[,] я ушёл.",
+"boshida ham — vergul",
+"b"
+]
+},
+"say": "Ravishdosh oboroti — qayerda bo'lmasin, DOIM vergul bilan: **Он, читая книгу, улыбался**. **Закончив работу, я ушёл домой**. **Я ушёл, закончив работу**. Istisno yo'q — oddiy!",
+"ask": {
+"q": "To'g'ri yozilganini tanlang:",
+"o": [
+"Улыбаясь, она ответила.",
+"Улыбаясь она ответила.",
+"Улыбаясь она, ответила."
+],
+"ok": "Ajoyib! Ravishdosh — doim vergul.",
+"no": "Ravishdosh oboroti — doim vergul bilan."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"r",
+"✒️",
+"vergul kerak",
+"ot + oborot; ravishdosh"
+],
+[
+"g",
+"⭕",
+"vergulsiz",
+"oborot + ot"
+]
+],
+"fly": [
+"…, живущий в Москве,",
+"r",
+"vergul"
+]
+},
+"say": "Ikki quti: **vergul kerak** — sifatdosh oboroti otdan keyin, yoki har qanday ravishdosh oboroti. **Vergulsiz** — sifatdosh oboroti otdan oldin. Matnda sifatdoshni toping, otni toping, tartibga qarang — tayyor!"
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: sifatdosh oboroti otdan **keyin** — ikki vergul: Девушка, сидящая у окна, … Otdan **oldin** — vergulsiz: Сидящая у окна девушка … Ravishdosh oboroti — **doim** vergul. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+960401,
+"Девушка, сидящая у окна, улыбается.",
+"Deraza yonida o'tirgan qiz jilmayyapti.",
+"🪟",
+"ot + oborot → vergul",
+[
+"Девушка сидящая у окна улыбается.",
+"Девушка, сидящая у окна улыбается."
+]
+],
+[
+960402,
+"Сидящая у окна девушка улыбается.",
+"Deraza yonida o'tirgan qiz jilmayyapti.",
+"😊",
+"oborot + ot → vergulsiz",
+[
+"Сидящая у окна, девушка улыбается.",
+"Сидящая, у окна девушка улыбается."
+]
+],
+[
+960403,
+"Студент, сдавший экзамен, ушёл.",
+"Imtihon topshirgan talaba ketdi.",
+"🎓",
+"ot + oborot",
+[
+"Студент сдавший экзамен ушёл.",
+"Студент, сдавший экзамен ушёл."
+]
+],
+[
+960404,
+"Купленная вчера книга лежит на столе.",
+"Kecha olingan kitob stolda.",
+"📗",
+"oborot + ot",
+[
+"Купленная вчера, книга лежит на столе.",
+"Купленная, вчера книга лежит на столе."
+]
+],
+[
+960405,
+"Он, читая книгу, улыбался.",
+"U kitob o'qib jilmayardi.",
+"📖",
+"ravishdosh → vergul",
+[
+"Он читая книгу улыбался.",
+"Он, читая книгу улыбался."
+]
+],
+[
+960406,
+"Закончив работу, я ушёл домой.",
+"Ishni tugatib uyga ketdim.",
+"🏠",
+"ravishdosh → vergul",
+[
+"Закончив работу я ушёл домой.",
+"Закончив, работу я ушёл домой."
+]
+],
+[
+960407,
+"Гости, приехавшие из Ташкента, устали.",
+"Toshkentdan kelgan mehmonlar charchadi.",
+"🧳",
+"ot + oborot",
+[
+"Гости приехавшие из Ташкента устали.",
+"Гости, приехавшие из Ташкента устали."
+]
+],
+[
+960408,
+"Приехавшие из Ташкента гости устали.",
+"Toshkentdan kelgan mehmonlar charchadi.",
+"😴",
+"oborot + ot",
+[
+"Приехавшие из Ташкента, гости устали.",
+"Приехавшие, из Ташкента гости устали."
+]
+],
+[
+960409,
+"Улыбаясь, она ответила.",
+"U jilmayib javob berdi.",
+"😄",
+"ravishdosh → vergul",
+[
+"Улыбаясь она ответила.",
+"Улыбаясь она, ответила."
+]
+],
+[
+960410,
+"Письмо, написанное мамой, лежит здесь.",
+"Onam yozgan xat shu yerda.",
+"✉️",
+"ot + oborot",
+[
+"Письмо написанное мамой лежит здесь.",
+"Письмо, написанное мамой лежит здесь."
+]
+],
+[
+960411,
+"Написанное мамой письмо лежит здесь.",
+"Onam yozgan xat shu yerda.",
+"📝",
+"oborot + ot",
+[
+"Написанное мамой, письмо лежит здесь.",
+"Написанное, мамой письмо лежит здесь."
+]
+],
+[
+960412,
+"Я ушёл, не сказав ни слова.",
+"Bir og'iz ham demay ketdim.",
+"🤐",
+"ravishdosh → vergul",
+[
+"Я ушёл не сказав ни слова.",
+"Я ушёл не, сказав ни слова."
+]
+]
+],
+"q": [
+[
+"Девушка___ сидящая у окна, улыбается.",
+",",
+"—",
+";",
+"ot + oborot → vergul",
+"Девушка, сидящая у окна, улыбается.",
+"Vergul kerak."
+],
+[
+"Сидящая у окна___ девушка улыбается.",
+"—",
+",",
+";",
+"oborot + ot → vergulsiz",
+"Сидящая у окна девушка улыбается.",
+"Vergulsiz."
+],
+[
+"Студент, сдавший экзамен___ ушёл.",
+",",
+"—",
+".",
+"yopuvchi vergul",
+"Студент, сдавший экзамен, ушёл.",
+"Ikki vergul."
+],
+[
+"Он___ читая книгу, улыбался.",
+",",
+"—",
+";",
+"ravishdosh → vergul",
+"Он, читая книгу, улыбался.",
+"Doim vergul."
+],
+[
+"Закончив работу___ я ушёл.",
+",",
+"—",
+";",
+"ravishdosh → vergul",
+"Закончив работу, я ушёл.",
+"Vergul kerak."
+],
+[
+"Купленная вчера___ книга лежит на столе.",
+"—",
+",",
+";",
+"oldinda → vergulsiz",
+"Купленная вчера книга лежит на столе.",
+"Vergulsiz."
+],
+[
+"Улыбаясь___ она ответила.",
+",",
+"—",
+";",
+"ravishdosh → vergul",
+"Улыбаясь, она ответила.",
+"Vergul kerak."
+],
+[
+"Гости___ приехавшие из Ташкента, устали.",
+",",
+"—",
+";",
+"ot + oborot",
+"Гости, приехавшие из Ташкента, устали.",
+"Vergul kerak."
+],
+[
+"Написанное мамой___ письмо лежит здесь.",
+"—",
+",",
+";",
+"oldinda → vergulsiz",
+"Написанное мамой письмо лежит здесь.",
+"Vergulsiz."
+],
+[
+"Я ушёл___ не сказав ни слова.",
+",",
+"—",
+";",
+"ravishdosh → vergul",
+"Я ушёл, не сказав ни слова.",
+"Vergul kerak."
+]
+],
+"bins": [
+[
+"r",
+"✒️",
+"vergul kerak"
+],
+[
+"g",
+"⭕",
+"vergulsiz"
+]
+],
+"box": [
+[
+"Девушка … сидящая у окна …",
+0,
+"ot + oborot",
+"vergul"
+],
+[
+"Сидящая у окна … девушка",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"Он … читая книгу …",
+0,
+"ravishdosh",
+"vergul"
+],
+[
+"Купленная вчера … книга",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"Студент … сдавший экзамен …",
+0,
+"ot + oborot",
+"vergul"
+],
+[
+"Сдавший экзамен … студент",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"Закончив работу … я ушёл",
+0,
+"ravishdosh",
+"vergul"
+],
+[
+"Приехавшие из Ташкента … гости",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"Гости … приехавшие из Ташкента …",
+0,
+"ot + oborot",
+"vergul"
+],
+[
+"спящий … ребёнок",
+1,
+"yakka sifatdosh",
+"yo'q"
+],
+[
+"Улыбаясь … она ответила",
+0,
+"ravishdosh",
+"vergul"
+],
+[
+"Написанное мамой … письмо",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"Письмо … написанное мамой …",
+0,
+"ot + oborot",
+"vergul"
+],
+[
+"Стоящий у двери … мужчина",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"…ушёл … не сказав ни слова",
+0,
+"ravishdosh",
+"vergul"
+],
+[
+"Разбитое мальчиком … окно",
+1,
+"oborot + ot",
+"yo'q"
+],
+[
+"Мужчина … стоящий у двери …",
+0,
+"ot + oborot",
+"vergul"
+],
+[
+"Вернувшись домой … он лёг",
+0,
+"ravishdosh",
+"vergul"
+],
+[
+"Окно … разбитое мальчиком …",
+0,
+"ot + oborot",
+"vergul"
+],
+[
+"Живущий в Москве … друг",
+1,
+"oborot + ot",
+"yo'q"
+]
+]
 }
 ]
 }
