@@ -21515,6 +21515,519 @@
 "-в"
 ]
 ]
+},
+{
+"id": "ru-b2-5",
+"lv": "B2",
+"o": 5,
+"t": "Grammatika: Дом строится / Дом был построен",
+"s": "Majhul nisbat: «Uy qurilmoqda», «Uy qurildi», «Bu yerda rus tilida gaplashiladi»",
+"rule": [
+[
+"b",
+"jarayon, takror: НСВ + -ся",
+"строится · продаётся",
+"Здесь строится школа."
+],
+[
+"r",
+"natija: СВ qisqa sifatdosh",
+"был построен · будет сделано",
+"Школа была построена."
+],
+[
+"g",
+"kim tomonidan: vosita kelishigi",
+"+ кем?",
+"строится рабочими"
+],
+[
+"y",
+"noaniq shaxs: они shakli",
+"говорят · продают",
+"Здесь продают хлеб."
+]
+],
+"rnote": "O'zbekcha -il-: «sotiladi» = продаётся, «sotildi» = был продан, «sotishadi» = продают",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🏗️",
+"t": "Строится"
+},
+"say": "Salom! Ko'chada katta yozuv: «Здесь строится новая школа» — bu yerda yangi maktab qurilmoqda. Bir yildan keyin: «Школа была построена в 2025 году» — maktab 2025-yilda qurildi. Majhul nisbatning ikki yuzi: jarayon va natija. O'zbekchadagi **-il-** ning ruschadagi ikki shakli!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Uy qur[il]moqda.",
+"jarayon",
+"b"
+],
+"b": [
+"Дом стро[ится].",
+"НСВ + -ся",
+"r"
+]
+},
+"say": "Jarayon yoki takror — **НСВ fe'l + -ся**: **Дом строится** — uy qurilmoqda. **Здесь продаётся хлеб** — bu yerda non sotiladi. **Как пишется это слово?** — bu so'z qanday yoziladi? **-ся** bu yerda o'zbekcha **-il-** kabi ishlaydi!",
+"ask": {
+"q": "«Bu so'z qanday yoziladi?»",
+"o": [
+"Как пишется это слово?",
+"Как написано это слово всегда?",
+"Как пишет это слово?"
+],
+"ok": "Barakalla! НСВ + -ся: пишется.",
+"no": "Umumiy, takror — пишется."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Uy qur[il]di.",
+"natija",
+"b"
+],
+"b": [
+"Дом [был построен].",
+"СВ qisqa sifatdosh",
+"y"
+]
+},
+"say": "Natija — **СВ qisqa sifatdosh** (B2-3 darsi): **Дом был построен в 1990 году** — uy 1990-yilda qurildi. **Письмо отправлено** — xat yuborildi. **Работа будет закончена завтра** — ish ertaga tugatiladi.",
+"ask": {
+"q": "«Xat kecha yuborildi»?",
+"o": [
+"Письмо было отправлено вчера.",
+"Письмо отправлялось вчера один раз.",
+"Письмо отправилось вчера."
+],
+"ok": "Zo'r! Natija — было отправлено.",
+"no": "Natija — СВ: было отправлено."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Дом строится [рабочими].",
+"ishchilar tomonidan",
+"g"
+],
+"b": [
+"Здесь [продают] хлеб.",
+"sotishadi — kimligi muhim emas",
+"y"
+]
+},
+"say": "Kim tomonidan — **vosita kelishigi**: **Дом строится рабочими** — uy ishchilar tomonidan qurilmoqda. Og'zaki nutqda ko'pincha boshqacha: **они** shakli, egasiz: **Здесь продают хлеб** — bu yerda non sotishadi. **Говорят, что…** — deyishadiki…",
+"ask": {
+"q": "«Deyishlaricha, ertaga qor yog'adi»?",
+"o": [
+"Говорят, что завтра будет снег.",
+"Говорится, что завтра будет снег всегда.",
+"Сказано, что завтра будет снег вчера."
+],
+"ok": "Ajoyib! Noaniq shaxs — говорят.",
+"no": "Deyishadi — говорят."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🔄",
+"НСВ + -ся",
+"jarayon"
+],
+[
+"y",
+"✅",
+"был + -н/-т",
+"natija"
+]
+],
+"fly": [
+"в 1990 году",
+"y",
+"был построен"
+]
+},
+"say": "Tanlash oson: hozir davom etyapti, umumiy, takrorlanadi — **строится, продаётся, пишется**. Tugagan, natija bor, aniq vaqt — **был построен, было продано, будет сделано**. Rasmiy matnlar shu ikki shakl bilan to'la!"
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: jarayon, takror — **НСВ + -ся**: строится, продаётся. Natija — **был построен, будет сделано**. Kim tomonidan — vosita kelishigi: рабочими. Og'zakida — **они** shakli: говорят, продают. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+950501,
+"Здесь строится новая школа.",
+"Bu yerda yangi maktab qurilmoqda.",
+"🏗️",
+"jarayon → строится",
+[
+"Здесь построена новая школа сейчас идёт.",
+"Здесь строит новая школа."
+]
+],
+[
+950502,
+"Школа была построена в 2025 году.",
+"Maktab 2025-yilda qurildi.",
+"🏫",
+"natija → была построена",
+[
+"Школа строилась в 2025 году один раз и всё.",
+"Школа построилась в 2025 году."
+]
+],
+[
+950503,
+"Как пишется это слово?",
+"Bu so'z qanday yoziladi?",
+"✍️",
+"umumiy → пишется",
+[
+"Как написано это слово всегда?",
+"Как пишет это слово?"
+]
+],
+[
+950504,
+"Здесь продаётся хлеб.",
+"Bu yerda non sotiladi.",
+"🍞",
+"takror → продаётся",
+[
+"Здесь продан хлеб всегда.",
+"Здесь продаёт хлеб."
+]
+],
+[
+950505,
+"Письмо было отправлено вчера.",
+"Xat kecha yuborildi.",
+"✉️",
+"natija → было отправлено",
+[
+"Письмо отправлялось вчера один раз.",
+"Письмо отправилось вчера."
+]
+],
+[
+950506,
+"Говорят, что завтра будет снег.",
+"Ertaga qor yog'adi deyishadi.",
+"❄️",
+"noaniq → говорят",
+[
+"Говорится, что завтра будет снег всегда.",
+"Сказано, что завтра будет снег вчера."
+]
+],
+[
+950507,
+"Работа будет закончена завтра.",
+"Ish ertaga tugatiladi.",
+"📋",
+"kelasi natija",
+[
+"Работа будет заканчиваться завтра один раз.",
+"Работа закончится завтра будет."
+]
+],
+[
+950508,
+"Дом строится рабочими.",
+"Uy ishchilar tomonidan qurilmoqda.",
+"👷",
+"kim tomonidan → рабочими",
+[
+"Дом строится от рабочих.",
+"Дом строится с рабочими."
+]
+],
+[
+950509,
+"Здесь продают фрукты.",
+"Bu yerda meva sotishadi.",
+"🍎",
+"noaniq shaxs → продают",
+[
+"Здесь продаёт фрукты.",
+"Здесь продаются фрукты они."
+]
+],
+[
+950510,
+"Магазин открывается в девять.",
+"Do'kon to'qqizda ochiladi.",
+"🏪",
+"takror → открывается",
+[
+"Магазин открыт в девять каждый день.",
+"Магазин открывает в девять."
+]
+],
+[
+950511,
+"Решение уже принято.",
+"Qaror allaqachon qabul qilindi.",
+"⚖️",
+"natija → принято",
+[
+"Решение уже принимается.",
+"Решение уже приняло."
+]
+],
+[
+950512,
+"Эта книга читается легко.",
+"Bu kitob oson o'qiladi.",
+"📖",
+"umumiy → читается",
+[
+"Эта книга прочитана легко всегда.",
+"Эта книга читает легко."
+]
+]
+],
+"q": [
+[
+"Здесь ___ новая школа. (qurilmoqda)",
+"строится",
+"построена",
+"строит",
+"jarayon",
+"Здесь строится новая школа.",
+"Maktab qurilmoqda."
+],
+[
+"Школа была ___ в 2025 году.",
+"построена",
+"строилась",
+"построилась",
+"natija",
+"Школа была построена в 2025 году.",
+"Maktab qurildi."
+],
+[
+"Как ___ это слово?",
+"пишется",
+"написано",
+"пишет",
+"umumiy",
+"Как пишется это слово?",
+"Qanday yoziladi?"
+],
+[
+"Здесь ___ хлеб. (sotiladi)",
+"продаётся",
+"продан",
+"продаёт",
+"takror",
+"Здесь продаётся хлеб.",
+"Non sotiladi."
+],
+[
+"Письмо было ___ вчера.",
+"отправлено",
+"отправлялось",
+"отправилось",
+"natija",
+"Письмо было отправлено вчера.",
+"Xat yuborildi."
+],
+[
+"___, что завтра будет снег. (deyishadi)",
+"Говорят",
+"Говорится",
+"Сказано вчера",
+"noaniq shaxs",
+"Говорят, что завтра будет снег.",
+"Deyishadi."
+],
+[
+"Дом строится ___. (ishchilar)",
+"рабочими",
+"от рабочих",
+"с рабочими",
+"vosita kelishigi",
+"Дом строится рабочими.",
+"Ishchilar tomonidan."
+],
+[
+"Магазин ___ в девять.",
+"открывается",
+"открыт каждый",
+"открывает",
+"takror",
+"Магазин открывается в девять.",
+"To'qqizda ochiladi."
+],
+[
+"Решение уже ___.",
+"принято",
+"принимается",
+"приняло",
+"natija",
+"Решение уже принято.",
+"Qaror qabul qilindi."
+],
+[
+"Эта книга ___ легко.",
+"читается",
+"прочитана всегда",
+"читает",
+"umumiy",
+"Эта книга читается легко.",
+"Oson o'qiladi."
+]
+],
+"bins": [
+[
+"b",
+"🔄",
+"НСВ + -ся (jarayon)"
+],
+[
+"y",
+"✅",
+"был + -н/-т (natija)"
+]
+],
+"box": [
+[
+"Uy qurilmoqda",
+0,
+"jarayon",
+"строится"
+],
+[
+"Uy 1990-yilda qurildi",
+1,
+"natija",
+"был построен"
+],
+[
+"Non bu yerda sotiladi",
+0,
+"takror",
+"продаётся"
+],
+[
+"Chiptalar sotib bo'lindi",
+1,
+"natija",
+"проданы"
+],
+[
+"So'z qanday yoziladi?",
+0,
+"umumiy",
+"пишется"
+],
+[
+"Xat yuborildi",
+1,
+"natija",
+"отправлено"
+],
+[
+"Do'kon 9 da ochiladi",
+0,
+"takror",
+"открывается"
+],
+[
+"Qaror qabul qilindi",
+1,
+"natija",
+"принято"
+],
+[
+"Masala muhokama qilinmoqda",
+0,
+"jarayon",
+"обсуждается"
+],
+[
+"Ish ertaga tugatiladi",
+1,
+"kelasi natija",
+"будет закончена"
+],
+[
+"Bu kitob oson o'qiladi",
+0,
+"umumiy",
+"читается"
+],
+[
+"Oyna singan",
+1,
+"natija",
+"разбито"
+],
+[
+"Yo'l ta'mirlanmoqda",
+0,
+"jarayon",
+"ремонтируется"
+],
+[
+"Mehmonlar taklif qilindi",
+1,
+"natija",
+"приглашены"
+],
+[
+"Bu yerda chekilmaydi",
+0,
+"umumiy",
+"не курится"
+],
+[
+"Muammo hal qilindi",
+1,
+"natija",
+"решена"
+],
+[
+"Film suratga olinmoqda",
+0,
+"jarayon",
+"снимается"
+],
+[
+"Film 2020-yilda suratga olindi",
+1,
+"natija",
+"был снят"
+],
+[
+"Paxta yig'iladi (har kuz)",
+0,
+"takror",
+"собирается"
+],
+[
+"Shartnoma imzolandi",
+1,
+"natija",
+"подписан"
+]
+]
 }
 ]
 }
