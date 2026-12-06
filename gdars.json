@@ -22649,6 +22649,530 @@
 ]
 ]
 ]
+},
+{
+"id": "ru-b2-7",
+"lv": "B2",
+"o": 7,
+"t": "Grammatika: благодаря, из-за, несмотря на",
+"s": "Sabab va qarshilik: «Sizning yordamingiz tufayli», «Yomg'ir sababli», «Charchoqqa qaramay»",
+"rule": [
+[
+"g",
+"yaxshi sabab: …tufayli, sharofati bilan",
+"благодаря + kimga? (Д.п.)",
+"благодаря тебе"
+],
+[
+"r",
+"yomon sabab: …sababli, …dan",
+"из-за + kimning? (Р.п.)",
+"из-за дождя"
+],
+[
+"b",
+"qarshilik: …ga qaramay",
+"несмотря на + kimni? (В.п.)",
+"несмотря на усталость"
+],
+[
+"y",
+"gap bilan",
+"потому что · хотя · так как",
+"Хотя было поздно, …"
+]
+],
+"rnote": "благодаря — faqat yaxshi natija! «Благодаря дождю я опоздал» — xato, «Из-за дождя» kerak",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⚖️",
+"t": "Благодаря / Из-за"
+},
+"say": "Salom! Lola imtihondan o'tdi: «Ustozim tufayli o'tdim!» Ali esa kechikdi: «Tirbandlik sababli kechikdim». Va Lola: «Charchaganiga qaramay, u ishladi». Sabab va qarshilikni rasmiy, chiroyli aytish uchun uchta ibora bor. Har biri o'z kelishigini talab qiladi."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ustozim [tufayli] o'tdim",
+"yaxshi sabab",
+"g"
+],
+"b": [
+"[благодаря] учител[ю]",
+"благодаря + kimga?",
+"g"
+]
+},
+"say": "**благодаря** — yaxshi natijaning sababi, «sharofati bilan»: **Благодаря учителю я сдал экзамен** — ustozim tufayli imtihondan o'tdim. **Благодаря тебе!** — sen tufayli! Kelishik — **kimga?** (Д.п.): **благодаря маме, благодаря помощи**.",
+"ask": {
+"q": "«Sizning yordamingiz tufayli»?",
+"o": [
+"благодаря вашей помощи",
+"благодаря вашу помощь",
+"благодаря вашей помощью"
+],
+"ok": "Barakalla! kimga? — помощи.",
+"no": "благодаря + Д.п.: вашей помощи."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"yomg'ir [sababli] kechikdim",
+"yomon sabab",
+"r"
+],
+"b": [
+"[из-за] дожд[я]",
+"из-за + kimning?",
+"r"
+]
+},
+"say": "**из-за** — salbiy natijaning sababi: **Из-за дождя я опоздал** — yomg'ir sababli kechikdim. **Из-за пробки** — tirbandlik sababli. Kelishik — **kimning?** (Р.п.), xuddi **нет** dan keyingidek: **из-за дождя, из-за тебя**.",
+"ask": {
+"q": "«Tirbandlik sababli kechikdim»?",
+"o": [
+"Я опоздал из-за пробки.",
+"Я опоздал благодаря пробке.",
+"Я опоздал из-за пробка."
+],
+"ok": "Zo'r! Yomon sabab — из-за пробки.",
+"no": "Salbiy — из-за + Р.п.: пробки."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"charchoq[qa qaramay]",
+"qarshilik",
+"b"
+],
+"b": [
+"[несмотря на] усталость",
+"несмотря на + nimani?",
+"b"
+]
+},
+"say": "**несмотря на** — …ga qaramay: **Несмотря на усталость, он работал** — charchoqqa qaramay, u ishladi. **Несмотря на дождь, мы гуляли**. Kelishik — **nimani?** (В.п.): **несмотря на погоду, на проблемы**.",
+"ask": {
+"q": "«Sovuqqa qaramay, u suzdi»?",
+"o": [
+"Несмотря на холод, он плавал.",
+"Несмотря на холодом, он плавал.",
+"Из-за холода, он плавал всё равно."
+],
+"ok": "Ajoyib! несмотря на холод.",
+"no": "…ga qaramay — несмотря на холод."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"g",
+"👍",
+"благодаря + Д.п.",
+"yaxshi sabab"
+],
+[
+"r",
+"👎",
+"из-за + Р.п.",
+"yomon sabab"
+],
+[
+"b",
+"💪",
+"несмотря на + В.п.",
+"qaramay"
+]
+],
+"fly": [
+"помощь друга",
+"g",
+"благодаря"
+]
+},
+"say": "Uchta quti: yaxshi natija — **благодаря**, yomon natija — **из-за**, «…ga qaramay» — **несмотря на**. Diqqat: «Благодаря дождю я опоздал» — kulgili xato, chunki kechikish yaxshi emas!"
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: yaxshi sabab — **благодаря + kimga?**: благодаря тебе. Yomon sabab — **из-за + kimning?**: из-за дождя. Qarshilik — **несмотря на + nimani?**: несмотря на усталость. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+950701,
+"Благодаря учителю я сдал экзамен.",
+"Ustozim tufayli imtihondan o'tdim.",
+"🎓",
+"благодаря + учителю",
+[
+"Благодаря учителя я сдал экзамен.",
+"Из-за учителю я сдал экзамен."
+]
+],
+[
+950702,
+"Из-за дождя я опоздал.",
+"Yomg'ir sababli kechikdim.",
+"🌧️",
+"из-за + дождя",
+[
+"Благодаря дождю я опоздал.",
+"Из-за дождь я опоздал."
+]
+],
+[
+950703,
+"Несмотря на усталость, он работал.",
+"Charchoqqa qaramay, u ishladi.",
+"💪",
+"несмотря на + усталость",
+[
+"Несмотря на усталости, он работал.",
+"Благодаря усталости, он работал."
+]
+],
+[
+950704,
+"Спасибо, это всё благодаря тебе!",
+"Rahmat, hammasi sen tufayli!",
+"🙏",
+"благодаря + тебе",
+[
+"Спасибо, это всё благодаря тебя!",
+"Спасибо, это всё из-за тебе!"
+]
+],
+[
+950705,
+"Мы опоздали из-за пробки.",
+"Tirbandlik sababli kechikdik.",
+"🚗",
+"из-за + пробки",
+[
+"Мы опоздали благодаря пробке.",
+"Мы опоздали из-за пробка."
+]
+],
+[
+950706,
+"Несмотря на дождь, мы гуляли.",
+"Yomg'irga qaramay sayr qildik.",
+"☔",
+"несмотря на + дождь",
+[
+"Несмотря на дождя, мы гуляли.",
+"Из-за дождя, мы гуляли всё равно."
+]
+],
+[
+950707,
+"Благодаря вашей помощи всё получилось.",
+"Yordamingiz tufayli hammasi bo'ldi.",
+"🤝",
+"благодаря + помощи",
+[
+"Благодаря вашу помощь всё получилось.",
+"Из-за вашей помощи всё получилось."
+]
+],
+[
+950708,
+"Из-за тебя я не выспался!",
+"Sen tufayli uxlay olmadim!",
+"😠",
+"из-за + тебя",
+[
+"Благодаря тебе я не выспался!",
+"Из-за тебе я не выспался!"
+]
+],
+[
+950709,
+"Несмотря на возраст, он бегает.",
+"Yoshiga qaramay, u yuguradi.",
+"🏃",
+"несмотря на + возраст",
+[
+"Несмотря на возраста, он бегает.",
+"Благодаря возрасту, он бегает всё равно."
+]
+],
+[
+950710,
+"Рейс отменили из-за тумана.",
+"Tuman sababli reys bekor qilindi.",
+"🌫️",
+"из-за + тумана",
+[
+"Рейс отменили благодаря туману.",
+"Рейс отменили из-за туман."
+]
+],
+[
+950711,
+"Благодаря спорту я здоров.",
+"Sport tufayli sog'man.",
+"🏋️",
+"благодаря + спорту",
+[
+"Благодаря спорта я здоров.",
+"Из-за спорту я здоров."
+]
+],
+[
+950712,
+"Несмотря на проблемы, мы не сдаёмся.",
+"Muammolarga qaramay, taslim bo'lmaymiz.",
+"🔥",
+"несмотря на + проблемы",
+[
+"Несмотря на проблем, мы не сдаёмся.",
+"Из-за проблем, мы не сдаёмся всё равно."
+]
+]
+],
+"q": [
+[
+"___ учителю я сдал экзамен.",
+"Благодаря",
+"Из-за",
+"Несмотря на",
+"yaxshi sabab",
+"Благодаря учителю я сдал экзамен.",
+"Ustoz tufayli."
+],
+[
+"___ дождя я опоздал.",
+"Из-за",
+"Благодаря",
+"Несмотря на",
+"yomon sabab",
+"Из-за дождя я опоздал.",
+"Yomg'ir sababli."
+],
+[
+"___ усталость, он работал.",
+"Несмотря на",
+"Из-за",
+"Благодаря",
+"qarshilik",
+"Несмотря на усталость, он работал.",
+"Charchoqqa qaramay."
+],
+[
+"Это всё благодаря ___!",
+"тебе",
+"тебя",
+"тобой",
+"Д.п.",
+"Это всё благодаря тебе!",
+"Sen tufayli."
+],
+[
+"Мы опоздали из-за ___.",
+"пробки",
+"пробке",
+"пробка",
+"Р.п.",
+"Мы опоздали из-за пробки.",
+"Tirbandlik sababli."
+],
+[
+"Несмотря на ___, мы гуляли.",
+"дождь",
+"дождя",
+"дождём",
+"В.п.",
+"Несмотря на дождь, мы гуляли.",
+"Yomg'irga qaramay."
+],
+[
+"Благодаря вашей ___ всё получилось.",
+"помощи",
+"помощь",
+"помощью",
+"Д.п.",
+"Благодаря вашей помощи всё получилось.",
+"Yordamingiz tufayli."
+],
+[
+"Из-за ___ я не выспался!",
+"тебя",
+"тебе",
+"ты",
+"Р.п.",
+"Из-за тебя я не выспался!",
+"Sen tufayli."
+],
+[
+"Рейс отменили ___ тумана.",
+"из-за",
+"благодаря",
+"несмотря на",
+"yomon sabab",
+"Рейс отменили из-за тумана.",
+"Tuman sababli."
+],
+[
+"___ спорту я здоров.",
+"Благодаря",
+"Из-за",
+"Несмотря на",
+"yaxshi sabab",
+"Благодаря спорту я здоров.",
+"Sport tufayli."
+]
+],
+"bins": [
+[
+"g",
+"👍",
+"благодаря"
+],
+[
+"r",
+"👎",
+"из-за"
+],
+[
+"b",
+"💪",
+"несмотря на"
+]
+],
+"box": [
+[
+"Ustozim tufayli o'tdim",
+0,
+"yaxshi sabab",
+"благодаря"
+],
+[
+"Yomg'ir sababli kechikdim",
+1,
+"yomon sabab",
+"из-за"
+],
+[
+"Charchoqqa qaramay ishladi",
+2,
+"qarshilik",
+"несмотря на"
+],
+[
+"Sen tufayli (rahmat!)",
+0,
+"yaxshi",
+"благодаря"
+],
+[
+"Sen tufayli uxlolmadim (jahl)",
+1,
+"yomon",
+"из-за"
+],
+[
+"Sovuqqa qaramay suzdi",
+2,
+"qarshilik",
+"несмотря на"
+],
+[
+"Sport tufayli sog'man",
+0,
+"yaxshi",
+"благодаря"
+],
+[
+"Tuman sababli reys bekor",
+1,
+"yomon",
+"из-за"
+],
+[
+"Yoshiga qaramay yuguradi",
+2,
+"qarshilik",
+"несмотря на"
+],
+[
+"Yordamingiz tufayli bo'ldi",
+0,
+"yaxshi",
+"благодаря"
+],
+[
+"Kasallik sababli kelmadi",
+1,
+"yomon",
+"из-за"
+],
+[
+"Muammolarga qaramay davom etamiz",
+2,
+"qarshilik",
+"несмотря на"
+],
+[
+"Internet tufayli ko'p bilamiz",
+0,
+"yaxshi",
+"благодаря"
+],
+[
+"Tirbandlik sababli",
+1,
+"yomon",
+"из-за"
+],
+[
+"Narxiga qaramay oldi",
+2,
+"qarshilik",
+"несмотря на"
+],
+[
+"Do'stlarim tufayli baxtliman",
+0,
+"yaxshi",
+"благодаря"
+],
+[
+"Shovqin sababli uxlolmadim",
+1,
+"yomon",
+"из-за"
+],
+[
+"Ogohlantirishga qaramay ketdi",
+2,
+"qarshilik",
+"несмотря на"
+],
+[
+"Mehnati tufayli boy bo'ldi",
+0,
+"yaxshi",
+"благодаря"
+],
+[
+"Xato sababli yutqazdik",
+1,
+"yomon",
+"из-за"
+]
+]
 }
 ]
 }
