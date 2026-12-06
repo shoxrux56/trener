@@ -11097,6 +11097,563 @@
 "bir marta"
 ]
 ]
+},
+{
+"id": "ru-a2-11",
+"lv": "A2",
+"o": 11,
+"t": "Grammatika: идти или ходить? ехать или ездить?",
+"s": "Harakat fe'llari: piyoda yoki transportda, hozir ketyapman yoki doim borib turaman",
+"rule": [
+[
+"b",
+"piyoda · hozir, bir tomonga",
+"идти: иду, идёшь",
+"Я иду домой."
+],
+[
+"g",
+"piyoda · doim, borib-kelib",
+"ходить: хожу, ходишь",
+"Я хожу в школу."
+],
+[
+"r",
+"transportda · hozir",
+"ехать: еду, едешь",
+"Я еду на работу."
+],
+[
+"y",
+"transportda · doim",
+"ездить: езжу, ездишь",
+"Я езжу в Москву."
+]
+],
+"rnote": "Hozir yo'ldaman → иду/еду. Odatda, har kuni, borib keldim → хожу/езжу",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🚶",
+"t": "Иду или еду?"
+},
+"say": "Salom! O'zbekchada bitta «bormoq» bor: maktabga boraman, Moskvaga boraman. Ruschada to'rtta! Lekin qo'rqmang: ikkita oddiy savol hammasini hal qiladi. Birinchi: piyodami yoki transportdami? Ikkinchi: hozir yo'ldami yoki odatda?"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[иду] 🚶",
+"piyoda",
+"b"
+],
+"b": [
+"[еду] 🚗",
+"transportda",
+"r"
+]
+},
+"say": "Birinchi savol: oyoq bilanmi? **идти** — piyoda: **Я иду в магазин** — do'konga ketyapman (piyoda). Mashina, avtobus, poyezd bilan bo'lsa — **ехать**: **Я еду на работу на автобусе** — avtobusda ishga ketyapman.",
+"ask": {
+"q": "«Taksida aeroportga ketyapman»?",
+"o": [
+"Я еду в аэропорт на такси.",
+"Я иду в аэропорт на такси.",
+"Я хожу в аэропорт на такси."
+],
+"ok": "Barakalla! Transport — еду.",
+"no": "Taksida — transport: Я еду."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Я [иду] в школу.",
+"hozir maktabga ketyapman",
+"b"
+],
+"b": [
+"Я [хожу] в школу.",
+"maktabga qatnayman (har kuni)",
+"g"
+]
+},
+"say": "Ikkinchi savol: hozir yo'ldami? **Я иду в школу** — hozir, ayni damda ketyapman. **Я хожу в школу** — maktabga qatnayman, har kuni boraman-kelaman. **хожу** — odat, takror, borib-kelish.",
+"ask": {
+"q": "«Men har kuni sportzalga qatnayman»?",
+"o": [
+"Я каждый день хожу в спортзал.",
+"Я каждый день иду в спортзал.",
+"Я каждый день еду в спортзал пешком."
+],
+"ok": "Zo'r! Har kuni — хожу.",
+"no": "Har kuni, odat — хожу."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🚶➡️",
+"иду",
+"piyoda · hozir"
+],
+[
+"g",
+"🚶🔁",
+"хожу",
+"piyoda · doim"
+],
+[
+"r",
+"🚗➡️",
+"еду",
+"transport · hozir"
+],
+[
+"y",
+"🚗🔁",
+"езжу",
+"transport · doim"
+]
+],
+"fly": [
+"каждое лето в Москву",
+"y",
+"езжу"
+]
+},
+"say": "Mana to'rtta quti: **иду** — piyoda, hozir. **хожу** — piyoda, doim. **еду** — transportda, hozir. **езжу** — transportda, doim. **Каждое лето я езжу в Москву** — har yozi Moskvaga borib turaman.",
+"ask": {
+"q": "«Hozir poyezdda Samarqandga ketyapmiz»?",
+"o": [
+"Мы едем в Самарканд на поезде.",
+"Мы ездим в Самарканд на поезде.",
+"Мы идём в Самарканд на поезде."
+],
+"ok": "Ajoyib! Hozir + transport — едем.",
+"no": "Hozir, poyezd — едем."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"я [иду] · ты [идёшь] · они [идут]",
+"идти",
+"b"
+],
+[
+"я [хожу] · ты [ходишь]",
+"ходить",
+"g"
+],
+[
+"я [еду] · ты [едешь]",
+"ехать",
+"r"
+],
+[
+"я [езжу] · ты [ездишь]",
+"ездить",
+"y"
+]
+]
+},
+"say": "Tuslanishi: **иду, идёшь, идёт, идём, идёте, идут**. **хожу, ходишь, ходит**. **еду, едешь, едет**. **езжу, ездишь, ездит**. Bonus: **Вчера я ходил в кино** — kecha kinoga borib keldim. O'tgan zamonda «borib keldim» — **ходил, ездил**!",
+"ask": {
+"q": "«Yozda Turkiyaga borib keldim»?",
+"o": [
+"Летом я ездил в Турцию.",
+"Летом я ехал в Турцию.",
+"Летом я шёл в Турцию."
+],
+"ok": "Qoyil! Borib keldim — ездил.",
+"no": "Borib keldim, transport — ездил."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: piyoda — **идти/ходить**, transport — **ехать/ездить**. Hozir yo'lda — **иду, еду**. Odatda, takror, borib keldim — **хожу, езжу, ходил, ездил**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+931101,
+"Я иду домой.",
+"Uyga ketyapman (piyoda).",
+"🏠",
+"piyoda, hozir → иду",
+[
+"Я еду домой пешком.",
+"Я хожу домой сейчас."
+]
+],
+[
+931102,
+"Я еду на работу на автобусе.",
+"Avtobusda ishga ketyapman.",
+"🚌",
+"transport, hozir → еду",
+[
+"Я иду на работу на автобусе.",
+"Я езжу на работу на автобусе сейчас."
+]
+],
+[
+931103,
+"Я хожу в школу каждый день.",
+"Har kuni maktabga qatnayman.",
+"🏫",
+"piyoda, odat → хожу",
+[
+"Я иду в школу каждый день.",
+"Я еду в школу каждый день пешком."
+]
+],
+[
+931104,
+"Летом мы ездим на море.",
+"Yozda dengizga borib turamiz.",
+"🏖️",
+"transport, odat → ездим",
+[
+"Летом мы едем на море всегда.",
+"Летом мы ходим на море на машине."
+]
+],
+[
+931105,
+"Куда ты идёшь?",
+"Qayerga ketyapsan?",
+"❓",
+"hozir → идёшь",
+[
+"Куда ты ходишь сейчас?",
+"Куда ты идёт?"
+]
+],
+[
+931106,
+"Вчера я ходил в кино.",
+"Kecha kinoga borib keldim.",
+"🎬",
+"borib keldim → ходил",
+[
+"Вчера я шёл в кино и вернулся.",
+"Вчера я иду в кино."
+]
+],
+[
+931107,
+"Мы едем в Самарканд.",
+"Samarqandga ketyapmiz.",
+"🚆",
+"transport, hozir → едем",
+[
+"Мы идём в Самарканд на поезде.",
+"Мы ездим в Самарканд сейчас."
+]
+],
+[
+931108,
+"Он часто ездит в Москву.",
+"U tez-tez Moskvaga borib turadi.",
+"✈️",
+"transport, takror → ездит",
+[
+"Он часто едет в Москву.",
+"Он часто идёт в Москву."
+]
+],
+[
+931109,
+"Дети идут в парк.",
+"Bolalar parkka ketyapti.",
+"🌳",
+"они → идут",
+[
+"Дети идёт в парк.",
+"Дети едут в парк пешком."
+]
+],
+[
+931110,
+"Ты ходишь в спортзал?",
+"Sportzalga qatnaysanmi?",
+"🏋️",
+"odat → ходишь",
+[
+"Ты идёшь в спортзал всегда?",
+"Ты ездишь в спортзал пешком?"
+]
+],
+[
+931111,
+"Летом я ездил в Турцию.",
+"Yozda Turkiyaga borib keldim.",
+"🇹🇷",
+"borib keldim, transport → ездил",
+[
+"Летом я ехал в Турцию и вернулся.",
+"Летом я ходил в Турцию на самолёте."
+]
+],
+[
+931112,
+"Я еду к маме на такси.",
+"Taksida onamning oldiga ketyapman.",
+"🚕",
+"transport, hozir → еду",
+[
+"Я иду к маме на такси.",
+"Я езжу к маме на такси сейчас."
+]
+]
+],
+"q": [
+[
+"Я ___ домой. (piyoda, hozir)",
+"иду",
+"еду",
+"хожу",
+"piyoda, hozir",
+"Я иду домой.",
+"Uyga ketyapman."
+],
+[
+"Я ___ на работу на автобусе. (hozir)",
+"еду",
+"иду",
+"езжу",
+"transport, hozir",
+"Я еду на работу на автобусе.",
+"Avtobusda ketyapman."
+],
+[
+"Я ___ в школу каждый день.",
+"хожу",
+"иду",
+"еду",
+"piyoda, odat",
+"Я хожу в школу каждый день.",
+"Har kuni qatnayman."
+],
+[
+"Летом мы ___ на море.",
+"ездим",
+"едем",
+"ходим",
+"transport, odat",
+"Летом мы ездим на море.",
+"Yozda dengizga borib turamiz."
+],
+[
+"Куда ты ___? (hozir, piyoda)",
+"идёшь",
+"ходишь",
+"едешь",
+"hozir → идёшь",
+"Куда ты идёшь?",
+"Qayerga ketyapsan?"
+],
+[
+"Вчера я ___ в кино. (borib keldim)",
+"ходил",
+"шёл",
+"иду",
+"borib keldim → ходил",
+"Вчера я ходил в кино.",
+"Kinoga borib keldim."
+],
+[
+"Он часто ___ в Москву.",
+"ездит",
+"едет",
+"идёт",
+"transport, takror",
+"Он часто ездит в Москву.",
+"Tez-tez boradi."
+],
+[
+"Дети ___ в парк. (hozir)",
+"идут",
+"ходят",
+"едут",
+"hozir, piyoda",
+"Дети идут в парк.",
+"Bolalar parkka ketyapti."
+],
+[
+"Ты ___ в спортзал? (qatnaysanmi)",
+"ходишь",
+"идёшь",
+"едешь",
+"odat → ходишь",
+"Ты ходишь в спортзал?",
+"Sportzalga qatnaysanmi?"
+],
+[
+"Летом я ___ в Турцию. (borib keldim)",
+"ездил",
+"ехал",
+"ходил",
+"transport, borib keldim",
+"Летом я ездил в Турцию.",
+"Turkiyaga borib keldim."
+]
+],
+"bins": [
+[
+"b",
+"🚶",
+"иду"
+],
+[
+"g",
+"🔁",
+"хожу"
+],
+[
+"r",
+"🚗",
+"еду"
+],
+[
+"y",
+"🚆",
+"езжу"
+]
+],
+"box": [
+[
+"сейчас в магазин пешком",
+0,
+"hozir, piyoda",
+"иду"
+],
+[
+"каждый день в школу пешком",
+1,
+"har kuni, piyoda",
+"хожу"
+],
+[
+"сейчас на работу на автобусе",
+2,
+"hozir, avtobus",
+"еду"
+],
+[
+"каждое лето на море на машине",
+3,
+"har yozi, mashina",
+"езжу"
+],
+[
+"сейчас домой пешком",
+0,
+"hozir",
+"иду"
+],
+[
+"часто в парк пешком",
+1,
+"tez-tez",
+"хожу"
+],
+[
+"сейчас в аэропорт на такси",
+2,
+"hozir, taksi",
+"еду"
+],
+[
+"часто в Москву на поезде",
+3,
+"tez-tez, poyezd",
+"езжу"
+],
+[
+"вот я в кафе иду, жди",
+0,
+"hozir",
+"иду"
+],
+[
+"по субботам в бассейн",
+1,
+"shanbalari",
+"хожу"
+],
+[
+"сейчас к маме на метро",
+2,
+"hozir, metro",
+"еду"
+],
+[
+"каждую неделю в деревню",
+3,
+"har hafta, transport",
+"езжу"
+],
+[
+"сейчас на урок пешком",
+0,
+"hozir",
+"иду"
+],
+[
+"всегда на работу пешком",
+1,
+"doim",
+"хожу"
+],
+[
+"сейчас в Самарканд на поезде",
+2,
+"hozir, poyezd",
+"еду"
+],
+[
+"иногда в Бухару на машине",
+3,
+"ba'zan, mashina",
+"езжу"
+],
+[
+"я уже иду, через минуту буду",
+0,
+"hozir",
+"иду"
+],
+[
+"редко в театр пешком",
+1,
+"kamdan-kam",
+"хожу"
+],
+[
+"сейчас в банк на машине",
+2,
+"hozir, mashina",
+"еду"
+],
+[
+"каждый год в Турцию",
+3,
+"har yili",
+"езжу"
+]
+]
 }
 ]
 }
