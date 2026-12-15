@@ -43,7 +43,7 @@
   }
   function allWords(L, not) { var w = []; L.forEach(function (x) { words(x[1]).forEach(function (y) { if (y.length > 2 && y.toLowerCase() !== not.toLowerCase() && w.indexOf(y) < 0) w.push(y); }); }); return w; }
   function rounds(L) {
-    var R = [], base = sh(L), types = ["fill", "listen", "letters", "fill", "listen", "letters", "fill", "listen"];
+    var R = [], base = sh(L), types = ["fill", "listen", "letters", "fill", "listen", "letters", "fill", "listen"], sft = (window.DAY || 0) % 3; types = types.slice(sft).concat(types.slice(0, sft));
     for (var i = 0; i < 8; i++) {
       var it = base[i % base.length], t = types[i];
       if (t === "fill") { var ws = words(it[1]).filter(function (w) { return w.length > 2; }).sort(function (a, b) { return b.length - a.length; }); if (!ws.length) t = "listen"; else { var key = ws[0], op = sh([key].concat(sh(allWords(L, key)).slice(0, 2))); if (op.length < 2) t = "listen"; else R.push({ t: "fill", it: it, key: key, op: op }); } }
@@ -55,7 +55,7 @@
   function open() {
     var L = pool(); if (L.length < 3) return;
     var R = rounds(L), n = 0, hearts = 5, good = 0;
-    var el = document.createElement("div"); el.id = "oy"; document.body.appendChild(el);
+    var el = document.createElement("div"); el.id = "oy"; el.style.backgroundImage = "url('lib/o" + (1 + (window.DAY || 0) % 2) + ".jpg')"; document.body.appendChild(el);
     function close() { try { speechSynthesis.cancel(); } catch (e) {} el.remove(); }
     function head() { return '<div class="oh"><button class="ox" aria-label="Yopish">✕</button><div class="op2"><i style="width:' + Math.round(n / R.length * 100) + '%"></i></div><div class="ov">❤️ ' + hearts + "</div></div>"; }
     function mon() { return '<div class="om">' + MON + "</div>"; }
