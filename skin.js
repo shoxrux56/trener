@@ -31,6 +31,7 @@
     "body.sk .bd>.bank .tl{background:#fff;color:#333;border:0;border-bottom:5px solid #cfd8dc;border-radius:16px;box-shadow:0 4px 8px rgba(0,0,0,.25);font-size:20px;padding:11px 14px;margin:5px 4px}"+
     "body.sk .bd>.bank{display:flex;flex-wrap:wrap;justify-content:center;margin-top:14px}"+
     "body.sk.go .bd>.ans{animation:skgo .9s .15s ease-in forwards}@keyframes skgo{from{transform:none}to{transform:translateX(120vw)}}"+
+    "body.sk .mg,body.sk .bd>small,body.sk .bd .tip{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.7)}body.sk .mtc.op[style*='var(--b)']{background:linear-gradient(160deg,#7f6bff,#4f46e5)!important;border-bottom-color:#3730a3!important;box-shadow:0 4px 10px rgba(0,0,0,.35)}body.sk .mt{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}body.sk .mt .op{width:100%;margin:0;min-width:0}body.sk .btn:disabled{background:rgba(255,255,255,.55);color:#666}"+
     "#skm{position:fixed;left:50%;bottom:0;transform:translateX(-50%);height:min(26vh,210px);z-index:0;pointer-events:none;filter:drop-shadow(0 8px 10px rgba(0,0,0,.4))}#skm svg{height:100%;display:block;transform-origin:50% 100%}" +
     "#skm.hop svg{animation:skp .5s}#skm.no svg{animation:skh .45s}" +
     "@keyframes skp{40%{transform:translateY(-26px) scale(1.05)}}@keyframes skh{25%{transform:translateX(-12px)}75%{transform:translateX(12px)}}";
@@ -55,7 +56,7 @@
   window.draw = function () {
     var r = _draw.apply(this, arguments), it = window.L && L.q && L.q[L.i];
     try {
-      if (it && it.t !== "teach" && it.t !== "speak") {
+      if (it) {
         document.body.classList.add("sk"); document.body.classList.remove("go"); bgEl(theme()); document.body.dataset.t = it.t; var m = mon(); try { var rr = document.querySelector('.bd .ru'); if (rr && it.t === 'fill' && rr.innerHTML.indexOf('＿') >= 0) rr.innerHTML = rr.innerHTML.replace(/＿+/, '<span class="gap"></span>'); } catch (e) {} m.className = "";
         if (L.st === "ok") { void m.offsetWidth; m.className = "hop"; if (it.t === "build" || it.t === "dict") document.body.classList.add("go"); if (it.t === "fill" || it.t === "mc") fly(); var gp = document.querySelector('.bd .gap'); if (gp && it.t === 'fill') { gp.textContent = it.a; gp.style.borderStyle = 'solid'; gp.style.padding = '0 8px'; gp.style.color = '#2b8a00'; } if (!it.skAuto) { it.skAuto = 1; setTimeout(function () { try { if (window.L && L.q[L.i] === it && L.st === "ok") nxt(1); } catch (e) {} }, 1100); } }
         else if (L.st === "no") { void m.offsetWidth; m.className = "no"; }
