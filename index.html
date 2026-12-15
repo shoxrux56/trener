@@ -275,7 +275,7 @@ function distract(item,field,n){var Ln=item[field].length;
   var c=POOL.filter(function(x){return x[0]!==item[0]&&x[field]!==item[field]&&Math.abs(x[field].length-Ln)<=Math.max(8,Ln*.5)});
   if(c.length<n)c=POOL.filter(function(x){return x[0]!==item[0]});return sh(c).slice(0,n).map(function(x){return x[field]})}
 function core(w){var m=w.match(/^([«"(]*)(.+?)([.,!?;:»")…]*)$/);return m?[m[1],m[2],m[3]]:["",w,""]}
-function mkEx(t,it,k){var e={t:t,item:it,k:k};
+function mkEx(t,it,k){if(t==="tf")t="mc";var e={t:t,item:it,k:k};
   if(t==="fill"){var w=words(it[1]);if(w.length<3)t=e.t="mc";
     else{var bi=0,bl=0;w.forEach(function(x,i){var c=core(x)[1];if(c.length>bl){bl=c.length;bi=i}});var p=core(w[bi]),ans=p[1];
       var dis=[];sh(POOL).some(function(x){words(x[1]).forEach(function(z){var c=core(z)[1];if(dis.length<2&&c.length>=3&&Math.abs(c.length-ans.length)<=3&&c.toLowerCase()!==ans.toLowerCase()&&dis.indexOf(c)<0&&w.map(function(q){return core(q)[1].toLowerCase()}).indexOf(c.toLowerCase())<0)dis.push(c)});return dis.length>=2});
