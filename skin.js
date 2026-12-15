@@ -24,6 +24,13 @@
     "body.sk .gap{display:inline-block;min-width:78px;height:40px;vertical-align:middle;border:3px dashed #58cc02;border-radius:12px;margin:0 4px}"+
     "body.sk .ft .op{background:rgba(255,255,255,.9);color:#555;border:0;border-bottom:4px solid #ccc;box-shadow:none;min-width:0;padding:9px 16px;font-size:15px;margin:0}"+
     "body.sk .bd>div:first-child{opacity:.9}.fly{position:fixed;z-index:9;pointer-events:none;border-radius:50px;background:radial-gradient(circle at 30% 30%,#e8ae5c,#c98532);color:#3a2200;font-weight:900;font-size:22px;padding:14px 22px;transition:transform .55s cubic-bezier(.5,-.2,.6,1),opacity .55s}"+
+    "body.sk[data-t=build] .bd>.ans,body.sk[data-t=dict] .bd>.ans{display:flex;flex-wrap:nowrap;align-items:flex-end;gap:6px;min-height:78px;padding:10px 8px 18px 54px;background:rgba(255,255,255,.18);border-radius:18px;border-bottom:7px solid #6b4a2b;position:relative;overflow:hidden}"+
+    "body.sk[data-t=build] .bd>.ans:before,body.sk[data-t=dict] .bd>.ans:before{content:'\\1F682';position:absolute;left:6px;bottom:10px;font-size:40px;transform:scaleX(-1)}"+
+    "body.sk[data-t=build] .bd>.ans .tl,body.sk[data-t=dict] .bd>.ans .tl{position:relative;flex:0 0 auto;background:#ff7043;color:#fff;border:0;border-radius:8px;border-bottom:0;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18);padding:10px 12px;font-size:19px;margin-bottom:6px}"+
+    "body.sk .bd>.ans .tl:before,body.sk .bd>.ans .tl:after{content:'';position:absolute;bottom:-9px;width:12px;height:12px;border-radius:50%;background:#2b2b2b}body.sk .bd>.ans .tl:before{left:14%}body.sk .bd>.ans .tl:after{right:14%}"+
+    "body.sk .bd>.bank .tl{background:#fff;color:#333;border:0;border-bottom:5px solid #cfd8dc;border-radius:16px;box-shadow:0 4px 8px rgba(0,0,0,.25);font-size:20px;padding:11px 14px;margin:5px 4px}"+
+    "body.sk .bd>.bank{display:flex;flex-wrap:wrap;justify-content:center;margin-top:14px}"+
+    "body.sk.go .bd>.ans{animation:skgo .9s .15s ease-in forwards}@keyframes skgo{from{transform:none}to{transform:translateX(120vw)}}"+
     "#skm{position:fixed;left:50%;bottom:0;transform:translateX(-50%);height:min(26vh,210px);z-index:0;pointer-events:none;filter:drop-shadow(0 8px 10px rgba(0,0,0,.4))}#skm svg{height:100%;display:block;transform-origin:50% 100%}" +
     "#skm.hop svg{animation:skp .5s}#skm.no svg{animation:skh .45s}" +
     "@keyframes skp{40%{transform:translateY(-26px) scale(1.05)}}@keyframes skh{25%{transform:translateX(-12px)}75%{transform:translateX(12px)}}";
@@ -49,8 +56,8 @@
     var r = _draw.apply(this, arguments), it = window.L && L.q && L.q[L.i];
     try {
       if (it && it.t !== "teach" && it.t !== "speak") {
-        document.body.classList.add("sk"); bgEl(theme()); document.body.dataset.t = it.t; var m = mon(); try { var rr = document.querySelector('.bd .ru'); if (rr && it.t === 'fill' && rr.innerHTML.indexOf('＿') >= 0) rr.innerHTML = rr.innerHTML.replace(/＿+/, '<span class="gap"></span>'); } catch (e) {} m.className = "";
-        if (L.st === "ok") { void m.offsetWidth; m.className = "hop"; if (it.t === "fill" || it.t === "mc") fly(); var gp = document.querySelector('.bd .gap'); if (gp && it.t === 'fill') { gp.textContent = it.a; gp.style.borderStyle = 'solid'; gp.style.padding = '0 8px'; gp.style.color = '#2b8a00'; } if (!it.skAuto) { it.skAuto = 1; setTimeout(function () { try { if (window.L && L.q[L.i] === it && L.st === "ok") nxt(1); } catch (e) {} }, 1100); } }
+        document.body.classList.add("sk"); document.body.classList.remove("go"); bgEl(theme()); document.body.dataset.t = it.t; var m = mon(); try { var rr = document.querySelector('.bd .ru'); if (rr && it.t === 'fill' && rr.innerHTML.indexOf('＿') >= 0) rr.innerHTML = rr.innerHTML.replace(/＿+/, '<span class="gap"></span>'); } catch (e) {} m.className = "";
+        if (L.st === "ok") { void m.offsetWidth; m.className = "hop"; if (it.t === "build" || it.t === "dict") document.body.classList.add("go"); if (it.t === "fill" || it.t === "mc") fly(); var gp = document.querySelector('.bd .gap'); if (gp && it.t === 'fill') { gp.textContent = it.a; gp.style.borderStyle = 'solid'; gp.style.padding = '0 8px'; gp.style.color = '#2b8a00'; } if (!it.skAuto) { it.skAuto = 1; setTimeout(function () { try { if (window.L && L.q[L.i] === it && L.st === "ok") nxt(1); } catch (e) {} }, 1100); } }
         else if (L.st === "no") { void m.offsetWidth; m.className = "no"; }
       } else off();
     } catch (e) {}
