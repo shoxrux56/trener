@@ -36,8 +36,8 @@
     "#skm.hop svg{animation:skp .5s}#skm.no svg{animation:skh .45s}" +
     "@keyframes skp{40%{transform:translateY(-26px) scale(1.05)}}@keyframes skh{25%{transform:translateX(-12px)}75%{transform:translateX(12px)}}";
   var st = document.createElement("style"); st.textContent = CSS; document.head.appendChild(st);
-  var BGS = ["lib/o1.jpg", "lib/o2.jpg"], HUES = [0, 35, 80, 150, 210, 300], MC = [["#4cc98a", "#7fe0ae", "#2f9e6b"], ["#ff9f43", "#ffc27a", "#d9791c"], ["#6c8cff", "#9fb4ff", "#4a62d6"], ["#ff6b9d", "#ff9fc0", "#d93f78"], ["#b06cff", "#cf9fff", "#8a3fd6"], ["#ffd23f", "#ffe58a", "#d9a800"]];
-  function theme() { var d = (window.DAY || 1) - 1; return { bg: BGS[d % BGS.length], hue: HUES[(d * 5 + Math.floor(d / 2)) % HUES.length], m: MC[d % MC.length] }; }
+  var BGS = ["lib/o1.jpg", "lib/o2.jpg", "lib/o3.jpg"], TI = ["teach", "mc", "tf", "listen", "speak", "match", "mem", "uzru", "fill", "build", "dict", "pic"], HUES = [0, 35, 80, 150, 210, 300], MC = [["#4cc98a", "#7fe0ae", "#2f9e6b"], ["#ff9f43", "#ffc27a", "#d9791c"], ["#6c8cff", "#9fb4ff", "#4a62d6"], ["#ff6b9d", "#ff9fc0", "#d93f78"], ["#b06cff", "#cf9fff", "#8a3fd6"], ["#ffd23f", "#ffe58a", "#d9a800"]];
+  function theme(t) { var d = (window.DAY || 1) - 1, ti = Math.max(0, TI.indexOf(t)); return { bg: BGS[(d + ti) % BGS.length], hue: HUES[(d * 5 + Math.floor(d / 2)) % HUES.length], m: MC[d % MC.length] }; }
   function bgEl(T) { var b = document.getElementById("skbg"); if (!b) { b = document.createElement("div"); b.id = "skbg"; document.body.appendChild(b); } b.style.backgroundImage = "url('" + T.bg + "')"; b.style.filter = "hue-rotate(" + T.hue + "deg)"; }
   function mon() { var m = document.getElementById("skm"); if (!m) { m = document.createElement("div"); m.id = "skm"; var T = theme(); m.innerHTML = MON.replace(/#4cc98a/g, T.m[0]).replace(/#7fe0ae/g, T.m[1]).replace(/#2f9e6b/g, T.m[2]); document.body.appendChild(m); } return m; }
   function off() { document.body.classList.remove("sk"); delete document.body.dataset.t; var m = document.getElementById("skm"); if (m) m.remove(); }
@@ -57,7 +57,7 @@
     var r = _draw.apply(this, arguments), it = window.L && L.q && L.q[L.i];
     try {
       if (it) {
-        document.body.classList.add("sk"); document.body.classList.remove("go"); bgEl(theme()); document.body.dataset.t = it.t; var m = mon(); try { var rr = document.querySelector('.bd .ru'); if (rr && it.t === 'fill' && rr.innerHTML.indexOf('＿') >= 0) rr.innerHTML = rr.innerHTML.replace(/＿+/, '<span class="gap"></span>'); } catch (e) {} m.className = "";
+        document.body.classList.add("sk"); document.body.classList.remove("go"); bgEl(theme(it.t)); document.body.dataset.t = it.t; var m = mon(); try { var rr = document.querySelector('.bd .ru'); if (rr && it.t === 'fill' && rr.innerHTML.indexOf('＿') >= 0) rr.innerHTML = rr.innerHTML.replace(/＿+/, '<span class="gap"></span>'); } catch (e) {} m.className = "";
         if (L.st === "ok") { void m.offsetWidth; m.className = "hop"; if (it.t === "build" || it.t === "dict") document.body.classList.add("go"); if (it.t === "fill" || it.t === "mc") fly(); var gp = document.querySelector('.bd .gap'); if (gp && it.t === 'fill') { gp.textContent = it.a; gp.style.borderStyle = 'solid'; gp.style.padding = '0 8px'; gp.style.color = '#2b8a00'; } if (!it.skAuto) { it.skAuto = 1; setTimeout(function () { try { if (window.L && L.q[L.i] === it && L.st === "ok") nxt(1); } catch (e) {} }, 1100); } }
         else if (L.st === "no") { void m.offsetWidth; m.className = "no"; }
       } else off();
