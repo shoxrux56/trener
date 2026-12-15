@@ -128,7 +128,10 @@ var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="
   /* 5 ta topshiriq, har biri boshqa gapda: 2 × gap tuzish, 1 × eshitib tuzish, 2 × rasm */
   var used=[],take=function(f){var k=g.filter(function(x){return used.indexOf(x)<0&&(!f||f(x))})[0];if(k==null)k=g.filter(function(x){return !f||f(x)})[used.length%Math.max(1,g.length)];if(k==null)k=g[used.length%g.length];used.push(k);return k};
   var long=function(k){return words(its[k][1]).length>=3};
-  [["build",long],["build",long],["dict",long],["pic",null],["pic",null]].forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
+  /* har dars boshqacha: 8 turdan 6 tasi, tartibi kun raqamiga qarab o'zgaradi (bir xillikdan qochish) */
+  var sd=(DAY||1)*7919+u*104729,rr=function(){sd=(sd*1664525+1013904223)>>>0;return sd/4294967296},PT=["fill","build","listen","uzru","dict","mc","pic","speak"];
+  for(var pi=PT.length-1;pi>0;pi--){var pj=Math.floor(rr()*(pi+1)),px=PT[pi];PT[pi]=PT[pj];PT[pj]=px}
+  PT.slice(0,6).map(function(t){return [t,(t==="build"||t==="dict"||t==="fill")?long:null]}).forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
   arr=fixAdj(arr);
   return q.concat(arr)};   /* juftlik olib tashlandi: tanib olishni yomg'ir o'yini qiladi */
 var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}

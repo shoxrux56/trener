@@ -275,7 +275,7 @@ function distract(item,field,n){var Ln=item[field].length;
   var c=POOL.filter(function(x){return x[0]!==item[0]&&x[field]!==item[field]&&Math.abs(x[field].length-Ln)<=Math.max(8,Ln*.5)});
   if(c.length<n)c=POOL.filter(function(x){return x[0]!==item[0]});return sh(c).slice(0,n).map(function(x){return x[field]})}
 function core(w){var m=w.match(/^([«"(]*)(.+?)([.,!?;:»")…]*)$/);return m?[m[1],m[2],m[3]]:["",w,""]}
-function mkEx(t,it,k){if(t==="tf")t="mc";if((t==="uzru"||t==="mc")&&Math.random()<.55)t="listen";var e={t:t,item:it,k:k};
+function mkEx(t,it,k){if(t==="tf")t="mc";if((t==="uzru"||t==="mc")&&Math.random()<.15)t="listen";var e={t:t,item:it,k:k};
   if(t==="fill"){var w=words(it[1]);if(w.length<3)t=e.t="mc";
     else{var bi=0,bl=0;w.forEach(function(x,i){var c=core(x)[1];if(c.length>bl){bl=c.length;bi=i}});var p=core(w[bi]),ans=p[1];
       var dis=[];sh(POOL).some(function(x){words(x[1]).forEach(function(z){var c=core(z)[1];if(dis.length<2&&c.length>=3&&Math.abs(c.length-ans.length)<=3&&c.toLowerCase()!==ans.toLowerCase()&&dis.indexOf(c)<0&&w.map(function(q){return core(q)[1].toLowerCase()}).indexOf(c.toLowerCase())<0)dis.push(c)});return dis.length>=2});
@@ -351,18 +351,19 @@ var TPLS=[
  {n:"Xotira kuni",e:"🧠",f:function(ks){return [mkMem(ks.slice(0,4))].concat(mixq(exs("pic",ks,3).concat(exs("build",ks,2),exs("listen",ks,2))),[mkMem(sh(ks).slice(0,4)),mkRace(ks)])}},
  {n:"Marafon",e:"🏁",f:function(ks){return [mkRace(ks)].concat(mixq(exs("pic",ks,3).concat(exs("listen",ks,2),exs("build",ks,2))),[mkRace(ks)])}}
 ];
+function mkVar(ks,u){/* har dars har xil: turlar to'plami va tartibi dars raqamiga qarab o'zgaradi, bir xil tur ketma-ket kelmaydi */
+  var seed=(u+1)*7919+(window.DAY||0)*104729,r=function(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+  var P=["fill","build","listen","uzru","dict","mc","pic","speak"],T=P.slice();
+  for(var i=T.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),x=T[i];T[i]=T[j];T[j]=x}
+  T=T.slice(0,7);var arr=T.map(function(t,i){var k=ks[i%ks.length];return mkEx(t,its[k],k)});
+  arr=fixAdj(arr);var mid=Math.ceil(arr.length/2),extra=(u%2)?mkMatch(ks.slice(0,5)):mkMem(ks.slice(0,4));
+  if(ks.length>=3)arr.splice(mid,0,extra);arr.push(mkRace(ks));return arr}
 function mk(u){var q=[];
   if(u<UN.length){var ks=UN[u].k;
     var M=UN[u].m;
     if(M!=="play")ks.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
     if(M==="see")return q;
-    if(M==="play"&&UN[u].tp>=0)return TPLS[UN[u].tp].f(ks);
-    var g=sh(ks),arr=[];
-    g.slice(0,Math.min(5,g.length)).forEach(function(k,j){arr.push(mkEx("pic",its[k],k))});
-    g.slice(0,2).forEach(function(k){arr.push(mkEx("build",its[k],k))});
-    g.slice(2,4).forEach(function(k){arr.push(mkEx("listen",its[k],k))});
-    arr=fixAdj(sh(arr));
-    q=q.concat(fixAdj(arr));if(ks.length>=3)q.push(mkMatch(ks.slice(0,5)));q.push(mkRace(ks))}
+    return q.concat(mkVar(ks,u))}
   else{var T5=["mc","tf","fill","build","uzru","dict"],off=Math.floor(Math.random()*6);
     var arr2=fixAdj(sh(its.map(function(_,k){return mkEx(T5[(k+off)%6],its[k],k)})));
     var idx=its.map(function(_,i){return i}),h=Math.ceil(idx.length/2);
@@ -576,4 +577,4 @@ function init(){
 })();
 init();
 </script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=36"></script><script src="yomgir.js?v=13"></script><script src="gdars.js?v=13"></script><script src="skin.js?v=19"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=36"></script><script src="yomgir.js?v=14"></script><script src="gdars.js?v=13"></script><script src="skin.js?v=20"></script></body></html>
