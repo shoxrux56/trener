@@ -181,7 +181,7 @@ function weakAll(){return allRecs().filter(function(w){return isWeak(w.r)}).sort
 function tyStat(ty,ok){var a=G.ty[ty]||(G.ty[ty]=[0,0]);a[ok?0:1]++;var k=String(today()),w=G.wk[k]||(G.wk[k]=[0,0]);w[ok?0:1]++;
   var ks=Object.keys(G.wk);if(ks.length>21)ks.sort(function(x,y){return x-y}).slice(0,ks.length-21).forEach(function(x){delete G.wk[x]})}
 function lagStat(g){G.lg[g<=1?0:g<=3?1:g<=7?2:g<=30?3:4]++}
-function pickType(o){var a=(o.lap>=2||o.st<=2)?["mc","listen","uzru","tf"]:o.st<=4?["fill","uzru","listen","dict"]:["dict","build","speak","fill","listen"];return a[Math.floor(Math.random()*a.length)]}
+function pickType(o){var a=(o.lap>=2||o.st<=2)?["mc","listen","uzru","tf"]:o.st<=4?["fill","uzru","listen","dict"]:["dict","build","fill","listen"];return a[Math.floor(Math.random()*a.length)]}
 
 /* ============ bosh sahifa (yo'l xaritasi) ============ */
 function home(){try{rStop()}catch(e){}if(!DAYS[DAY-1])return memo();if(L&&L.dirty)saveG();L=null;
@@ -353,7 +353,7 @@ var TPLS=[
 ];
 function mkVar(ks,u){/* har dars har xil: turlar to'plami va tartibi dars raqamiga qarab o'zgaradi, bir xil tur ketma-ket kelmaydi */
   var seed=(u+1)*7919+(window.DAY||0)*104729,r=function(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
-  var P=["fill","build","listen","uzru","dict","mc","pic","speak"],T=P.slice();
+  var P=["fill","build","listen","uzru","dict","mc","pic"],T=P.slice();
   for(var i=T.length-1;i>0;i--){var j=Math.floor(r()*(i+1)),x=T[i];T[i]=T[j];T[j]=x}
   T=T.slice(0,7);var arr=T.map(function(t,i){var k=ks[i%ks.length];return mkEx(t,its[k],k)});
   arr=fixAdj(arr);var mid=Math.ceil(arr.length/2),extra=(u%2)?mkMatch(ks.slice(0,5)):mkMem(ks.slice(0,4));
@@ -577,4 +577,4 @@ function init(){
 })();
 init();
 </script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=36"></script><script src="yomgir.js?v=15"></script><script src="gdars.js?v=13"></script><script src="skin.js?v=20"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=36"></script><script src="yomgir.js?v=16"></script><script src="gdars.js?v=13"></script><script src="skin.js?v=20"></script></body></html>
