@@ -37,6 +37,7 @@ document.head.appendChild(css);
 /* 🏆 rekord = 10 ta to'g'ri javobni bajarish VAQTI (soniya, kam = yaxshi). Seriya rekordi emas: o'yin 10 da tugagani uchun u 10 dan oshmasdi */
 function recGet(){try{return (window.XRECT&&XRECT())||0}catch(e){return 0}}
 function recSet(v){try{window.XRECTSET&&XRECTSET(v)}catch(e){}}
+var SLOW=7;/* hamma tushish o'yinlariga qo'shimcha 7 soniya (sekinroq, asabni buzmasin) */
 function sec(ms){return (ms/1000).toFixed(1).replace('.',',')+' s'}
 function sayIt(it){var sv=L;try{L={q:[{item:it}],i:0};sayCur()}catch(e){try{sayT(it[1])}catch(x){}}L=sv}
 
@@ -67,7 +68,7 @@ window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnim
   var deck=(it.ks&&it.ks.length?it.ks:its.map(function(_,k){return k}));
   if(!it.old)it.old=(!window.GDLON&&it.kind!=="box"&&window.OLD&&OLD.length)?OLD.splice(0,5):[];   /* 🔁 Anki: vaqti kelgan eski gaplar yomg'irga aralashadi */
   R={it:it,K:K,deck:deck,pool:[],sc:0,lives:LIVES,combo:0,best:0,lock:1,nr:0,rb:recGet(),n:0,oldq:it.old.filter(function(w){return !w.graded}),
-     dur:it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2,min:it.kind==="box"?1.6:it.kind==="tf"?2.4:3};
+     dur:SLOW+(it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2),min:SLOW+(it.kind==="box"?1.6:it.kind==="tf"?2.4:3)};
   $("#app").innerHTML='<div class="top"><button class="x" onclick="rainQuit()" aria-label="Yopish">✕</button><div class="pg"><i id="rnp" style="width:0%"></i></div><span style="font-size:18px">'+K[1]+'</span></div><div class="bd">'+
    '<div class="rn-hud"><span id="rnl"></span><span id="rnc" style="color:#ff9600"></span><span id="rns" style="color:#ce82ff"></span><span id="rnt0" style="color:var(--b)">⏱ 0,0 s</span></div>'+
    '<div class="rn-area" id="rna"><div class="rn-cd" id="rncd">3</div><div class="rn-tip" id="rnt"></div></div><div class="rn-btns" id="rnb"></div></div>';
@@ -128,7 +129,10 @@ var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="
   /* 5 ta topshiriq, har biri boshqa gapda: 2 × gap tuzish, 1 × eshitib tuzish, 2 × rasm */
   var used=[],take=function(f){var k=g.filter(function(x){return used.indexOf(x)<0&&(!f||f(x))})[0];if(k==null)k=g.filter(function(x){return !f||f(x)})[used.length%Math.max(1,g.length)];if(k==null)k=g[used.length%g.length];used.push(k);return k};
   var long=function(k){return words(its[k][1]).length>=3};
-  [["build",long],["build",long],["dict",long],["pic",null],["pic",null]].forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
+  /* har dars boshqacha: 8 turdan 6 tasi, tartibi kun raqamiga qarab o'zgaradi (bir xillikdan qochish) */
+  var sd=(DAY||1)*7919+u*104729,rr=function(){sd=(sd*1664525+1013904223)>>>0;return sd/4294967296},PT=["fill","build","listen","uzru","dict","mc","pic","speak"];
+  for(var pi=PT.length-1;pi>0;pi--){var pj=Math.floor(rr()*(pi+1)),px=PT[pi];PT[pi]=PT[pj];PT[pj]=px}
+  PT.slice(0,6).map(function(t){return [t,(t==="build"||t==="dict"||t==="fill")?long:null]}).forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
   arr=fixAdj(arr);
   return q.concat(arr)};   /* juftlik olib tashlandi: tanib olishni yomg'ir o'yini qiladi */
 var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}
