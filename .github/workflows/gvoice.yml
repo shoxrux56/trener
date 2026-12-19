@@ -27,8 +27,8 @@ jobs:
           GV_FORCE: ${{ github.event.inputs.force || '0' }}
         run: |
           if [ "$GV_MODE" = "edge" ]; then pip install -q edge-tts; fi
-          python3 -u tools/gvoice.py
-          if [ "$GV_MODE" != "edge" ]; then pip install -q edge-tts && GV_MODE=edge GV_FORCE=0 python3 -u tools/gvoice.py; fi   # Rumiyo ulgurmagan yangi gaplarga vaqtincha Madina ovozi
+          timeout 38m python3 -u tools/gvoice.py || true   # 55 daqiqada kesilib, saqlanmay qolmasin
+          if [ "$GV_MODE" != "edge" ]; then pip install -q edge-tts && GV_MODE=edge GV_FORCE=0 timeout 10m python3 -u tools/gvoice.py || true; fi   # Rumiyo ulgurmagan yangi gaplarga vaqtincha Madina ovozi
       - name: Saqlash
         run: |
           git add gv
