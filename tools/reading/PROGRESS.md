@@ -4,3 +4,4 @@ Fayllar: src/<til>_<daraja>.txt (=== kun, T:, S:, W:, Q: 8 ta). `python3 build.p
 Qoida: o'tilgan so'z >= 85%, W: bilan lug'atda yo'q so'zlar, 8 savol (to'g'ri javob birinchi yoziladi).
 ## Tayyor
 - ru A1: 6/6
+- ru A2: 13/13

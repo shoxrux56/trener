@@ -1,0 +1,248 @@
+=== 49
+T: Погода и природа | Ob-havo va tabiat
+S: Сегодня в городе тепло и солнечно.
+S: Утром светит солнце, небо голубое.
+S: Днем дует легкий ветер.
+S: Весной в парке красиво: цветут цветы, а деревья зеленые.
+S: Летом здесь очень жарко, часто нет дождя.
+S: Осенью идет дождь, и становится холодно.
+S: Зимой идет снег, и все белое.
+S: Я люблю природу и гуляю каждый день.
+W: дует=esadi; легкий=yengil; ветер=shamol; голубое=moviy; солнце=quyosh; солнечно=quyoshli; белое=oq; зеленые=yashil; становится=bo'ladi; природу=tabiatni
+Q: Bugun shaharda ob-havo qanday? | Issiq va quyoshli | Sovuq va yomg'irli | Shamolli va qorli | Bulutli va salqin
+Q: Ertalab osmon qanday? | Moviy | Kulrang | Qora | Oq
+Q: Tushdan keyin nima bo'ladi? | Yengil shamol esadi | Yomg'ir yog'adi | Qor yog'adi | Tuman tushadi
+Q: Bahorda bog'da nima bo'ladi? | Gullar ochiladi | Barglar to'kiladi | Qor yog'adi | Daryo muzlaydi
+Q: Yozda ob-havo qanday? | Juda issiq | Salqin | Qorli | Shamolli
+Q: Kuzda nima bo'ladi? | Yomg'ir yog'adi va sovuq bo'ladi | Gullar ochiladi | Juda issiq bo'ladi | Qor yog'adi
+Q: Qishda hamma narsa qanday rangda? | Oq | Yashil | Sariq | Qizil
+Q: Men nimani yaxshi ko'raman? | Tabiatni va sayr qilishni | Qishni | Yomg'irni | Uyda o'tirishni
+=== 56
+T: Моя квартира | Mening kvartiram
+S: Я живу в большом городе.
+S: Моя квартира находится на пятом этаже.
+S: В квартире две комнаты, кухня и ванная.
+S: В гостиной стоят диван, стол и телевизор.
+S: Рядом с домом есть магазин и аптека.
+S: Недалеко находится остановка автобуса.
+S: Мне нравится мой район: здесь тихо и чисто.
+S: Мои соседи очень добрые.
+W: ванная=vanna; чисто=toza
+Q: Men qanday shaharda yashayman? | Katta | Kichik | Qadimiy | Sanoat
+Q: Kvartiram nechanchi qavatda? | Beshinchi | Uchinchi | To'qqizinchi | Ikkinchi
+Q: Kvartirada nechta xona bor? | Ikkita | Uchta | Bitta | To'rtta
+Q: Mehmonxonada nimalar bor? | Divan, stol va televizor | Karavot va shkaf | Plita va muzlatgich | Kompyuter va stol
+Q: Uy yonida nima bor? | Do'kon va dorixona | Maktab va bog' | Kino va muzey | Bozor va vokzal
+Q: Avtobus bekati qayerda? | Uncha uzoq emas | Uyning yonida emas | Boshqa shaharda | Metro yonida
+Q: Mahallam qanday? | Tinch va toza | Shovqinli | Qimmat | Eski
+Q: Qo'shnilarim qanday? | Juda mehribon | Shovqinchi | Begona | Yosh
+=== 63
+T: Просьбы дома | Uyda iltimoslar
+S: Сегодня гости приходят вечером.
+S: Мама просит: «Пожалуйста, купи хлеб и молоко».
+S: Я иду в магазин и покупаю хлеб, молоко и яйца.
+S: Сестра просит: «Принеси воду, пожалуйста».
+S: Я приношу воду.
+S: Брат говорит: «Подожди минутку, я помогу».
+S: Мы вместе готовим ужин.
+S: Гости приходят, и все счастливы.
+W: просит=iltimos qiladi; купи=sotib ol; принеси=olib kel; приношу=olib kelaman; подожди=kut; помогу=yordam beraman; счастливы=xursand; приходят=kelishadi
+Q: Bugun nima bo'ladi? | Mehmonlar keladi | Bayram bo'ladi | Ish bor | Safar boshlanadi
+Q: Mehmonlar qachon keladi? | Kechqurun | Ertalab | Tushda | Ertaga
+Q: Onam nimani iltimos qiladi? | Non va sut sotib olishni | Suv keltirishni | Uy yig'ishtirishni | Eshikni ochishni
+Q: Men nimalarni sotib olaman? | Non, sut va tuxum | Non va suv | Go'sht va sabzi | Meva
+Q: Singlim nimani so'raydi? | Suv keltirishni | Non olishni | Chiroqni o'chirishni | Eshikni ochishni
+Q: Akam nima deydi? | Bir daqiqa kut, yordam beraman | Ketdim | Bilmayman | Keyin
+Q: Kechki ovqatni kim tayyorlaydi? | Hammamiz birga | Faqat onam | Faqat men | Restoran
+Q: Oxirida nima bo'ladi? | Mehmonlar keladi va hamma xursand | Hamma uxlaydi | Hamma ketadi | Mehmonlar kelmaydi
+=== 70
+T: В гостинице | Mehmonxonada
+S: Я приезжаю в гостиницу вечером.
+S: «Добрый вечер! У вас есть свободный номер?» — спрашиваю я.
+S: «Да, есть. Сколько ночей вы будете жить?»
+S: «Три ночи. Сколько это стоит?»
+S: «Пятьдесят долларов за ночь. Завтрак входит в цену».
+S: «Во сколько завтрак?»
+S: «С семи до десяти».
+S: «Где находится ресторан?» — спрашиваю я.
+S: «На первом этаже, налево».
+W: ночей=kecha; цену=narx; приезжаю=kelaman; спрашиваю=so'rayman; долларов=dollar; свободный=bo'sh; гостиницу=mehmonxonaga
+Q: Men mehmonxonaga qachon kelaman? | Kechqurun | Ertalab | Tushda | Tunda
+Q: Men nimani so'rayman? | Bo'sh xona bormi | Taksi bormi | Xarita bormi | Bilet bormi
+Q: Necha kecha turaman? | Uch | Bir | Besh | Yetti
+Q: Bir kecha necha dollar? | Ellik | Yigirma | Yuz | O'ttiz
+Q: Nonushta narxga kiradimi? | Ha | Yo'q | Faqat yakshanba | Aytilmadi
+Q: Nonushta soat nechadan? | Yettidan o'ngacha | Oltidan to'qqizgacha | Sakkizdan o'n ikkigacha | Beshdan yettigacha
+Q: Restoran qayerda? | Birinchi qavatda | Ikkinchi qavatda | Ko'chada | Tomda
+Q: Restoran qaysi tomonda? | Chapda | O'ngda | To'g'rida | Orqada
+=== 77
+T: Покупка куртки | Kurtka sotib olish
+S: Мне нужна новая куртка.
+S: В магазине я смотрю на куртки разных цветов.
+S: Продавец спрашивает: «Какой размер вам нужен?»
+S: «Средний, пожалуйста. Можно примерить эту синюю куртку?»
+S: Куртка мне идет, но она немного большая.
+S: «Есть размер поменьше?»
+S: «Да, вот маленькая. Она красивая и недорогая».
+S: Я беру ее и плачу картой.
+W: продавец=sotuvchi; недорогая=arzon; куртки=kurtka; цветов=ranglar; спрашивает=so'raydi
+Q: Menga nima kerak? | Yangi kurtka | Yangi poyabzal | Ko'ylak | Shim
+Q: Do'konda nimaga qarayman? | Turli rangdagi kurtkalarga | Poyabzallarga | Soatlarga | Sumkalarga
+Q: Sotuvchi nimani so'raydi? | Razmerni | Rangni | Narxni | Ismni
+Q: Men qaysi razmerni aytaman? | O'rtacha | Kichik | Katta | Juda katta
+Q: Qaysi kurtkani kiyib ko'raman? | Ko'k | Qora | Qizil | Yashil
+Q: Kurtka menga qanday? | Yarashadi, lekin biroz katta | Juda tor | Juda qimmat | Rangi yoqmaydi
+Q: Men nimani so'rayman? | Kichikroq razmer | Boshqa rang | Chegirma | Katta razmer
+Q: Qanday to'layman? | Karta bilan | Naqd | Telefon bilan | Qarzga
+=== 84
+T: Встреча в кафе | Kafeda uchrashuv
+S: «Привет! Как дела?» — «Спасибо, хорошо. А у тебя?»
+S: «Тоже неплохо. Давно не виделись!»
+S: «Да, целый месяц. Что нового?»
+S: «Я начал новую работу».
+S: «Поздравляю! Тебе нравится?»
+S: «Очень. Правда, много работы».
+S: «Не волнуйся, все будет хорошо».
+S: «Спасибо! Давай встретимся еще раз на следующей неделе».
+W: тоже=ham; неплохо=yomon emas
+Q: Salomlashgandan keyin nima so'raladi? | Ishlar qalay | Qayerdansan | Necha yoshdasan | Ismingiz nima
+Q: Ikkinchi odam nima deydi? | Rahmat, yaxshi | Yomon | Bilmayman | Charchadim
+Q: Ular qancha vaqt ko'rishmagan? | Bir oy | Bir hafta | Bir yil | Ikki kun
+Q: Yangilik nima? | Yangi ish boshladi | Ko'chib o'tdi | Uylandi | O'qishni tugatdi
+Q: Do'sti nima deydi? | Tabriklayman | Afsus | Qiziq emas | Ishonmayman
+Q: Yangi ish haqida nima deyiladi? | Yoqadi, lekin ish ko'p | Yoqmaydi | Oson | Maosh kam
+Q: Do'sti qanday tasalli beradi? | Xavotir olma, hammasi yaxshi bo'ladi | Ishni tashla | Dam ol | Boshqasini top
+Q: Ular nimaga kelishadi? | Keyingi hafta yana uchrashishga | Ertaga uchrashishga | Hech qachon | Bugun kechqurun
+=== 91
+T: Телефонный разговор | Telefon suhbati
+S: Телефон звонит.
+S: «Алло, добрый день! Говорит Анна».
+S: «Здравствуйте, Анна! Чем могу помочь?»
+S: «Я хочу записаться к врачу на среду».
+S: «Извините, вас плохо слышно. Повторите, пожалуйста».
+S: «Я хочу записаться к врачу на среду!»
+S: «В среду есть время в два часа. Вам подходит?»
+S: «Да, отлично. Спасибо, до свидания!»
+W: анна=Anna; записаться=yozilmoq; слышно=eshitiladi; звонит=jiringlaydi; алло=allo
+Q: Nima bo'ladi? | Telefon jiringlaydi | Eshik taqillaydi | Soat chalinadi | Xabar keladi
+Q: Qo'ng'iroq qilgan kim? | Anna | Vrach | Hamkasb | Do'st
+Q: Anna nima istaydi? | Vrachga yozilishni | Taksi chaqirishni | Joy band qilishni | Dori olishni
+Q: Qaysi kunga? | Chorshanba | Dushanba | Juma | Shanba
+Q: Nima uchun takrorlashni so'radilar? | Yaxshi eshitilmadi | Tushunarsiz edi | Tez gapirdi | Ulanish uzildi
+Q: Bo'sh vaqt soat nechada? | Ikkida | Uchda | Birda | To'rtda
+Q: Anna javobi qanday? | Mos keladi | Mos kelmaydi | Boshqa kun | Fikrlab ko'raman
+Q: Suhbat qanday tugaydi? | Rahmat, xayr | Kechirasiz | Yordam bering | Qayta qo'ng'iroq qilaman
+=== 98
+T: Плов для друзей | Do'stlar uchun osh
+S: Я готовлю плов для шести человек.
+S: Мне нужно два килограмма мяса и три килограмма риса.
+S: Еще нужно пятьсот граммов моркови и два литра воды.
+S: Лук стоит двадцать тысяч за килограмм.
+S: В магазине я плачу сто двадцать тысяч.
+S: Плов будет готов через час.
+S: Все друзья приходят в семь часов.
+S: Мы вместе едим и разговариваем.
+W: для=uchun; риса=guruch; литра=litr; моркови=sabzi; человек=odam; разговариваем=gaplashamiz
+Q: Palovni nechta odamga qilaman? | Oltita | To'rtta | O'nta | Ikkita
+Q: Qancha go'sht kerak? | Ikki kilogramm | Besh yuz gramm | Uch kilogramm | Bir kilogramm
+Q: Guruch qancha kerak? | Uch kilogramm | Ikki kilogramm | Bir kilogramm | Besh kilogramm
+Q: Sabzi qancha kerak? | Besh yuz gramm | Bir kilogramm | Ikki yuz gramm | Yarim kilogramm
+Q: Suv qancha kerak? | Ikki litr | Bir litr | Uch litr | Besh litr
+Q: Piyoz narxi qancha? | Yigirma ming | O'n ming | O'ttiz ming | Besh ming
+Q: Do'konda umuman qancha to'layman? | Bir yuz yigirma ming | Ellik ming | Bir yuz ming | Ikki yuz ming
+Q: Osh qachon tayyor bo'ladi? | Bir soatdan keyin | Ikki soatdan keyin | Yarim soatda | Ertaga
+=== 105
+T: Помогите! | Yordam bering!
+S: Вчера я потерял кошелек.
+S: Я не знал, что делать, и пошел в полицию.
+S: «Помогите, пожалуйста! Я потерял кошелек и телефон».
+S: Полицейский спросил: «Где вы их потеряли?»
+S: «Наверное, в автобусе».
+S: Он сказал: «Мы вам позвоним».
+S: Через два дня мне позвонили: кошелек нашли!
+S: Я был очень рад.
+W: потеряли=yo'qotdingiz; позвоним=qo'ng'iroq qilamiz; позвонили=qo'ng'iroq qilishdi; кошелек=hamyon; нашли=topdilar; наверное=ehtimol; рад=xursand; знал=bilardim; пошел=bordim
+Q: Kecha nima bo'ldi? | Hamyonimni yo'qotdim | Telefonimni sindirdim | Pasportni unutdim | Kalitni yo'qotdim
+Q: Men nima qildim? | Politsiyaga bordim | Do'stimga qo'ng'iroq qildim | Uyga qaytdim | Kutdim
+Q: Nimalarni yo'qotdim? | Hamyon va telefon | Hamyon va pasport | Kalit va telefon | Soat va hamyon
+Q: Politsiyachi nimani so'radi? | Qayerda yo'qotganimni | Ismimni | Manzilimni | Yoshimni
+Q: Men qayerda yo'qotgan bo'lsam kerak? | Avtobusda | Metroda | Do'konda | Parkda
+Q: Politsiyachi nima dedi? | Sizga qo'ng'iroq qilamiz | Kelmang | Ariza yozing | Ertaga keling
+Q: Necha kundan keyin qo'ng'iroq qilishdi? | Ikki | Bir | Uch | Besh
+Q: Xabar nima edi? | Hamyon topildi | Telefon topildi | Hech narsa topilmadi | Ariza rad etildi
+=== 112
+T: Как пройти к музею? | Muzeyga qanday boraman?
+S: Я в незнакомом городе и ищу музей.
+S: «Извините, как пройти к музею?» — спрашиваю я.
+S: «Идите прямо, потом поверните налево».
+S: «Это далеко отсюда?»
+S: «Нет, десять минут пешком».
+S: «На перекрестке будет аптека, а напротив — музей».
+S: «Спасибо большое!»
+S: Через десять минут я уже у музея.
+W: музея=muzey; незнакомом=notanish; музею=muzeyga; спрашиваю=so'rayman; перекрестке=chorrahada; большое=katta
+Q: Men qayerdaman? | Notanish shaharda | Uyimda | Ishda | Aeroportda
+Q: Nimani qidiraman? | Muzeyni | Vokzalni | Dorixonani | Bozorni
+Q: Birinchi yo'nalish qanday? | To'g'ri, keyin chapga | Chapga, keyin o'ngga | O'ngga | Orqaga
+Q: Masofa qancha? | O'n daqiqa piyoda | Bir soat | Besh daqiqa mashinada | Yarim kun
+Q: Chorrahada nima bor? | Dorixona | Bank | Maktab | Do'kon
+Q: Muzey qayerda? | Dorixona qarshisida | Dorixona yonida | Bank orqasida | Burchakda
+Q: Men nima deyman? | Katta rahmat | Xayr | Kechirasiz | Yo'q
+Q: Qancha vaqtdan keyin muzeyda bo'laman? | O'n daqiqadan keyin | Besh daqiqadan keyin | Yarim soatdan keyin | Bir soatdan keyin
+=== 119
+T: Мой день | Mening kunim
+S: Я встаю в семь часов.
+S: Моя сестра встает позже.
+S: Мы завтракаем вместе, и мама готовит кашу.
+S: Потом я иду на работу, а сестра идет в школу.
+S: «Ты тоже работаешь?» — спрашивает меня друг.
+S: «Да, мы с коллегами работаем до шести».
+S: Вечером они приходят ко мне в гости.
+S: Мы пьем чай и разговариваем.
+W: тоже=ham; работаешь=ishlaysan; спрашивает=so'raydi; разговариваем=gaplashamiz
+Q: Men soat nechada turaman? | Yettida | Oltida | Sakkizda | Beshda
+Q: Singlim qachon turadi? | Keyinroq | Erta | Men bilan | Tunda
+Q: Nonushtani qanday qilamiz? | Birga | Alohida | Yo'q | Ishda
+Q: Onam nima tayyorlaydi? | Bo'tqa | Osh | Sho'rva | Salat
+Q: Singlim qayerga boradi? | Maktabga | Ishga | Universitetga | Do'konga
+Q: Do'stim nima so'raydi? | Sen ham ishlaysanmi | Qayerga borasan | Nima yeysan | Qachon kelasan
+Q: Hamkasblar bilan soat nechagacha ishlaymiz? | Oltigacha | Beshgacha | Yettigacha | Sakkizgacha
+Q: Kechqurun nima qilamiz? | Choy ichamiz va suhbatlashamiz | Kinoga boramiz | O'ynaymiz | Ovqat pishiramiz
+=== 126
+T: Планы на выходные | Dam olish kuni rejalari
+S: В субботу я хочу поехать за город.
+S: Мы с друзьями поедем на машине.
+S: Мы возьмем еду и воду, потому что там нет магазина.
+S: Я думаю, что погода будет хорошая.
+S: Мы будем гулять, играть в футбол и фотографировать.
+S: Вечером мы приготовим шашлык.
+S: В воскресенье я останусь дома и отдохну.
+S: Я надеюсь, что выходные будут отличными!
+W: приготовим=tayyorlaymiz; останусь=qolaman; отдохну=dam olaman; отличными=ajoyib
+Q: Shanba kuni nima qilmoqchiman? | Shahar tashqarisiga bormoqchiman | Uyda qolmoqchiman | Ishlamoqchiman | O'qimoqchiman
+Q: Qanday boramiz? | Mashinada | Poyezdda | Avtobusda | Piyoda
+Q: Kim bilan boramiz? | Do'stlar bilan | Oila bilan | Yolg'iz | Hamkasblar bilan
+Q: Nega ovqat va suv olamiz? | U yerda do'kon yo'q | Arzon | Hamma narsa bor | Majburiy
+Q: Ob-havo qanday bo'ladi deb o'ylayman? | Yaxshi | Yomon | Yomg'irli | Sovuq
+Q: Kunduzi nima qilamiz? | Sayr, futbol va suratga olish | Uxlash | Ishlash | Kino
+Q: Kechqurun nima pishiramiz? | Shashlik | Osh | Sho'rva | Pitsa
+Q: Yakshanba kuni nima qilaman? | Uyda dam olaman | Ishga boraman | Safarga chiqaman | Mehmonga boraman
+=== 133
+T: Аренда квартиры | Kvartira ijarasi
+S: Я ищу квартиру.
+S: «У вас есть квартира в центре?» — «Есть, но она дорогая».
+S: «Можно посмотреть?» — «Конечно, приходите завтра».
+S: В квартире есть мебель, но нет стиральной машины.
+S: «Мне нужна стиральная машина. Можно купить?»
+S: «Можно, но это будет за ваш счет».
+S: «Нужно ли платить залог?» — «Да, нужно».
+S: Я думаю и решаю прийти завтра.
+W: залог=garov; дорогая=qimmat; стиральной=kir yuvish; машины=mashinasi; решаю=qaror qilaman
+Q: Men nima qidiraman? | Kvartira | Ish | Mashina | Do'kon
+Q: Markazdagi kvartira qanday? | Qimmat | Arzon | Eski | Kichik
+Q: Qachon ko'rish mumkin? | Ertaga | Bugun | Haftadan keyin | Hozir
+Q: Kvartirada nima bor? | Mebel | Muzlatgich | Televizor | Konditsioner
+Q: Nima yo'q? | Kir yuvish mashinasi | Plita | Divan | Stol
+Q: Kir yuvish mashinasini kim to'laydi? | Men | Egasi | Ikkalamiz | Davlat
+Q: Garov to'lash kerakmi? | Ha | Yo'q | Yarmini | Aytilmadi
+Q: Men nima qilaman? | Ertaga kelaman | Hozir shartnoma imzolayman | Rad etaman | Boshqa kvartira qidiraman
