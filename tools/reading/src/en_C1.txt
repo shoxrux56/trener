@@ -1,0 +1,396 @@
+=== 602
+T: City or village | Shahar yoki qishloq
+S: We argued for a long time about where it is better to live: in a city or in a village.
+S: In the city there are many opportunities: work, education, entertainment.
+S: On the other hand, it is noisy and crowded, and the air is polluted.
+S: In the village it is quiet and calm, but there is little work and the hospital is far away.
+S: My grandfather lived in a village all his life and never complained.
+S: He says that the land feeds a person and gives him strength.
+S: I am used to the city and cannot imagine life without the metro and shops.
+S: Perhaps everyone has their own answer to this question.
+Q: Nima haqida bahslashdik? | Shaharda yoki qishloqda yashash yaxshiroq | Ish | Ta'lim | Uy
+Q: Shaharda nima ko'p? | Ish, ta'lim va ko'ngilochar imkoniyatlar | Tinchlik | Havo | Joy
+Q: Shaharning kamchiligi nima? | Shovqin, tor joy va ifloslangan havo | Narx | Yo'q | Ish
+Q: Qishloqda qanday? | Tinch, lekin ish kam va kasalxona uzoq | Shovqinli | Zerikarli | Qimmat
+Q: Bobom qayerda yashagan? | Butun umr qishloqda | Shaharda | Chetda | Tog'da
+Q: Bobom nima deydi? | Yer odamni boqadi va kuch beradi | Qishloq yomon | Shahar yaxshi | Ish yo'q
+Q: Men nimaga ko'nikkanman? | Shaharga, metro va do'konlarsiz yashay olmayman | Qishloqqa | Tog'ga | Dengizga
+Q: Oxirgi xulosa nima? | Har kimning o'z javobi bor | Shahar yaxshi | Qishloq yaxshi | Ikkalasi yomon
+=== 609
+T: Life in the countryside | Qishloq hayoti
+S: My aunt lives in a small village in the mountains.
+S: She gets up at dawn, feeds the hens and milks the cow.
+S: Then she goes to the vegetable garden, where she grows tomatoes, peppers and herbs.
+S: In summer the whole family helps her to gather the harvest.
+S: In the village everybody knows each other and is always ready to help.
+S: In winter there is less work, and people get together to talk and drink tea.
+S: My aunt says she would not exchange her life for any city flat.
+S: Every time I visit her, I feel peace and gratitude.
+Q: Xolam qayerda yashaydi? | Tog'dagi kichik qishloqda | Shaharda | Dengiz bo'yida | Cho'lda
+Q: U qachon turadi? | Tong otganda | Tushda | Kechasi | Kech
+Q: U nima qiladi? | Tovuqlarga don beradi va sigir sog'adi | Ishlaydi | Kitob o'qiydi | Bozorga boradi
+Q: Poliz/bog'da nima o'stiradi? | Pomidor, qalampir va ko'kat | Mevalar | Bug'doy | Paxta
+Q: Yozda hosilni kim yig'adi? | Butun oila yordam beradi | Xolam yolg'iz | Ishchilar | Qo'shnilar
+Q: Qishloqda odamlar qanday? | Hamma bir-birini biladi va yordamga tayyor | Begona | Befarq | Yolg'iz
+Q: Qishda nima bo'ladi? | Ish kam, odamlar yig'ilib choy ichadi | Hamma ketadi | Sayohat | Ishlashadi
+Q: Xolam nima deydi? | Hayotini hech bir shahar kvartirasiga almashtirmaydi | Shaharga ko'chaman | Hayot qiyin | Ish kam
+=== 616
+T: Apps | Ilovalar
+S: Modern life is impossible without mobile apps.
+S: We order taxis, pay bills, buy tickets and chat with friends.
+S: Thanks to apps, many things can be done in a few minutes.
+S: However, there is a downside: people spend too much time on their phones.
+S: I noticed that I read books and went for walks less often.
+S: So I installed a program that shows how much time I spend on the screen.
+S: The result shocked me: almost five hours a day!
+S: Now I try to limit myself and leave my phone at home more often.
+Q: Hozirgi hayot nimasiz mumkin emas? | Mobil ilovalarsiz | Internetsiz | Telefonsiz | Mashinasiz
+Q: Ilovalar orqali nima qilamiz? | Taksi chaqirib, hisoblarni to'laymiz, bilet olamiz | Ishlaymiz | O'qiymiz | Dam olamiz
+Q: Ilovalarning afzalligi nima? | Ko'p ishni bir necha daqiqada qilish | Arzon | Bepul | Qulay
+Q: Teskari tomoni nima? | Odamlar telefonda juda ko'p vaqt o'tkazadi | Qimmat | Murakkab | Sekin
+Q: Men nimani sezdim? | Kitob o'qish va sayr qilish kamaydi | Ko'paydi | Yo'q | Sezmadim
+Q: Men nima o'rnatdim? | Ekranga qancha vaqt sarflashimni ko'rsatadigan dastur | O'yin | Musiqa | Kamera
+Q: Natija nima edi? | Kuniga deyarli besh soat | Bir soat | Ikki soat | Uch soat
+Q: Endi nima qilaman? | O'zimni cheklab, telefonni tez-tez uyda qoldiraman | Ko'proq ishlataman | O'chiraman | Sotaman
+=== 623
+T: What I think | Men nima deb o'ylayman
+S: It seems to me that people have started to hurry too much.
+S: Everybody is running somewhere and does not notice what is happening around them.
+S: I think that sometimes it is useful to stop and think.
+S: Of course, everybody has their own circumstances and nobody should be judged.
+S: Nevertheless, I am sure that small joys make us happier.
+S: For example, a cup of tea on the balcony or a talk with a friend.
+S: They say that happiness is in little things, and I agree.
+S: Try to slow down the pace of life, at least for one day.
+Q: Menimcha, odamlar qanday bo'lib qolgan? | Haddan tashqari shoshadigan | Dangasa | G'amgin | Quvnoq
+Q: Hamma nimani sezmaydi? | Atrofida nima bo'layotganini | Vaqtni | Pulni | Ishni
+Q: Men nima foydali deb o'ylayman? | Ba'zan to'xtab o'ylab ko'rish | Ko'p ishlash | Tez yugurish | Kamroq uxlash
+Q: Hech kimni nima qilib bo'lmaydi? | Hukm qilib bo'lmaydi | Tinglab bo'lmaydi | Haydab bo'lmaydi | Kutib bo'lmaydi
+Q: Nimaga ishonaman? | Kichik quvonchlar bizni baxtliroq qiladi | Boylik | Mashhurlik | Safar
+Q: Misol keltiring: | Balkonda bir piyola choy yoki do'st bilan suhbat | Mashina | Kino | Ish
+Q: Baxt haqida nima deyishadi? | Mayda narsalarda | Pulda | Joyda | Odamda
+Q: Nima qilib ko'rishni tavsiya qilaman? | Hayot sur'atini hech bo'lmasa bir kunga sekinlashtirish | Tezlashtirish | Ko'proq ishlash | Safarga chiqish
+=== 630
+T: They say that... | Aytishlaricha...
+S: They say that a new park will soon be built in our town.
+S: They have already started to cut down the old trees and level the ground.
+S: It is expected that the park will open by autumn.
+S: Paths will be laid here, and benches and fountains will be put up.
+S: A separate playground with swings and slides will be set aside for children.
+S: Last year such a park was opened in the next district.
+S: There are always many people there in the evening, music plays and cafes are open.
+S: Residents hope that our district will be the same.
+Q: Shahrimizda yaqinda nima quriladi, deyishadi? | Yangi bog' | Maktab | Bozor | Yo'l
+Q: Allaqachon nima boshlangan? | Eski daraxtlar kesilib, maydon tekislanyapti | Qurilish | Tozalash | Ekish
+Q: Bog' qachon ochilishi kutilmoqda? | Kuzga | Bahorga | Yozga | Qishga
+Q: U yerda nimalar bo'ladi? | Yo'laklar, o'rindiqlar va favvoralar | Faqat daraxtlar | Do'konlar | Bino
+Q: Bolalar uchun nima ajratiladi? | Belanchak va sirpanchiqli alohida maydon | Do'kon | Zal | Hech narsa
+Q: O'tgan yili qayerda shunday bog' ochilgan? | Qo'shni tumanda | Markazda | Chekkada | Boshqa shaharda
+Q: U yerda kechqurun nima bo'ladi? | Odam ko'p, musiqa va kafelar ishlaydi | Jim | Bo'sh | Qorong'i
+Q: Aholi nimadan umidvor? | Bizning tumanda ham shunday bo'lishidan | Bog' ochilmasligidan | Narx pastligidan | Hech narsadan
+=== 637
+T: A working day | Ish kuni
+S: In our office the working day starts at nine in the morning.
+S: First we have a short meeting where we discuss the plans for the day.
+S: The boss shares out the tasks and sets the deadlines.
+S: If questions arise, we ask our colleagues or turn to the manager.
+S: After lunch I deal with clients and answer emails.
+S: At the end of the week we have a small party with tea and cake.
+S: Last month we celebrated our director's birthday.
+S: Such events bring the team together and create a friendly atmosphere.
+Q: Ish kuni qachon boshlanadi? | Ertalab soat to'qqizda | Sakkizda | O'nda | Kechqurun
+Q: Avval nima qilamiz? | Qisqa yig'ilish o'tkazib, kun rejalarini muhokama qilamiz | Ishlaymiz | Choy ichamiz | Kutamiz
+Q: Boshliq nima qiladi? | Vazifalarni taqsimlab, muddatlarni belgilaydi | Nazorat qiladi | Ishlamaydi | Gaplashadi
+Q: Savol paydo bo'lsa nima qilamiz? | Hamkasblardan yoki rahbardan so'raymiz | Kutamiz | Qoldiramiz | Yozamiz
+Q: Tushlikdan keyin nima qilaman? | Mijozlar bilan ishlayman va xatlarga javob beraman | Dam olaman | Uyga ketaman | O'qiyman
+Q: Hafta oxirida nima bo'ladi? | Choy va tort bilan kichik korporativ | Dam olish | Uchrashuv | Yig'ilish
+Q: O'tgan oy nimani nishonladik? | Direktorning tug'ilgan kunini | Yangi yilni | Bayramni | Yutuqni
+Q: Bunday tadbirlar nima beradi? | Jamoani birlashtirib, do'stona muhit yaratadi | Pul | Vaqt | Ish
+=== 644
+T: A family celebration | Oilaviy bayram
+S: In our family it is the custom to celebrate birthdays all together.
+S: The day before the party Grandma bakes pies and Mum makes salads.
+S: Relatives, neighbours and friends of the family come.
+S: The birthday person receives presents and congratulations.
+S: By custom the elders say kind words and wish good health and long life.
+S: The children recite poems and act little scenes.
+S: At the end of the evening everyone has a photo taken together.
+S: These traditions bring generations closer and teach us to respect older people.
+Q: Oilamizda tug'ilgan kunni qanday nishonlash odat? | Hammamiz birga | Yolg'iz | Restoranda | Sayohatda
+Q: Bayramdan oldin buvim nima qiladi? | Pirog pishiradi | Sovg'a oladi | Yuvadi | Yig'ishtiradi
+Q: Onam nima tayyorlaydi? | Salatlar | Sho'rva | Shirinlik | Palov
+Q: Kimlar keladi? | Qarindoshlar, qo'shnilar va do'stlar | Faqat oila | Hamkasblar | Tanishlar
+Q: Tug'ilgan kunchi nima oladi? | Sovg'a va tabriklar | Pul | Gul | Tort
+Q: Kattalar odat bo'yicha nima qiladi? | Yaxshi so'zlar aytib, sog'lik va uzoq umr tilashadi | Jim turishadi | Maslahat berishadi | Ketishadi
+Q: Bolalar nima qiladi? | She'r o'qib, sahna ko'rsatadi | Raqsga tushadi | O'ynaydi | Uxlaydi
+Q: Bu an'analar nima beradi? | Avlodlarni yaqinlashtiradi va kattalarni hurmat qilishga o'rgatadi | Pul tejaydi | Vaqt oladi | Zerikarli
+=== 651
+T: Lost documents | Yo'qolgan hujjatlar
+S: Last week I lost my passport when I was travelling on the bus.
+S: I went to the police at once and wrote a statement.
+S: The inspector wrote down my details and gave me a certificate of loss.
+S: "Try to remember where you saw it last," he said.
+S: I checked my bag and coat, but the passport was nowhere.
+S: Then I went to the passport office and applied for a new document.
+S: Two weeks later I was given a new passport.
+S: Since then I always keep my documents in a safe place.
+Q: O'tgan hafta nima bo'ldi? | Pasportimni yo'qotdim | Telefonni | Hamyonni | Kalitni
+Q: Qayerda yo'qotdim? | Avtobusda ketayotganda | Ko'chada | Uyda | Do'konda
+Q: Birinchi nima qildim? | Politsiyaga murojaat qilib, ariza yozdim | Qidirdim | Bankka bordim | Hech narsa
+Q: Inspektor nima qildi? | Ma'lumotlarimni yozib, yo'qotish haqida ma'lumotnoma berdi | Hech narsa | Pul oldi | Jarima soldi
+Q: U nima maslahat berdi? | Oxirgi marta qayerda ko'rganimni eslashga urinish | Qidirmaslik | Kutish | Yangisini olish
+Q: Nimalarni tekshirdim? | Sumka va paltoni | Uyni | Mashinani | Stolni
+Q: Keyin qayerga bordim? | Pasport stoliga yangi hujjat uchun | Banka | Sudga | Mehmonxonaga
+Q: Bu voqeadan keyin nima qilaman? | Hujjatlarni doim ishonchli joyda saqlayman | Olib yuraman | Yo'q qilaman | Do'stga beraman
+=== 658
+T: Advice | Maslahat
+S: If you want to learn new words quickly, use cards.
+S: It is better to repeat words in small portions several times a day.
+S: Do not write words without examples: it is much easier to remember a phrase.
+S: If your computer suddenly freezes, do not panic and do not switch it off at once.
+S: Wait a couple of minutes, and then restart the system.
+S: Try to save your work regularly so that you do not lose anything.
+S: If the problem keeps happening, contact a specialist.
+S: These simple tips will save you time and nerves.
+Q: Yangi so'zlarni tez o'rganish uchun nima kerak? | Kartochkalardan foydalanish | Daftar | Kitob | Kompyuter
+Q: So'zlarni qanday takrorlash yaxshi? | Kuniga bir necha marta kichik qismlarda | Bir marta ko'p | Haftada | Kamdan-kam
+Q: Nega misolsiz yozmaslik kerak? | Ibora esda qolishi osonroq | Tez | Yengil | Chiroyli
+Q: Kompyuter qotib qolsa nima qilmaslik kerak? | Vahimaga tushmaslik va darhol o'chirmaslik | Kutmaslik | Yozmaslik | Chaqirmaslik
+Q: Keyin nima qilish kerak? | Bir-ikki daqiqa kutib, tizimni qayta yuklash | Sotish | O'chirish | Uxlash
+Q: Ishni qanday saqlash kerak? | Muntazam saqlab turish | Bir marta | Hech qachon | Oxirida
+Q: Muammo takrorlansa nima qilish kerak? | Mutaxassisga murojaat qilish | Yangisini sotib olish | Kutish | Tashlash
+Q: Bu maslahatlar nimani tejaydi? | Vaqt va asabni | Pulni | Joyni | Kuchni
+=== 665
+T: Service | Xizmat
+S: Last week my phone stopped charging.
+S: I took it to a service centre, and the engineer said that the socket needed replacing.
+S: The repair was not expensive, and the guarantee on the work was three months.
+S: Two days later the phone was ready and I collected it.
+S: The same day I went to a shop for a new case.
+S: The assistant advised me to buy a good one that was not too expensive.
+S: When I paid, they offered me a discount card.
+S: I signed up for it and now I save on every purchase.
+Q: O'tgan hafta telefonim nima bo'ldi? | Zaryadlanmay qo'ydi | Sindi | Yo'qoldi | Qotdi
+Q: Usta nima dedi? | Razyomni almashtirish kerak | Yangisini oling | Tuzatib bo'lmaydi | Batareya kerak
+Q: Ta'mir narxi qanday edi? | Arzon | Qimmat | Bepul | Juda qimmat
+Q: Ishga kafolat qancha edi? | Uch oy | Bir yil | Bir oy | Yarim yil
+Q: Telefon qachon tayyor bo'ldi? | Ikki kundan keyin | Shu kuni | Haftadan keyin | Ertasiga
+Q: O'sha kuni qayerga bordim? | Yangi g'ilof uchun do'konga | Bankka | Ishga | Uyga
+Q: Maslahatchi nimani tavsiya qildi? | Sifatli, lekin juda qimmat bo'lmagan g'ilofni | Eng qimmatini | Eng arzonini | Rangli
+Q: To'lov paytida menga nima taklif qilishdi? | Chegirma kartasi | Sovg'a | Hech narsa | Kredit
+=== 672
+T: The customer | Xaridor
+S: I try to be a careful customer and not give in to advertising.
+S: Before buying, I compare prices in different shops and read reviews.
+S: Sometimes it is better to wait for a sale than to pay the full price.
+S: If the goods turn out to be poor quality, you can return them within fourteen days.
+S: For this you need to keep the receipt and the packaging.
+S: The seller must accept the goods or return the money.
+S: If he refuses, you can contact the consumer rights service.
+S: Knowing your rights helps to avoid being cheated.
+Q: Men qanday xaridor bo'lishga harakat qilaman? | Ehtiyotkor, reklamaga aldanmaydigan | Shoshqaloq | Tejamkor | Boy
+Q: Sotib olishdan oldin nima qilaman? | Narxlarni taqqoslab, sharhlarni o'qiyman | Hech narsa | Sinab ko'raman | So'rayman
+Q: Ba'zan nima foydaliroq? | Chegirmani kutish | Darhol olish | Berib yuborish | Almashtirish
+Q: Tovar sifatsiz chiqsa nima qilish mumkin? | O'n to'rt kun ichida qaytarish | Tashlash | Sotish | Unutish
+Q: Buning uchun nima kerak? | Chek va qadoqni saqlash | Pul | Guvoh | Ariza
+Q: Sotuvchi nima qilishi shart? | Tovarni qabul qilishi yoki pulni qaytarishi | Hech narsa | Uzr so'rashi | Almashtirishi
+Q: Rad etsa nima qilish mumkin? | Iste'molchi huquqlarini himoya qilish xizmatiga murojaat qilish | Sudga berish | Kutish | Tashlash
+Q: O'z huquqlarini bilish nimaga yordam beradi? | Aldovdan qochishga | Pul topishga | Vaqt tejashga | Ishlashga
+=== 679
+T: Facts | Faktlar
+S: Uzbekistan is situated in the centre of Asia and borders five countries.
+S: The population of the country is more than thirty-five million.
+S: The capital is Tashkent, one of the oldest cities in the region.
+S: The longest river in the country is the Amu Darya, and the main lake is the Aral Sea.
+S: The Hissar range in the south is known for its picturesque scenery.
+S: The country is famous for its melons, grapes and cotton.
+S: Reading history books, we learn about the great scholars of the past.
+S: Smiling, the guests listened with interest to the guide's story.
+Q: O'zbekiston qayerda joylashgan? | Osiyo markazida | Yevropada | Afrikada | Amerikada
+Q: Nechta davlat bilan chegaradosh? | Beshta | Uchta | To'rtta | Oltita
+Q: Aholisi qancha? | O'ttiz besh milliondan ortiq | O'n million | Yigirma million | Ellik million
+Q: Poytaxti qaysi shahar? | Toshkent | Samarqand | Buxoro | Xiva
+Q: Eng uzun daryosi qaysi? | Amudaryo | Sirdaryo | Zarafshon | Chirchiq
+Q: Janubdagi tizma nima deb ataladi? | Hisor | Tyan-Shan | Pomir | Oloy
+Q: Mamlakat nima bilan mashhur? | Qovun, uzum va paxta | Neft | Gaz | Baliq
+Q: Mehmonlar gidning hikoyasini qanday tingladi? | Jilmayib, qiziqish bilan | Zerikib | Jim | Shoshib
+=== 686
+T: What I have read | O'qilgan
+S: After reading this book, I could not calm down for a long time.
+S: The main hero, who has lost his family, starts life again.
+S: It is a story about a man who did not give up in the face of difficulties.
+S: The author, who grew up in a small town, describes people and nature beautifully.
+S: Closing the last page, I thought about the meaning of life.
+S: The book, which has been translated into many languages, won a famous prize.
+S: I recommended it to friends, and everybody was pleased.
+S: Good literature makes us think and feel for others.
+Q: Kitobni o'qigach nima bo'ldi? | Uzoq vaqt o'zimga kela olmadim | Zerikdim | Uxladim | Unutdim
+Q: Bosh qahramon kim? | Oilasini yo'qotib, hayotni qaytadan boshlagan inson | Yosh yigit | Kasb egasi | Shifokor
+Q: Bu qanday hikoya? | Qiyinchilikka taslim bo'lmagan odam haqida | Sevgi haqida | Sayohat haqida | Urush haqida
+Q: Muallif kim? | Kichik shaharda o'sgan odam | Shahar odami | Olim | Shoir
+Q: Muallif nimalarni tasvirlaydi? | Odamlar va tabiatni | Tarixni | Shaharni | Hayvonlarni
+Q: Oxirgi sahifani yopgach nima haqida o'yladim? | Hayot ma'nosi haqida | Ish haqida | Kelajak haqida | Oila haqida
+Q: Kitob nima oldi? | Nufuzli mukofot | Hech narsa | Pul | Mashhurlik
+Q: Yaxshi adabiyot nimaga undaydi? | Fikrlash va hamdard bo'lishga | Zavqlanishga | Orzu qilishga | Bilishga
+=== 693
+T: If | Agar
+S: If the weather is good tomorrow, we will go out of town.
+S: If I had more free time, I would learn to play the guitar.
+S: If I had known that you would come, I would have cooked lunch.
+S: If he had not been late, we would have caught the train.
+S: Suppose you win the lottery: what will you do?
+S: Probably I would buy a house and help my parents.
+S: Perhaps I would also go on a trip around the world.
+S: Dreaming is useful, but it is also important to act.
+Q: Ertaga ob-havo yaxshi bo'lsa nima qilamiz? | Shahar tashqarisiga boramiz | Uyda qolamiz | Ishlaymiz | Kinoga boramiz
+Q: Ko'proq bo'sh vaqtim bo'lsa nima qilardim? | Gitara chalishni o'rganardim | Dam olardim | O'qirdim | Sayohat qilardim
+Q: Sen kelishingni bilganimda nima qilardim? | Tushlik tayyorlardim | Kutardim | Uxlardim | Chiqib ketardim
+Q: U kech qolmaganda nima bo'lardi? | Poyezdga ulgurardik | Kechikardik | Ketardik | Kutardik
+Q: Lotereyada yutsang nima qilarding? | Nima qilishing so'raladi | Hech narsa | Boshqa | Bilmayman
+Q: Men nima qilardim? | Uy sotib olib, ota-onamga yordam berardim | Sayohat | Mashina olardim | Biznes
+Q: Yana nima qilishim mumkin? | Dunyo bo'ylab sayohatga chiqardim | Ishlardim | O'qirdim | Uxlardim
+Q: Orzu qilish haqida nima deyiladi? | Foydali, lekin harakat qilish ham muhim | Zararli | Keraksiz | Bo'sh
+=== 700
+T: The theatre | Teatr
+S: Yesterday we went to the theatre to see a new production.
+S: The play, which the audience had long waited for, turned out to be very strong.
+S: The actors who played the main roles were wonderful.
+S: Although the play lasted three hours, nobody got bored.
+S: In the interval we drank tea and discussed the plot.
+S: The director, about whom the papers wrote a lot, used unusual scenery.
+S: After the finale the audience applauded standing.
+S: We left the hall excited and talked about what we had seen for a long time.
+Q: Kecha qayerga bordik? | Teatrga | Kinoga | Muzeyga | Konsertga
+Q: Spektakl qanday edi? | Juda kuchli | Zerikarli | Qisqa | Oddiy
+Q: Aktyorlar haqida nima deyiladi? | Bosh rollarda ajoyib o'ynashdi | Yomon | O'rtacha | Kam
+Q: Spektakl qancha davom etdi? | Uch soat | Ikki soat | Bir soat | To'rt soat
+Q: Tanaffusda nima qildik? | Choy ichib, syujetni muhokama qildik | Uxladik | Ketdik | Ovqatlandik
+Q: Rejissyor nima bilan ajralib turdi? | G'ayrioddiy dekoratsiyalar | Kostyumlar | Musiqa | Yoritish
+Q: Final tugagach tomoshabinlar nima qildi? | Tik turib qarsak chaldi | Jim | Ketdi | Yig'ladi
+Q: Zaldan qanday chiqdik? | Hayajonlanib, ko'rganimiz haqida uzoq gaplashdik | Charchab | Jim | Xafa
+=== 707
+T: He said | U aytdi
+S: Yesterday my friend said that he was going to move to another city.
+S: I asked him why he had made such a decision.
+S: He answered that he had found a good job and wanted to try something new.
+S: I asked when he was leaving.
+S: He told me that he would go at the end of the month.
+S: I wished him luck and promised to visit him.
+S: He asked me not to be sad and to call more often.
+S: We agreed that we would keep in touch.
+Q: Kecha do'stim nima dedi? | Boshqa shaharga ko'chmoqchi | Uylanmoqchi | Kasal | Charchagan
+Q: Men nimani so'radim? | Nega bunday qaror qildi | Qachon ketadi | Qayerga | Kim bilan
+Q: U nima deb javob berdi? | Yaxshi ish topibdi va yangi narsani sinamoqchi | Pul kerak | Charchagan | Qiziq emas
+Q: Yana nimani so'radim? | Qachon ketishini | Qaerga | Nega | Kim bilan
+Q: U nima dedi? | Oy oxirida jo'nab ketishini | Ertaga | Yozda | Kuzda
+Q: Men nima tiladim? | Omad va uni ziyorat qilishga va'da berdim | Hech narsa | Tezroq qaytish | Xayr
+Q: U meni nima qilishni so'radi? | Xafa bo'lmay, tez-tez qo'ng'iroq qilishni | Kelishni | Xat yozishni | Kutishni
+Q: Nimaga kelishdik? | Aloqani saqlab turishga | Ko'rishmaslikka | Yozishmaslikka | Unutishga
+=== 714
+T: A conversation | Suhbat
+S: "What do you think, should I change my job?" my brother asked me.
+S: I answered that he should think it over well.
+S: "What is it you do not like about your present job?" I asked.
+S: He admitted that he lacked chances to grow.
+S: "Then it is time to look for something new," I advised.
+S: My brother said that he was afraid to take risks because he had a family.
+S: I suggested that he should first talk to his wife.
+S: He smiled and agreed with me.
+Q: Akam nimani so'radi? | Ishni almashtirishga arzimi | Qayerga borish | Nima yeyish | Qachon ketish
+Q: Men nima javob berdim? | Hammasini yaxshilab o'ylab ko'rish kerak | Almashtir | Qolish | Bilmayman
+Q: Men nimani so'radim? | Hozirgi ishda seni nima qoniqtirmaydi | Maosh qancha | Qayerda | Qachon
+Q: U nima deb tan oldi? | O'sish imkoniyati yetishmasligini | Maosh kamligini | Zerikishini | Uzoqligini
+Q: Men nima maslahat berdim? | Yangisini qidirish vaqti keldi | Qolish | Kutish | Ketmaslik
+Q: Akam nima dedi? | Tavakkal qilishdan qo'rqadi, oilasi bor | Pul yo'q | Vaqt yo'q | Hech narsa
+Q: Men nima taklif qildim? | Avval rafiqasi bilan maslahatlashishni | Yolg'iz qaror qilishni | Ishlashni | Kutishni
+Q: Akam nima qildi? | Jilmayib, men bilan kelishdi | Jahli chiqdi | Ketdi | Jim qoldi
+=== 721
+T: Nature | Tabiat
+S: Pollution has become a serious problem of our time.
+S: Factories send harmful substances into the air, and rivers are clogged with rubbish.
+S: Because of the cutting down of forests, many kinds of animals and plants are disappearing.
+S: Scientists warn that the climate is changing faster than expected.
+S: Each of us can make a contribution to protecting nature.
+S: It is enough to sort rubbish, save water and use public transport.
+S: Many cities have already planted thousands of trees and created new parks.
+S: If we take care of the planet, it will take care of us.
+Q: Zamonaviy davrning jiddiy muammosi nima? | Atrof-muhitning ifloslanishi | Pul | Ish | Ta'lim
+Q: Zavodlar nima qiladi? | Havoga zararli moddalar chiqaradi | Ishlab chiqaradi | Yopiladi | Quriladi
+Q: Daryolar nimadan iflos bo'ladi? | Axlatdan | Zavoddan | Qumdan | Loydan
+Q: O'rmonlar kesilishi nimaga olib keladi? | Ko'p hayvon va o'simlik turlarining yo'qolishiga | Yangi turlarga | Daraxtlarga | Yog'inga
+Q: Olimlar nimadan ogohlantiradi? | Iqlim kutilganidan tez o'zgarayotganidan | Sovuqdan | Qurg'oqchilikdan | Toshqindan
+Q: Har birimiz nima qila olamiz? | Tabiatni himoya qilishga hissa qo'sha olamiz | Hech narsa | Tashlash | Kutish
+Q: Nima kifoya? | Axlatni saralash, suvni tejash, jamoat transportidan foydalanish | Mashina | Pul | Ish
+Q: Ko'p shaharlar nima qildi? | Minglab daraxt ekib, yangi bog'lar yaratdi | Zavodlar qurdi | Tashladi | Ko'chdi
+=== 728
+T: The match | O'yin
+S: Last Sunday our team played in the final of the city championship.
+S: Our opponents were strong, but we had prepared well.
+S: In the first half nobody could score a goal.
+S: After the break our team's striker opened the score.
+S: The opponents quickly made it level, and the game became tense.
+S: At the end of the match we scored a second goal and won two to one.
+S: The fans shouted with joy and threw their hats in the air.
+S: It was the brightest victory in the history of our team.
+Q: O'tgan yakshanba jamoamiz qayerda o'ynadi? | Shahar chempionatining finalida | Sinov | Do'stona | Maktabda
+Q: Raqiblar qanday edi? | Kuchli, lekin biz yaxshi tayyorlangan edik | Zaif | O'rtacha | Kuchsiz
+Q: Birinchi taymda nima bo'ldi? | Hech kim gol urolmadi | Bir gol | Ikki gol | Uch gol
+Q: Tanaffusdan keyin kim hisobni ochdi? | Jamoamiz hujumchisi | Raqib | Himoyachi | Darvozabon
+Q: Raqiblar nima qildi? | Tez hisobni tenglashtirdi | Gol urolmadi | Qoldi | Yutdi
+Q: O'yin qanday tugadi? | Ikkinchi to'pni urib, ikki bir hisobida yutdik | Durang | Yutqazdik | Bekor
+Q: Muxlislar nima qildi? | Quvonchdan baqirib, qalpoqlarini tashladi | Jim | Ketdi | Yig'ladi
+Q: Bu g'alaba qanday edi? | Jamoamiz tarixidagi eng yorqin | Oddiy | Yomon | Eng arzon
+=== 735
+T: The film | Film
+S: On Friday we watched a new film about astronauts.
+S: The director managed to convey the atmosphere of loneliness and fear.
+S: The plot kept us in suspense to the very end.
+S: The actress who played the main heroine received an award at a festival.
+S: The music for the film was written by a famous composer.
+S: Some viewers were delighted, while others found the plot too slow.
+S: In my opinion, it is one of the best films of recent years.
+S: I would gladly watch it once more.
+Q: Juma kuni qanday film ko'rdik? | Kosmonavtlar haqida yangi film | Komediya | Tarixiy | Detektiv
+Q: Rejissyor nimani yetkaza oldi? | Yolg'izlik va qo'rquv muhitini | Quvonch | Sevgi | Hayrat
+Q: Syujet bizni qanday tutdi? | Oxirigacha tarangda | Bo'sh | Sekin | Zerikarli
+Q: Bosh qahramon rolini o'ynagan aktrisa nima oldi? | Festivalda mukofot | Pul | Mashhurlik | Maqtov
+Q: Musiqani kim yozgan? | Mashhur kompozitor | Yosh musiqachi | Rejissyor | Aktyor
+Q: Tomoshabinlar fikri qanday? | Ba'zilari zavqlandi, boshqalari cho'zilgan topdi | Hammasi yoqtirdi | Hammasi yoqtirmadi | Befarq
+Q: Menimcha film qanday? | So'nggi yillarning eng yaxshilaridan biri | O'rtacha | Yomon | Zerikarli
+Q: Men nima qilgan bo'lardim? | Yana bir bor ko'rardim | Ko'rmasdim | Maslahat berardim | Sotardim
+=== 742
+T: Geography | Geografiya
+S: The Great Silk Road connected East and West for many centuries.
+S: Caravans carried silk, spices, paper and precious stones.
+S: Cities along the route flourished thanks to trade.
+S: Samarkand, Bukhara and Khiva became centres of science and culture.
+S: Outstanding scholars, poets and architects lived and worked here.
+S: Many of the monuments have survived to this day and are on the World Heritage List.
+S: Every year tourists from all over the world come here.
+S: History teaches us to value the past and to keep it for future generations.
+Q: Buyuk Ipak yo'li nimani bog'lagan? | Sharq va G'arbni | Shimol va Janubni | Shaharlarni | Daryolarni
+Q: Qancha vaqt davomida? | Ko'p asrlar | Bir yil | Yuz yil | O'n yil
+Q: Karvonlar nimalar olib yurgan? | Ipak, ziravor, qog'oz va qimmatbaho toshlar | Oziq-ovqat | Qurol | Mebel
+Q: Yo'l bo'yidagi shaharlar nimaning hisobiga gullab-yashnagan? | Savdo | Urush | Dehqonchilik | Hunar
+Q: Qaysi shaharlar fan va madaniyat markaziga aylangan? | Samarqand, Buxoro va Xiva | Toshkent | Qo'qon | Termiz
+Q: U yerda kimlar yashagan? | Mashhur olimlar, shoirlar va me'morlar | Savdogarlar | Jangchilar | Dehqonlar
+Q: Yodgorliklar bugun qanday? | Bizning kunlarga yetib kelgan va jahon merosi ro'yxatida | Buzilgan | Yo'qolgan | Yopilgan
+Q: Tarix bizga nimani o'rgatadi? | O'tmishni qadrlash va avlodlarga saqlash | Unutish | Almashtirish | Pul topish
+=== 749
+T: My story | Mening hikoyam
+S: I want to tell you a story that happened to me in my youth.
+S: I was seventeen, and I travelled to another city alone for the first time.
+S: The station turned out to be huge, and I felt lost.
+S: Then an elderly woman came up to me and asked whether I needed help.
+S: She took me to the right platform and even treated me to a pie.
+S: I thanked her and promised to repay her kindness one day.
+S: Years have passed, but I still remember her smile.
+S: Now I try to help lost people at stations myself.
+Q: Men qaysi voqeani aytib bermoqchiman? | Yoshligimda boshimdan o'tgan voqeani | Kecha | Ishda | Sayohatda
+Q: Men necha yoshda edim? | O'n yetti | O'n besh | O'n sakkiz | Yigirma
+Q: Birinchi marta nima qildim? | Yolg'iz boshqa shaharga jo'nadim | Ishga kirdim | O'qishga bordim | Uylandim
+Q: Vokzal qanday edi? | Juda katta, men esankirab qoldim | Kichik | Yopiq | Bo'sh
+Q: Kim yaqinlashdi? | Keksa ayol | Politsiyachi | Haydovchi | Yosh qiz
+Q: U nima so'radi? | Yordam kerakmi | Qayerga ketayotganimni | Ismimni | Yoshimni
+Q: Ayol nima qildi? | Kerakli platformagacha kuzatib, pirog bilan siyladi | Ketdi | Pul berdi | Bilet berdi
+Q: Hozir nima qilaman? | Vokzallarda esankiragan odamlarga yordam berishga harakat qilaman | Hech narsa | Ketaman | Unutaman
