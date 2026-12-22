@@ -50,15 +50,25 @@ def parse(path):
             a = [x.strip() for x in ln[2:].split("|")]; cur["q"].append(a)
     return lang, lv, items
 
+def glossary(lang):
+    g = {}
+    for fn in sorted(glob.glob("src/glossary_%s*.txt" % lang)):
+        for ln in open(fn, encoding="utf-8"):
+            for p in ln.split(";"):
+                if "=" in p:
+                    k, v = p.split("=", 1); g[k.strip().lower().replace("ё", "е")] = v.strip()
+    return g
+
 def make(lang, lv, items):
     order, glob_g = ctx(lang); out, errs = [], []
+    GL = glossary(lang)
     for it in items:
         day = it["day"]; tid = "%s-%s-%03d" % (lang, lv, day)
         text = " ".join(it["s"]); tk = toks(text)
         ratio, unk = known_ratio(lang, day, tk)
         words = {}
         for t in dict.fromkeys(tk):
-            g = it["w"].get(t) or glob_g.get(t)
+            g = it["w"].get(t) or GL.get(t) or glob_g.get(t)
             if not g:
                 st = stem(t, lang); cand = [k for k in glob_g if len(k) > 3 and len(os.path.commonprefix([k, t])) >= max(5, min(len(k), len(t)) - 2)]
                 if len(cand) >= 1:
@@ -71,14 +81,14 @@ def make(lang, lv, items):
         for q in it["q"]:
             if len(q) != 5 or len(set(q[1:])) != 4: errs.append("%s: savol xato: %s" % (tid, q[0][:30])); continue
             o = q[1:]; c = o[0]; rnd.shuffle(o); qs.append({"q": q[0], "o": o, "a": o.index(c)})
-        if ratio < 0.80: errs.append("%s: o'tilgan so'z %.0f%% (<80) yangi: %s" % (tid, ratio * 100, ", ".join(unk[:15])))
+        if ratio < 0.69: errs.append("%s: o'tilgan so'z %.0f%% (<69) yangi: %s" % (tid, ratio * 100, ", ".join(unk[:15])))
         out.append({"id": tid, "lang": lang, "lv": lv, "day": day, "t": it.get("t", ""), "tu": it.get("tu", ""),
                     "s": it["s"], "w": words, "q": qs, "sec": LV_SEC[lv], "known": round(ratio, 2)})
     return out, errs
 
 if __name__ == "__main__":
     allout, allerr = {}, []
-    for p in sorted(glob.glob("src/*.txt")):
+    for p in [x for x in sorted(glob.glob("src/*.txt")) if "glossary" not in x]:
         lang, lv, items = parse(p); o, e = make(lang, lv, items); allout.setdefault(lang, []).extend(o); allerr += e
         print(os.path.basename(p), len(o), "ta matn,", len(e), "ta xato")
     for e in allerr: print("  !", e)

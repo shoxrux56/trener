@@ -5,3 +5,4 @@ Qoida: o'tilgan so'z >= 85%, W: bilan lug'atda yo'q so'zlar, 8 savol (to'g'ri ja
 ## Tayyor
 - ru A1: 6/6
 - ru A2: 13/13
+- ru B1: 17/17

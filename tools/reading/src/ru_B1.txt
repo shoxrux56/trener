@@ -1,0 +1,322 @@
+=== 140
+T: Вечер дома | Uyda kechqurun
+S: Вечером вся семья собирается дома.
+S: Мама готовит ужин на кухне, а папа читает газету.
+S: «Ты уже сделал уроки?» — спрашивает мама у брата.
+S: «Почти, осталось немного», — отвечает он.
+S: Я накрываю на стол и ставлю тарелки.
+S: «Помойте руки и садитесь за стол», — говорит мама.
+S: За ужином мы рассказываем, как прошел день.
+S: После еды я мою посуду, а сестра вытирает стол.
+S: Потом мы смотрим телевизор и рано ложимся спать.
+Q: Kechqurun oila qayerda yig'iladi? | Uyda | Restoranda | Bog'da | Mehmonxonada
+Q: Ovqatni kim tayyorlaydi? | Onam | Dadam | Opam | Buvim
+Q: Dadam nima qiladi? | Gazeta o'qiydi | Ovqat pishiradi | Televizor ko'radi | Uxlaydi
+Q: Ona akadan nimani so'raydi? | Darslarini qilganmi | Ovqat yeganmi | Uyga kelganmi | Uxlaganmi
+Q: Men nima qilaman? | Dasturxon yozaman | Idish yuvaman | Ovqat pishiraman | Do'konga boraman
+Q: Onam nima deydi? | Qo'llaringizni yuvib, stolga o'tiring | Tezroq ketinglar | Televizor ko'rmanglar | Uyqu vaqti
+Q: Ovqatdan keyin kim idish yuvadi? | Men | Singlim | Onam | Dadam
+Q: Kun qanday tugaydi? | Televizor ko'rib, erta uxlashadi | Mehmonga borishadi | Sayrga chiqishadi | Kech yotishadi
+=== 147
+T: Подарок для мамы | Onam uchun sovg'a
+S: Скоро день рождения мамы, и я ищу подарок.
+S: Она любит красивые вещи и яркие цвета.
+S: В магазине я вижу красный шарф и синюю сумку.
+S: Продавец говорит, что шарф сделан из шелка.
+S: Красный цвет идет маме, но сумка практичнее.
+S: Я долго выбираю и наконец беру оба подарка.
+S: Продавец упаковывает их в красивую бумагу.
+S: Дома я прячу подарки в шкаф, чтобы мама не увидела.
+Q: Nima uchun sovg'a qidiraman? | Onamning tug'ilgan kuni | Yangi yil | Bayram | Uy ochilishi
+Q: Onam nimani yoqtiradi? | Chiroyli narsalar va yorqin ranglar | Qimmat soatlar | Kitoblar | Gullar
+Q: Do'konda nimalarni ko'raman? | Qizil sharf va ko'k sumka | Ko'k sharf va qizil sumka | Qora ko'ylak | Oq poyabzal
+Q: Sharf nimadan tikilgan? | Ipakdan | Jundan | Paxtadan | Charmdan
+Q: Qaysi biri qulayroq? | Sumka | Sharf | Ikkalasi | Hech biri
+Q: Men tanlashga qancha vaqt sarflayman? | Uzoq | Bir zumda | Umuman | Juda oz
+Q: Nima qaror qilaman? | Ikkalasini ham olaman | Sharfni olaman | Sumkani olaman | Hech narsa olmayman
+Q: Sovg'alarni uyda qayerga yashiraman? | Shkafga | Karavot ostiga | Oshxonaga | Garajga
+=== 154
+T: Завтрак у бабушки | Buvimnikida nonushta
+S: По воскресеньям мы завтракаем у бабушки.
+S: Она встает рано и печет лепешки в тандыре.
+S: На столе всегда стоят мед, варенье, сыр и свежий хлеб.
+S: Дедушка наливает всем горячий зеленый чай.
+S: «Ешьте больше, вы же растете!» — говорит бабушка.
+S: Я люблю яйца с помидорами и огурцами.
+S: Брат предпочитает кашу с молоком.
+S: После завтрака мы помогаем убирать со стола.
+S: Это самое вкусное утро недели.
+Q: Yakshanba kuni qayerda nonushta qilamiz? | Buvimnikida | Restoranda | Uyda | Bog'da
+Q: Buvim nima pishiradi? | Tandirda patir | Pirog | Blin | Pechenye
+Q: Stolda doim nima turadi? | Asal, murabbo, pishloq va yangi non | Kolbasa va tuxum | Meva va sabzavot | Shirinlik
+Q: Bobom nima quyadi? | Issiq ko'k choy | Sut | Sharbat | Qahva
+Q: Buvim nima deydi? | Ko'proq yenglar, o'syapsizlar-ku | Tezroq yenglar | Yetarli | Kamroq yenglar
+Q: Men nimani yoqtiraman? | Pomidor va bodring qo'shilgan tuxum | Bo'tqa | Asal bilan non | Pishloq
+Q: Akam nimani afzal ko'radi? | Sutli bo'tqa | Tuxum | Non | Sho'rva
+Q: Haftaning eng mazali ertalabi qaysi? | Buvimnikidagi nonushta | Dam olish kuni | Bayram | Tug'ilgan kun
+=== 161
+T: В гостях | Mehmonda
+S: Друзья пригласили нас на ужин в субботу.
+S: Мы пришли вовремя и принесли цветы и торт.
+S: «Добро пожаловать! Проходите, пожалуйста», — сказала хозяйка.
+S: Мы сняли обувь и прошли в комнату.
+S: «Чувствуйте себя как дома», — добавил хозяин.
+S: За столом мы благодарили за вкусную еду.
+S: Когда я хотел взять еще, я сказал: «Можно мне добавки, пожалуйста?»
+S: Вечером мы поблагодарили хозяев за прием.
+S: «Спасибо, что пришли! Заходите еще», — ответили они.
+Q: Do'stlar bizni qachon taklif qilishdi? | Shanba kuni | Yakshanba kuni | Juma kuni | Dushanba kuni
+Q: Biz nima olib bordik? | Gul va tort | Meva va sharbat | Kitob | Sovg'a qutisi
+Q: Mezbon ayol nima dedi? | Xush kelibsiz, kiring | Kechikdingiz | Poyabzalni kiying | Oshxonaga kiring
+Q: Xonaga kirishdan oldin nima qildik? | Poyabzalni yechdik | Qo'l yuvdik | Palto kiydik | Eshik taqilladik
+Q: Mezbon nima dedi? | O'zingizni uyingizdagidek his qiling | Shoshilmang | Tez ovqatlaning | Sukut saqlang
+Q: Dasturxonda nima qildik? | Mazali taom uchun rahmat aytdik | Gaplashmadik | Telefon ko'rdik | Erta tarqaldik
+Q: Yana ovqat xohlaganimda nima dedim? | Qo'shimcha olsam bo'ladimi, iltimos | Yana! | Yana keltiring | Yetarli
+Q: Xayrlashayotganda mezbonlar nima deyishdi? | Keldingiz uchun rahmat, yana keling | Xayr | Kechiktirmang | Qaytib kelmang
+=== 168
+T: Моя неделя | Mening haftam
+S: Моя неделя очень насыщенная.
+S: В понедельник и среду я хожу на курсы английского.
+S: По вторникам я играю в футбол с коллегами.
+S: Четверг — день встреч, поэтому я много работаю.
+S: В пятницу вечером мы часто ужинаем с друзьями.
+S: В субботу я убираю квартиру и хожу на рынок.
+S: Воскресенье — мой любимый день, потому что можно долго спать.
+S: В январе у меня отпуск, а в июле я хочу поехать на море.
+S: Каждый месяц я стараюсь ходить в театр.
+Q: Haftam qanday? | Juda band | Bo'sh | Zerikarli | Tinch
+Q: Dushanba va chorshanba kuni qayerga boraman? | Ingliz tili kursiga | Basseynga | Ishga | Maktabga
+Q: Seshanba kuni nima qilaman? | Hamkasblar bilan futbol o'ynayman | Kursga boraman | Kinoga boraman | Dam olaman
+Q: Payshanba nega ko'p ishlayman? | Uchrashuvlar kuni | Hisobot kuni | Bayram | Dam olish
+Q: Juma kechqurun nima qilamiz? | Do'stlar bilan kechki ovqatlanamiz | Kinoga boramiz | Uyda qolamiz | Sayr qilamiz
+Q: Shanba kuni nima qilaman? | Kvartirani yig'ishtiraman va bozorga boraman | Dam olaman | Kursga boraman | Futbol o'ynayman
+Q: Nega yakshanba eng yaxshi kun? | Uzoq uxlash mumkin | Ish yo'q | Kino bor | Mehmon keladi
+Q: Yozda qayerga bormoqchiman? | Dengizga | Tog'ga | Qishloqqa | Chet elga
+=== 175
+T: На вокзале | Vokzalda
+S: Сегодня мой друг Тимур возвращается из Москвы.
+S: Я приехал на вокзал за двадцать минут до прибытия поезда.
+S: На табло написано, что поезд прибывает на третью платформу.
+S: Наконец поезд приходит, и пассажиры выходят из вагонов.
+S: «Привет! Как доехал?» — спрашиваю я.
+S: «Спасибо, хорошо. Давно не виделись!» — отвечает Тимур.
+S: Я беру его чемодан, и мы идем к машине.
+S: Дома его ждет вся семья.
+S: Через неделю он снова уезжает, и мы прощаемся: «Счастливого пути! Звони, как приедешь!»
+Q: Do'stim qayerdan qaytadi? | Moskvadan | Samarqanddan | Toshkentdan | Peterburgdan
+Q: Vokzalga qachon keldim? | Poyezd kelishidan yigirma daqiqa oldin | Poyezd kelganda | Kechikib | Bir soat oldin
+Q: Poyezd qaysi platformaga keladi? | Uchinchi | Birinchi | Beshinchi | Ikkinchi
+Q: Poyezd kelganda nima bo'ladi? | Yo'lovchilar vagonlardan chiqadi | Hamma kutadi | Poyezd yana ketadi | Eshiklar yopiq
+Q: Men nima so'rayman? | Qanday yetib keldingiz | Qachon ketasiz | Nima olib keldingiz | Charchadingizmi
+Q: Do'stim nima deydi? | Rahmat, yaxshi. Anchadan beri ko'rishmadik | Charchadim | Kechikdim | Yomon edi
+Q: Men nimani olaman? | Uning chamadonini | Uning sumkasini | Uning kitobini | Uning telefonini
+Q: Xayrlashayotganda nima deymiz? | Yo'lingiz bexatar bo'lsin, yetib kelganingizda qo'ng'iroq qiling | Xayr | Tez keling | Yana kelmang
+=== 182
+T: Наш город | Bizning shahar
+S: Наш город небольшой, но очень уютный.
+S: В центре стоит старая крепость, а рядом находится музей.
+S: Напротив музея есть большая площадь с фонтаном.
+S: На площади всегда много людей: туристы, дети и пожилые пары.
+S: Рядом с площадью начинается длинная улица с магазинами и кафе.
+S: В конце улицы находится огромный рынок, где продают фрукты, ткани и посуду.
+S: Вокруг города много садов и холмов.
+S: Весной все цветет, и воздух пахнет яблоками.
+S: Это то место, куда хочется возвращаться.
+Q: Shahrimiz qanday? | Kichik, lekin shinam | Katta va shovqinli | Zamonaviy | Sanoatli
+Q: Markazda nima turadi? | Qadimiy qal'a | Yangi bino | Stadion | Zavod
+Q: Muzey qarshisida nima bor? | Favvorali katta maydon | Bog' | Bozor | Maktab
+Q: Maydonda kimlar ko'p? | Turistlar, bolalar va keksa juftliklar | Talabalar | Savdogarlar | Politsiyachilar
+Q: Maydon yonidan nima boshlanadi? | Do'kon va kafeli uzun ko'cha | Park | Daryo | Yo'l
+Q: Ko'chaning oxirida nima bor? | Katta bozor | Vokzal | Maktab | Kasalxona
+Q: Shahar atrofida nima bor? | Bog'lar va tepaliklar | Cho'l | Tog'lar | Dengiz
+Q: Bahorda nima bo'ladi? | Hamma narsa gullaydi, havo olma hidi keladi | Qor yog'adi | Issiq bo'ladi | Yomg'ir yog'adi
+=== 189
+T: Разговор с другом | Do'st bilan suhbat
+S: «Слушай, ты вчера видел новый фильм?» — спросил меня Руслан.
+S: «Нет еще. А что, стоит посмотреть?»
+S: «Обязательно! Он просто супер. Я чуть не плакал».
+S: «Серьезно? Ты же не любишь грустные фильмы».
+S: «Этот другой. Там и смешно, и грустно».
+S: «Ладно, убедил. Когда пойдем?»
+S: «Давай в пятницу после работы?»
+S: «Договорились. Только билеты купи заранее, а то все раскупят».
+S: «Не переживай, я уже посмотрел сеансы».
+Q: Ruslan nimani so'radi? | Yangi filmni ko'rdingmi | Qayerga borasan | Ishlar qalay | Soat necha
+Q: Men nima dedim? | Hali yo'q, ko'rishga arziydimi | Ko'rdim | Yoqmadi | Bilmayman
+Q: Ruslan film haqida nima dedi? | Juda zo'r, yig'lab yubora yozdim | Zerikarli | Qo'rqinchli | Oddiy
+Q: Men nimaga hayron bo'ldim? | Ruslan g'amgin filmlarni yoqtirmasligiga | Film uzunligiga | Narxiga | Aktyorlarga
+Q: Film qanday edi? | Ham kulgili, ham g'amgin | Faqat kulgili | Faqat g'amgin | Qo'rqinchli
+Q: Men nima dedim? | Mayli, ishontirding | Yo'q | Keyin | O'ylab ko'ray
+Q: Qachon boramiz? | Juma kuni ishdan keyin | Shanba | Ertaga | Dam olish kuni
+Q: Ruslan nimani so'raydi? | Biletlarni oldindan olishni | Taksi chaqirishni | Do'stlarni taklif qilishni | Pop-korn olishni
+=== 196
+T: Как заварить чай | Choy qanday damlanadi
+S: Хотите заварить настоящий зеленый чай? Тогда слушайте внимательно.
+S: Сначала вскипятите воду.
+S: Потом ополосните чайник горячей водой.
+S: Положите в чайник одну ложку чая на чашку.
+S: Залейте чай водой и закройте чайник крышкой.
+S: Подождите три минуты и не открывайте крышку.
+S: Затем налейте чай в чашки через сито.
+S: Не добавляйте сахар сразу, сначала попробуйте.
+S: Пейте чай медленно и наслаждайтесь.
+Q: Qanday choyni damlaymiz? | Haqiqiy ko'k choy | Qora choy | Sutli choy | Mevali choy
+Q: Avval nima qilamiz? | Suvni qaynatamiz | Choyni solamiz | Chaynakni yuvamiz | Piyolalarni qo'yamiz
+Q: Keyin nimani chayamiz? | Chaynakni issiq suv bilan | Piyolani | Qoshiqni | Elakni
+Q: Choy qancha solinadi? | Bir piyolaga bir qoshiq | Ikki qoshiq | Bir hovuch | Yarim qoshiq
+Q: Choyni nima bilan yopamiz? | Qopqoq bilan | Sochiq bilan | Likopcha bilan | Qog'oz bilan
+Q: Qancha kutamiz? | Uch daqiqa | Besh daqiqa | O'n daqiqa | Bir daqiqa
+Q: Choyni qanday quyamiz? | Elak orqali | Hech narsasiz | Qoshiq bilan | Kosa orqali
+Q: Shakar haqida nima deyiladi? | Darhol qo'shmang, avval tatib ko'ring | Ko'p qo'shing | Qo'shmaslik kerak | Oxirida soling
+=== 203
+T: Правила библиотеки | Kutubxona qoidalari
+S: Добро пожаловать в городскую библиотеку!
+S: Пожалуйста, оставляйте сумки в гардеробе.
+S: Не разговаривайте громко и выключайте звук на телефоне.
+S: Не ешьте и не пейте в читальном зале.
+S: Берегите книги: не загибайте страницы и не пишите в них.
+S: Если хотите взять книгу домой, покажите читательский билет.
+S: Верните книгу через две недели, иначе вам придется заплатить штраф.
+S: Если вам нужна помощь, обращайтесь к библиотекарю.
+S: Спасибо, что соблюдаете правила!
+Q: Qayerga xush kelibsiz deyiladi? | Shahar kutubxonasiga | Maktabga | Muzeyga | Universitetga
+Q: Sumkalarni qayerga qoldirish kerak? | Garderobga | Stol ustiga | Mashinaga | Eshik oldiga
+Q: Telefon haqida nima deyiladi? | Ovozini o'chiring | Ishlating | Sovg'a qiling | Tashlab keting
+Q: O'quv zalida nima mumkin emas? | Ovqat yeyish va ichish | O'qish | Yozish | Jim o'tirish
+Q: Kitoblarga qanday munosabatda bo'lish kerak? | Avaylash, sahifasini bukmaslik | Yozib qo'yish | Bukish | Tashlab qo'yish
+Q: Kitobni uyga olish uchun nima ko'rsatiladi? | O'quvchi bileti | Pasport | Pul | Ariza
+Q: Kitobni qachon qaytarish kerak? | Ikki haftadan keyin | Bir oydan keyin | Ertaga | Bir haftadan keyin
+Q: Kechiksak nima bo'ladi? | Jarima to'lashimiz kerak | Hech narsa | Kitobni qaytarib olishadi | Chiqarib yuborishadi
+=== 210
+T: Советы путешественнику | Sayohatchiga maslahatlar
+S: Готовитесь к путешествию? Вот несколько полезных советов.
+S: Заранее купите билеты и забронируйте гостиницу.
+S: Проверьте срок действия паспорта и не забудьте страховку.
+S: Не берите слишком много вещей: достаточно одного чемодана.
+S: Положите документы и деньги в сумку, которая всегда с вами.
+S: Не показывайте деньги на улице и не оставляйте вещи без присмотра.
+S: Попробуйте местную кухню, но не пейте воду из-под крана.
+S: Выучите несколько слов на местном языке — это всегда приятно людям.
+S: Не торопитесь: путешествие нужно не только планировать, но и чувствовать.
+Q: Maslahatlar kimga mo'ljallangan? | Sayohatga tayyorlanayotganlarga | Talabalarga | Haydovchilarga | Mehmonlarga
+Q: Oldindan nima qilish kerak? | Bilet olish va mehmonxona band qilish | Mashina sotib olish | Uy sotish | Ishdan ketish
+Q: Pasportda nimani tekshirish kerak? | Amal qilish muddatini | Rasmni | Ismni | Raqamini
+Q: Qancha buyum olish kerak? | Bitta chamadon yetarli | Ikkita chamadon | Ko'p | Hech narsa
+Q: Hujjat va pulni qayerga solish kerak? | Doim o'zingiz bilan bo'ladigan sumkaga | Chamadonga | Mehmonxonaga | Cho'ntakka
+Q: Ko'chada nima qilmaslik kerak? | Pulni ko'rsatmaslik | Sayr qilmaslik | Suratga olmaslik | Gaplashmaslik
+Q: Suv haqida nima deyiladi? | Kran suvini ichmang | Ko'p iching | Faqat issiq | Sovutib iching
+Q: Nega mahalliy tilda bir necha so'z o'rganish kerak? | Odamlarga yoqadi | Majburiy | Arzonroq bo'ladi | Chegirma beradi
+=== 217
+T: Первый день на работе | Ishdagi birinchi kun
+S: Сегодня мой первый день на новой работе.
+S: Я пришел в офис раньше всех и очень волновался.
+S: Директор познакомил меня с коллегами и показал мое рабочее место.
+S: Мне дали компьютер, пропуск и график работы.
+S: Работать нужно с девяти до шести, обед в час.
+S: Коллега объяснил мне, как пользоваться программой.
+S: К обеду я уже понял основные задачи.
+S: Вечером директор спросил, как мои дела, и я ответил, что все отлично.
+S: Я устал, но доволен, потому что работа мне нравится.
+Q: Bugun mening qanaqa kunim? | Yangi ishdagi birinchi kun | Oxirgi kun | Dam olish kuni | Imtihon kuni
+Q: Idoraga qachon keldim? | Hammadan oldin | Hammadan keyin | Vaqtida | Tushda
+Q: Direktor nima qildi? | Hamkasblar bilan tanishtirdi va ish joyini ko'rsatdi | Ishdan haydadi | Maosh berdi | Ta'til berdi
+Q: Menga nimalar berishdi? | Kompyuter, ruxsatnoma va ish jadvali | Telefon va mashina | Kitob va ruchka | Uniforma
+Q: Ish vaqti qanday? | To'qqizdan oltigacha | Sakkizdan beshgacha | O'ndan yettigacha | Kechasi
+Q: Hamkasb nimani tushuntirdi? | Dasturdan qanday foydalanish | Uyga qanday borish | Qayerda ovqatlanish | Maosh qancha
+Q: Tushlikka kelib nimani tushundim? | Asosiy vazifalarni | Hech narsani | Faqat ismlarni | Ish jadvalini
+Q: Kechqurun qanday his qilaman? | Charchaganman, lekin mamnunman | Xafaman | G'azabdaman | Zerikdim
+=== 224
+T: Работа и усталость | Ish va charchoq
+S: В последнее время я много работаю и мало сплю.
+S: Каждый день я встаю в шесть и возвращаюсь домой только в девять вечера.
+S: Голова часто болит, и я чувствую слабость.
+S: Врач сказал, что мне нужно больше отдыхать.
+S: Теперь я стараюсь ложиться спать до одиннадцати.
+S: По выходным я гуляю на свежем воздухе и не думаю о работе.
+S: Я также начал заниматься спортом и пить больше воды.
+S: Через месяц я почувствовал себя намного лучше.
+S: Теперь я понимаю: здоровье важнее любой работы.
+Q: Yaqinda qanday ishlayapman? | Ko'p ishlayman, kam uxlayman | Kam ishlayman | Ko'p uxlayman | Ishlamayman
+Q: Men soat nechada turaman? | Oltida | Yettida | Beshda | Sakkizda
+Q: Uyga qachon qaytaman? | Kechqurun to'qqizda | Oltida | Ettida | O'nda
+Q: Menda nima bor? | Bosh og'rig'i va holsizlik | Isitma | Yo'tal | Tish og'rig'i
+Q: Shifokor nima dedi? | Ko'proq dam olish kerak | Ko'proq ishlash kerak | Dori ichish kerak | Safarga chiqish kerak
+Q: Endi soat nechagacha yotishga harakat qilaman? | O'n birgacha | O'n ikkigacha | To'qqizgacha | Ikkigacha
+Q: Dam olish kunlari nima qilaman? | Toza havoda sayr qilaman | Ishlayman | Uxlayman | Televizor ko'raman
+Q: Oxirida nimani tushundim? | Sog'liq har qanday ishdan muhimroq | Ish eng muhim | Pul muhim | Do'stlar muhim
+=== 231
+T: У врача | Shifokor huzurida
+S: Вчера у меня поднялась температура, и я пошел в поликлинику.
+S: В регистратуре мне дали талон к терапевту.
+S: Врач спросил: «На что жалуетесь?»
+S: «У меня болит горло, и я кашляю уже три дня».
+S: Он послушал мои легкие и измерил давление.
+S: «Ничего страшного, это обычная простуда», — сказал врач.
+S: Он выписал рецепт и посоветовал пить больше теплого чая.
+S: В аптеке я купил таблетки и сироп от кашля.
+S: Через неделю я был уже совершенно здоров.
+Q: Kecha nima bo'ldi? | Haroratim ko'tarildi | Yiqildim | Qo'lim sindi | Tishim og'ridi
+Q: Qayerga bordim? | Poliklinikaga | Dorixonaga | Kasalxonaga | Ishga
+Q: Registraturada menga nima berishdi? | Terapevtga talon | Retsept | Dori | Ma'lumotnoma
+Q: Shifokor nimani so'radi? | Nimadan shikoyat qilasiz | Necha yoshdasiz | Qayerda ishlaysiz | Ismingiz
+Q: Mening shikoyatim? | Tomog'im og'riydi va uch kundan beri yo'talaman | Boshim og'riydi | Qornim og'riydi | Oyog'im og'riydi
+Q: Shifokor nimani tekshirdi? | O'pka va qon bosimini | Qo'lni | Ko'zni | Tishni
+Q: Tashxis nima edi? | Oddiy shamollash | Jiddiy kasallik | Gripp | Allergiya
+Q: Dorixonadan nima sotib oldim? | Tabletka va yo'tal siropi | Ukol | Vitamin | Malham
+=== 238
+T: Мое мнение | Mening fikrim
+S: Многие думают, что деньги делают человека счастливым.
+S: Я с этим не совсем согласен.
+S: Конечно, деньги нужны, но настоящее счастье — в другом.
+S: Мне кажется, что главное — это семья и здоровье.
+S: Когда я был маленьким, я мечтал стать богатым.
+S: Теперь я понимаю, что важнее заниматься любимым делом.
+S: В следующем году я собираюсь поменять работу.
+S: Я надеюсь, что новая работа принесет мне радость.
+S: Конечно, я немного боюсь, но верю, что все получится.
+Q: Ko'pchilik nima deb o'ylaydi? | Pul odamni baxtli qiladi | Sog'liq muhim | Oila muhim | Do'stlik muhim
+Q: Men bunga qanday qarayman? | To'liq qo'shilmayman | Butunlay qo'shilaman | Befarqman | Bilmayman
+Q: Chinakam baxt nimada? | Boshqa narsada | Pulda | Mashinada | Uyda
+Q: Menimcha, eng muhimi nima? | Oila va sog'liq | Pul va uy | Mashina va ish | Shon-shuhrat
+Q: Bolaligimda nimani orzu qilardim? | Boy bo'lishni | Shifokor bo'lishni | Uchuvchi bo'lishni | Rassom bo'lishni
+Q: Hozir nima muhim deb bilaman? | Sevimli ish bilan shug'ullanish | Ko'p pul topish | Ko'p dam olish | Ko'p sayohat qilish
+Q: Kelasi yil nima qilmoqchiman? | Ishni almashtirmoqchiman | Ko'chib o'tmoqchiman | O'qimoqchiman | Uylanmoqchiman
+Q: Yangi ishdan nimani umid qilaman? | Quvonch olib kelishini | Ko'p pul | Qulaylik | Mashhurlik
+=== 245
+T: Как я провел отпуск | Ta'tilni qanday o'tkazdim
+S: В прошлом году мы с семьей ездили отдыхать в Турцию.
+S: Мы вылетели рано утром и к обеду уже были в отеле.
+S: Первые дни мы купались в море и загорали на пляже.
+S: Потом мы ездили на экскурсии и посмотрели древние города.
+S: Дети были в восторге от аквапарка.
+S: Каждый вечер мы ужинали в разных ресторанах.
+S: Конечно, было и немного неприятностей: один раз у нас потерялся чемодан.
+S: Но через день его нашли и привезли в отель.
+S: В следующем году мы хотим поехать в горы, чтобы отдохнуть от жары.
+Q: O'tgan yili oila bilan qayerga bordik? | Turkiyaga | Misrga | Italiyaga | Ispaniyaga
+Q: Qachon uchdik? | Ertalab erta | Kechqurun | Tunda | Tushdan keyin
+Q: Dastlabki kunlari nima qildik? | Dengizda cho'mildik va qumda toblandik | Ekskursiyaga bordik | Do'konlarga bordik | Uxladik
+Q: Keyin nimani ko'rdik? | Qadimiy shaharlarni | Zamonaviy binolarni | Muzeylarni | Bog'larni
+Q: Bolalar nimadan xursand bo'ldi? | Akvapark | Dengiz | Bozor | Muzey
+Q: Kechqurunlari nima qildik? | Turli restoranlarda ovqatlandik | Uyda ovqatlandik | Kinoga bordik | Uxladik
+Q: Qanday noqulaylik yuz berdi? | Chamadonimiz yo'qoldi | Pasport yo'qoldi | Kasal bo'ldik | Poyezdga kechikdik
+Q: Kelasi yil qayerga bormoqchimiz? | Tog'larga | Dengizga | Xorijga | Qishloqqa
+=== 252
+T: В банке | Bankda
+S: Вчера мне позвонили из банка и сообщили об ошибке.
+S: Я сразу пошел в отделение, чтобы все выяснить.
+S: Сотрудница попросила мой паспорт и номер карты.
+S: Она проверила данные и сказала, что с моего счета списали лишнюю сумму.
+S: «Не волнуйтесь, мы вернем деньги в течение трех дней», — добавила она.
+S: Я также попросил подключить мобильный банк.
+S: Она объяснила, как скачать приложение и войти в аккаунт.
+S: Теперь я могу оплачивать счета и переводить деньги через телефон.
+S: Это очень удобно и экономит время.
+Q: Kecha menga kim qo'ng'iroq qildi? | Bankdan | Dorixonadan | Maktabdan | Do'stim
+Q: Qo'ng'iroq nima haqida edi? | Xato haqida | Kredit | Narxlar | Yangi karta
+Q: Men darhol nima qildim? | Bank bo'limiga bordim | Qo'ng'iroq qildim | Xat yozdim | Kutdim
+Q: Xodima nimani so'radi? | Pasport va karta raqamini | Manzilni | Telefonni | Ishlash joyini
+Q: Nima aniqlandi? | Hisobdan ortiqcha summa yechilgan | Pul yetmaydi | Karta yopilgan | Pasport eskirgan
+Q: Pul qachon qaytariladi? | Uch kun ichida | Ertaga | Haftada | Oyda
+Q: Men yana nimani so'radim? | Mobil bankni ulashni | Kredit olishni | Kartani yopishni | Hisobni yopishni
+Q: Endi nima qila olaman? | Telefon orqali to'lov qilib, pul o'tkazaman | Faqat naqd to'layman | Bankka boraman | Karta yo'q
