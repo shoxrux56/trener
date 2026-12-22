@@ -1,0 +1,120 @@
+=== 7
+T: Мой день | Mening kunim
+S: Я работаю в центре города.
+S: Утром я пью чай и читаю книги.
+S: Моя мама живет дома.
+S: Мой брат работает на вокзале.
+S: Сегодня жарко.
+S: Вечером мы идем домой.
+S: Дома мы пьем чай.
+S: Это очень хорошо!
+W: вокзале=vokzalda
+Q: Men qayerda ishlayman? | Shahar markazida | Vokzalda | Parkda | Uyda
+Q: Ertalab nima qilaman? | Choy ichib kitob o'qiyman | Non sotib olaman | Taksi chaqiraman | Vokzalga boraman
+Q: Onam qayerda yashaydi? | Uyda | Markazda | Vokzalda | Parkda
+Q: Akam qayerda ishlaydi? | Vokzalda | Parkda | Markazda | Uyda
+Q: Bugun ob-havo qanday? | Issiq | Sovuq | Yomg'irli | Shamolli
+Q: Kechqurun nima qilamiz? | Uyga ketamiz | Parkka boramiz | Ishga boramiz | Vokzalga boramiz
+Q: Uyda nima qilamiz? | Choy ichamiz | Kitob o'qiymiz | Non yeymiz | Telefon qilamiz
+Q: Matn oxirida nima deyiladi? | Bu juda yaxshi! | Bu juda qimmat! | Kechirasiz! | Yordam bering!
+=== 14
+T: Моя семья | Mening oilam
+S: Это моя семья.
+S: Мой отец работает инженером.
+S: Моя мама работает в школе.
+S: Бабушка и дедушка живут в деревне.
+S: Летом мы приезжаем в деревню.
+S: Мой брат и сестра играют во дворе.
+S: Я скучаю по семье.
+S: Мы любим друг друга.
+W: приезжаем=(biz) kelamiz
+Q: Otam kim bo'lib ishlaydi? | Muhandis | Shifokor | O'qituvchi | Haydovchi
+Q: Onam qayerda ishlaydi? | Maktabda | Do'konda | Bozorda | Universitetda
+Q: Bobo va buvi qayerda yashaydi? | Qishloqda | Shaharda | Samarqandda | Poytaxtda
+Q: Yozda oila nima qiladi? | Qishloqqa boradi | Dengizga boradi | Uyda qoladi | Shaharga ko'chadi
+Q: Aka va opa qayerda o'ynaydi? | Hovlida | Maktabda | Bog'da | Uyda
+Q: Men kimni sog'inaman? | Oilamni | Do'stimni | O'qituvchimni | Akamni
+Q: Oila a'zolari bir-birini...? | Yaxshi ko'radi | Yoqtirmaydi | Bilmaydi | Kutmaydi
+Q: Matn nima haqida? | Oila haqida | Ish haqida | Sayohat haqida | Ob-havo haqida
+=== 21
+T: В магазине | Do'konda
+S: Я иду в магазин.
+S: Мне нужны свежие продукты.
+S: Я покупаю молоко, мясо и яйца.
+S: Сколько стоит килограмм яблок?
+S: Пятьсот? Это слишком дорого!
+S: Дайте, пожалуйста, килограмм.
+S: Вы принимаете карточки?
+S: Нет, только наличными.
+S: Вот ваша сдача и чек.
+W: нет=yo'q; только=faqat; свежие=yangi; сдача=qaytim
+Q: Men qayerga boraman? | Do'konga | Bozorga | Dorixonaga | Maktabga
+Q: Menga qanday mahsulotlar kerak? | Yangi | Arzon | Eski | Muzlatilgan
+Q: Men nimalarni sotib olaman? | Sut, go'sht va tuxum | Non, choy va suv | Meva va sabzavot | Kitob va ruchka
+Q: Men nimaning narxini so'rayman? | Olmaning | Go'shtning | Sutning | Tuxumning
+Q: Narx menga qanday tuyuladi? | Juda qimmat | Juda arzon | Odatiy | Chegirmali
+Q: Qancha olmoqchiman? | Bir kilogramm | Ikki kilogramm | Besh kilogramm | Yarim kilogramm
+Q: Kartochka qabul qilinadimi? | Yo'q | Ha | Faqat chegirmada | Bilmayman
+Q: To'lovdan keyin menga nima berishadi? | Qaytim va chek | Sumka va paket | Chegirma kartasi | Mahsulot ro'yxati
+=== 28
+T: Поездка в Москву | Moskvaga safar
+S: Я лечу в Москву.
+S: У меня есть билет и паспорт.
+S: Мой рейс отправляется в три часа.
+S: Но рейс задержали.
+S: Я жду два часа.
+S: Потом я еду в гостиницу на метро.
+S: Мой номер на одну ночь.
+S: Завтрак бесплатный.
+S: Утром я иду в музей пешком.
+S: Идите прямо, потом направо.
+W: гостиницу=mehmonxonaga
+Q: Men qayerga uchaman? | Moskvaga | Samarqandga | Toshkentga | Sankt-Peterburgga
+Q: Menda qanday hujjatlar bor? | Bilet va pasport | Pasport va karta | Bilet va xarita | Viza va bilet
+Q: Reys soat nechada jo'naydi? | Uchda | Ikkida | To'rtda | Beshda
+Q: Reysga nima bo'ldi? | Kechiktirildi | Bekor qilindi | Erta uchdi | O'zgartirildi
+Q: Aeroportda qancha kutaman? | Ikki soat | Bir soat | Uch soat | Besh daqiqa
+Q: Mehmonxonaga nima bilan boraman? | Metro bilan | Avtobus bilan | Taksi bilan | Piyoda
+Q: Nonushta qanday? | Bepul | Qimmat | Yo'q | Alohida to'lanadi
+Q: Ertalab qayerga piyoda boraman? | Muzeyga | Bozorga | Aeroportga | Vokzalga
+=== 35
+T: Ужин в ресторане | Restoranda kechki ovqat
+S: Мы идем на ужин.
+S: Столик на двоих, пожалуйста.
+S: Принесите меню, пожалуйста.
+S: Я заказываю суп и салат.
+S: Мой друг заказывает плов.
+S: Еще мы заказываем десерт.
+S: Чай без сахара, пожалуйста.
+S: Все очень вкусно!
+S: Принесите счет, пожалуйста.
+S: Здесь очень уютно.
+W: заказывает=buyurtma qiladi; заказываем=buyurtma qilamiz; уютно=shinam
+Q: Biz nima uchun boramiz? | Kechki ovqatga | Nonushtaga | Tushlikka | Kinoga
+Q: Qancha kishilik stol so'raymiz? | Ikki kishilik | Uch kishilik | To'rt kishilik | Bir kishilik
+Q: Birinchi nimani so'raymiz? | Menyuni | Hisobni | Suvni | Choyni
+Q: Men nimalarni buyurtma qilaman? | Sho'rva va salat | Osh va desert | Salat va choy | Go'sht va non
+Q: Do'stim nima buyurtma qiladi? | Osh | Sho'rva | Salat | Desert
+Q: Choyni qanday ichaman? | Shakarsiz | Shakarli | Sutli | Sovuq
+Q: Taomlar qanday? | Juda mazali | Sovuq | Sho'r | Qimmat
+Q: Oxirida nimani so'raymiz? | Hisobni | Menyuni | Desertni | Suvni
+=== 42
+T: Выходной день | Dam olish kuni
+S: Сегодня выходной.
+S: Я встаю поздно.
+S: Утром я гуляю в парке.
+S: Потом я играю на гитаре и слушаю музыку.
+S: Днем я иду в кино с друзьями.
+S: Вечером мы играем в футбол.
+S: Погода хорошая, но холодно.
+S: Я очень люблю выходной!
+S: В понедельник я работаю.
+W: поздно=kech; но=lekin
+Q: Bugun qanday kun? | Dam olish kuni | Ish kuni | Bayram kuni | Tug'ilgan kun
+Q: Men soat nechada turaman? | Kech | Erta | Tushda | Tunda
+Q: Ertalab qayerda sayr qilaman? | Bog'da | Uyda | Do'konda | Stadionda
+Q: Gitara va musiqa haqida nima? | Gitara chalaman va musiqa tinglayman | Qo'shiq aytaman | Kitob o'qiyman | Rasm chizaman
+Q: Kunduzi qayerga boraman? | Kinoga | Muzeyga | Bozorga | Maktabga
+Q: Kechqurun nima o'ynaymiz? | Futbol | Shaxmat | Voleybol | Karta
+Q: Ob-havo qanday? | Yaxshi, lekin sovuq | Yomg'irli | Issiq | Qorli
+Q: Dushanba kuni nima qilaman? | Ishlayman | Dam olaman | Kinoga boraman | O'qiyman

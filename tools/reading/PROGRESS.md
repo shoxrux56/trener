@@ -1,0 +1,6 @@
+# Reading matnlari: holat
+Reja: har 7-kunda bitta matn (kun = 7,14,21,...). Har til: A1 6, A2 13, B1 17(RU)/32(EN), B2 26/34, C1 45/22.
+Fayllar: src/<til>_<daraja>.txt (=== kun, T:, S:, W:, Q: 8 ta). `python3 build.py` tekshiradi, `bash publish.sh "xabar"` yuklaydi.
+Qoida: o'tilgan so'z >= 85%, W: bilan lug'atda yo'q so'zlar, 8 savol (to'g'ri javob birinchi yoziladi).
+## Tayyor
+- ru A1: 6/6
