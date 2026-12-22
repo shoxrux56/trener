@@ -8,3 +8,4 @@ Qoida: o'tilgan so'z >= 85%, W: bilan lug'atda yo'q so'zlar, 8 savol (to'g'ri ja
 - ru B1: 17/17
 - push: push.negotiate=true ishlamayapti (missing objects); oddiy 'git push origin ertak' ishlatiladi
 - ru B2: 26/26
+- ru C1: 24/45 (441..602)
