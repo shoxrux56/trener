@@ -1,0 +1,579 @@
+=== 140
+T: An evening at home | Uyda kechqurun
+S: In the evening the whole family gathers at home.
+S: Mum is cooking dinner in the kitchen, and Dad is reading the newspaper.
+S: "Have you done your homework?" Mum asks my brother.
+S: "Almost, there is a little left," he answers.
+S: I lay the table and put out the plates.
+S: "Wash your hands and sit down," says Mum.
+S: At dinner we tell each other about our day.
+S: Afterwards I wash the dishes and my sister dries the table.
+Q: Kechqurun oila qayerda yig'iladi? | Uyda | Restoranda | Bog'da | Mehmonxonada
+Q: Ovqatni kim tayyorlaydi? | Onam | Dadam | Opam | Buvim
+Q: Dadam nima qiladi? | Gazeta o'qiydi | Ovqat pishiradi | Televizor ko'radi | Uxlaydi
+Q: Onam akamdan nimani so'raydi? | Uy vazifasini qilganmi | Ovqat yeganmi | Uxlaganmi | Qaytganmi
+Q: Men nima qilaman? | Dasturxon yozaman | Idish yuvaman | Ovqat pishiraman | Do'konga boraman
+Q: Onam nima deydi? | Qo'llaringizni yuvib o'tiring | Tezroq ketinglar | Televizor ko'rmanglar | Uxlanglar
+Q: Ovqat paytida nima qilamiz? | Kunimiz haqida gaplashamiz | Jim o'tiramiz | Televizor ko'ramiz | O'qiymiz
+Q: Ovqatdan keyin kim idish yuvadi? | Men | Singlim | Onam | Dadam
+=== 147
+T: A gift for Mum | Onam uchun sovg'a
+S: It is Mum's birthday soon, and I am looking for a present.
+S: She loves beautiful things and bright colours.
+S: In the shop I see a red scarf and a blue bag.
+S: The assistant says the scarf is made of silk.
+S: Red suits Mum, but the bag is more useful.
+S: I think for a long time and finally take both.
+S: The assistant wraps them in pretty paper.
+S: At home I hide the gifts in the wardrobe so that Mum does not see them.
+Q: Nima uchun sovg'a qidiraman? | Onamning tug'ilgan kuni | Yangi yil | Bayram | Uy ochilishi
+Q: Onam nimani yoqtiradi? | Chiroyli narsalar va yorqin ranglarni | Kitoblarni | Gullarni | Soatlarni
+Q: Do'konda nimalarni ko'raman? | Qizil sharf va ko'k sumka | Ko'k sharf va qizil sumka | Qora ko'ylak | Oq poyabzal
+Q: Sharf nimadan? | Ipakdan | Jundan | Paxtadan | Charmdan
+Q: Qaysi biri foydaliroq? | Sumka | Sharf | Ikkalasi | Hech biri
+Q: Men tanlashga qancha vaqt sarflayman? | Uzoq | Bir zumda | Umuman | Juda oz
+Q: Nima qaror qilaman? | Ikkalasini ham olaman | Sharfni olaman | Sumkani olaman | Hech narsa olmayman
+Q: Sovg'alarni qayerga yashiraman? | Shkafga | Karavot ostiga | Oshxonaga | Garajga
+=== 154
+T: Breakfast at Grandma's | Buvimnikida nonushta
+S: On Sundays we have breakfast at Grandma's house.
+S: She gets up early and bakes bread in the oven.
+S: On the table there is always honey, jam, cheese and fresh bread.
+S: Grandad pours everyone a cup of hot green tea.
+S: "Eat more, you are growing!" Grandma says.
+S: I like eggs with tomatoes and cucumbers.
+S: My brother prefers porridge with milk.
+S: After breakfast we help to clear the table.
+Q: Yakshanba kuni qayerda nonushta qilamiz? | Buvimnikida | Restoranda | Uyda | Bog'da
+Q: Buvim nima pishiradi? | Pechda non | Pirog | Pechenye | Blin
+Q: Stolda doim nima turadi? | Asal, murabbo, pishloq, yangi non | Kolbasa, tuxum | Meva | Shirinlik
+Q: Bobom nima quyadi? | Issiq ko'k choy | Sut | Sharbat | Qahva
+Q: Buvim nima deydi? | Ko'proq yenglar, o'syapsizlar | Tezroq yenglar | Kamroq yenglar | Yetarli
+Q: Men nimani yoqtiraman? | Pomidor va bodring bilan tuxum | Bo'tqa | Asal bilan non | Pishloq
+Q: Akam nimani afzal ko'radi? | Sutli bo'tqa | Tuxum | Non | Sho'rva
+Q: Nonushtadan keyin nima qilamiz? | Stolni yig'ishtirishga yordam beramiz | Sayr qilamiz | Uxlaymiz | Ketamiz
+=== 161
+T: Visiting friends | Mehmonda
+S: Our friends invited us for dinner on Saturday.
+S: We arrived on time and brought flowers and a cake.
+S: "Welcome! Please come in," said the hostess.
+S: We took off our shoes and went into the living room.
+S: "Make yourselves at home," added the host.
+S: At the table we thanked them for the tasty food.
+S: When I wanted more, I asked, "May I have some more, please?"
+S: In the evening we thanked them for their hospitality.
+Q: Do'stlar bizni qachon taklif qilishdi? | Shanba kuni | Yakshanba | Juma | Dushanba
+Q: Biz nima olib bordik? | Gul va tort | Meva | Kitob | Sovg'a
+Q: Mezbon ayol nima dedi? | Xush kelibsiz, kiring | Kechikdingiz | Poyabzalni kiying | Oshxonaga kiring
+Q: Xonaga kirishdan oldin nima qildik? | Poyabzalni yechdik | Qo'l yuvdik | Palto kiydik | Eshik taqilladik
+Q: Mezbon nima dedi? | O'zingizni uyingizdagidek his qiling | Shoshilmang | Tezroq ovqatlaning | Jim bo'ling
+Q: Dasturxonda nima qildik? | Mazali ovqat uchun rahmat aytdik | Gaplashmadik | Telefon ko'rdik | Ketdik
+Q: Ko'proq xohlaganimda nima dedim? | Yana olsam bo'ladimi, iltimos | Yana! | Yana keltiring | Yetarli
+Q: Kechqurun nima qildik? | Mezbonlarga mehmondo'stlik uchun rahmat aytdik | Ketib qoldik | Shikoyat qildik | Kutdik
+=== 168
+T: My week | Mening haftam
+S: My week is very busy.
+S: On Monday and Wednesday I go to English classes.
+S: On Tuesdays I play football with my colleagues.
+S: Thursday is a day of meetings, so I work a lot.
+S: On Friday evening we often have dinner with friends.
+S: On Saturday I clean the flat and go to the market.
+S: Sunday is my favourite day because I can sleep late.
+S: In July I want to go to the sea.
+Q: Haftam qanday? | Juda band | Bo'sh | Zerikarli | Tinch
+Q: Dushanba va chorshanba kuni qayerga boraman? | Ingliz tili darsiga | Basseynga | Ishga | Maktabga
+Q: Seshanba kuni nima qilaman? | Hamkasblar bilan futbol o'ynayman | Kursga boraman | Kinoga boraman | Dam olaman
+Q: Payshanba nega ko'p ishlayman? | Uchrashuvlar kuni | Hisobot kuni | Bayram | Dam olish
+Q: Juma kechqurun nima qilamiz? | Do'stlar bilan kechki ovqatlanamiz | Kinoga boramiz | Uyda qolamiz | Sayr qilamiz
+Q: Shanba kuni nima qilaman? | Kvartirani yig'ishtiraman va bozorga boraman | Dam olaman | Kursga boraman | Futbol o'ynayman
+Q: Nega yakshanba eng yaxshi kun? | Uzoq uxlash mumkin | Ish yo'q | Kino bor | Mehmon keladi
+Q: Iyulda qayerga bormoqchiman? | Dengizga | Tog'ga | Qishloqqa | Chet elga
+=== 175
+T: At the station | Vokzalda
+S: Today my friend Tim is coming back from Moscow.
+S: I arrived at the station twenty minutes before the train.
+S: The board says the train arrives at platform three.
+S: At last the train comes in and passengers get out.
+S: "Hi! How was your journey?" I ask.
+S: "Thanks, it was fine. We have not seen each other for ages!" Tim replies.
+S: I take his suitcase and we walk to the car.
+S: A week later he leaves again, and we say, "Have a good trip! Call me when you arrive!"
+Q: Do'stim qayerdan qaytadi? | Moskvadan | Samarqanddan | Toshkentdan | Peterburgdan
+Q: Vokzalga qachon keldim? | Poyezddan yigirma daqiqa oldin | Poyezd kelganda | Kechikib | Bir soat oldin
+Q: Poyezd qaysi platformaga keladi? | Uchinchi | Birinchi | Beshinchi | Ikkinchi
+Q: Poyezd kelganda nima bo'ladi? | Yo'lovchilar tushadi | Hamma kutadi | Poyezd ketadi | Eshiklar yopiq
+Q: Men nima so'rayman? | Safaring qanday o'tdi | Qachon ketasan | Nima olib keldin | Charchadingmi
+Q: Do'stim nima deydi? | Rahmat, yaxshi. Anchadan beri ko'rishmadik | Charchadim | Kechikdim | Yomon edi
+Q: Men nimani olaman? | Uning chamadonini | Sumkasini | Kitobini | Telefonini
+Q: Xayrlashayotganda nima deymiz? | Yo'lingiz bexatar bo'lsin, yetganda qo'ng'iroq qiling | Xayr | Tez keling | Kelmang
+=== 182
+T: Our town | Bizning shahar
+S: Our town is small but very cosy.
+S: In the centre there is an old castle, and next to it is a museum.
+S: Opposite the museum there is a big square with a fountain.
+S: There are always many people in the square: tourists, children and old couples.
+S: Near the square a long street begins with shops and cafes.
+S: At the end of the street there is a huge market where they sell fruit, cloth and dishes.
+S: Around the town there are many gardens and hills.
+S: In spring everything blooms, and the air smells of apples.
+Q: Shahrimiz qanday? | Kichik, lekin shinam | Katta va shovqinli | Zamonaviy | Sanoatli
+Q: Markazda nima turadi? | Qadimiy qal'a | Yangi bino | Stadion | Zavod
+Q: Muzey qarshisida nima bor? | Favvorali katta maydon | Bog' | Bozor | Maktab
+Q: Maydonda kimlar ko'p? | Turistlar, bolalar va keksa juftliklar | Talabalar | Savdogarlar | Politsiyachilar
+Q: Maydon yonidan nima boshlanadi? | Do'kon va kafeli uzun ko'cha | Park | Daryo | Yo'l
+Q: Ko'chaning oxirida nima bor? | Katta bozor | Vokzal | Maktab | Kasalxona
+Q: Shahar atrofida nima bor? | Bog'lar va tepaliklar | Cho'l | Tog'lar | Dengiz
+Q: Bahorda nima bo'ladi? | Hamma narsa gullaydi, havo olma hidi keladi | Qor yog'adi | Issiq bo'ladi | Yomg'ir yog'adi
+=== 189
+T: Talking to a friend | Do'st bilan suhbat
+S: "Listen, did you see the new film yesterday?" Rob asked me.
+S: "Not yet. Is it worth seeing?"
+S: "Definitely! It is just great. I almost cried."
+S: "Seriously? You do not like sad films."
+S: "This one is different. It is funny and sad at the same time."
+S: "All right, you convinced me. When shall we go?"
+S: "How about Friday after work?"
+S: "Agreed. But buy the tickets in advance, or they will sell out."
+Q: Rob nimani so'radi? | Yangi filmni ko'rdingmi | Qayerga borasan | Ishlar qalay | Soat necha
+Q: Men nima dedim? | Hali yo'q, ko'rishga arziydimi | Ko'rdim | Yoqmadi | Bilmayman
+Q: Rob film haqida nima dedi? | Juda zo'r, yig'lab yuboray dedim | Zerikarli | Qo'rqinchli | Oddiy
+Q: Men nimaga hayron bo'ldim? | Rob g'amgin filmlarni yoqtirmasligiga | Film uzunligiga | Narxiga | Aktyorlarga
+Q: Film qanday edi? | Ham kulgili, ham g'amgin | Faqat kulgili | Faqat g'amgin | Qo'rqinchli
+Q: Men nima dedim? | Mayli, ishontirding | Yo'q | Keyin | O'ylab ko'ray
+Q: Qachon boramiz? | Juma kuni ishdan keyin | Shanba | Ertaga | Dam olish kuni
+Q: Men nimani eslatdim? | Biletlarni oldindan olishni | Taksi chaqirishni | Do'stlarni taklif qilishni | Pop-korn olishni
+=== 196
+T: How to make tea | Choy qanday damlanadi
+S: Do you want to make real green tea? Then listen carefully.
+S: First boil the water, but do not let it boil too long.
+S: Then rinse the teapot with hot water.
+S: Put one spoon of tea into the pot for each cup.
+S: Pour the water over the tea and close the lid.
+S: Wait three minutes and do not open the lid.
+S: Then pour the tea into cups through a strainer.
+S: Do not add sugar at once; try it first.
+Q: Qanday choyni damlaymiz? | Haqiqiy ko'k choy | Qora choy | Sutli choy | Mevali choy
+Q: Avval nima qilamiz? | Suvni qaynatamiz | Choyni solamiz | Chaynakni yuvamiz | Piyolalarni qo'yamiz
+Q: Keyin nimani chayamiz? | Chaynakni issiq suv bilan | Piyolani | Qoshiqni | Elakni
+Q: Choy qancha solinadi? | Har piyolaga bir qoshiq | Ikki qoshiq | Bir hovuch | Yarim qoshiq
+Q: Choyni nima bilan yopamiz? | Qopqoq bilan | Sochiq bilan | Likopcha bilan | Qog'oz bilan
+Q: Qancha kutamiz? | Uch daqiqa | Besh daqiqa | O'n daqiqa | Bir daqiqa
+Q: Choyni qanday quyamiz? | Elak orqali | Hech narsasiz | Qoshiq bilan | Kosa orqali
+Q: Shakar haqida nima deyiladi? | Darhol qo'shmang, avval tatib ko'ring | Ko'p qo'shing | Qo'shmaslik kerak | Oxirida soling
+=== 203
+T: Library rules | Kutubxona qoidalari
+S: Welcome to the city library!
+S: Please leave your bags in the cloakroom.
+S: Do not talk loudly and turn off the sound on your phone.
+S: Do not eat or drink in the reading room.
+S: Take care of the books: do not fold the pages or write in them.
+S: If you want to take a book home, show your reader's card.
+S: Return the book in two weeks, or you will have to pay a fine.
+S: If you need help, ask the librarian.
+Q: Qayerga xush kelibsiz deyiladi? | Shahar kutubxonasiga | Maktabga | Muzeyga | Universitetga
+Q: Sumkalarni qayerga qoldirish kerak? | Garderobga | Stol ustiga | Mashinaga | Eshik oldiga
+Q: Telefon haqida nima deyiladi? | Ovozini o'chiring | Ishlating | Sovg'a qiling | Tashlab keting
+Q: O'quv zalida nima mumkin emas? | Ovqat yeyish va ichish | O'qish | Yozish | Jim o'tirish
+Q: Kitoblarga qanday munosabatda bo'lish kerak? | Avaylash, sahifasini bukmaslik | Yozib qo'yish | Bukish | Tashlab qo'yish
+Q: Kitobni uyga olish uchun nima ko'rsatiladi? | O'quvchi bileti | Pasport | Pul | Ariza
+Q: Kitobni qachon qaytarish kerak? | Ikki haftadan keyin | Bir oydan keyin | Ertaga | Bir haftadan keyin
+Q: Kechiksak nima bo'ladi? | Jarima to'laymiz | Hech narsa | Kitobni qaytarib olishadi | Chiqarib yuborishadi
+=== 210
+T: Tips for travellers | Sayohatchiga maslahatlar
+S: Are you getting ready for a trip? Here is some useful advice.
+S: Buy your tickets in advance and book a hotel.
+S: Check that your passport is valid and do not forget insurance.
+S: Do not take too many things: one suitcase is enough.
+S: Keep your documents and money in a bag that is always with you.
+S: Do not show your money in the street and do not leave your things alone.
+S: Try the local food, but do not drink tap water.
+S: Learn a few words of the local language; people always like it.
+Q: Maslahatlar kimga mo'ljallangan? | Sayohatga tayyorlanayotganlarga | Talabalarga | Haydovchilarga | Mehmonlarga
+Q: Oldindan nima qilish kerak? | Bilet olish va mehmonxona band qilish | Mashina olish | Uy sotish | Ishdan ketish
+Q: Pasportda nimani tekshirish kerak? | Amal qilish muddatini | Rasmni | Ismni | Raqamini
+Q: Qancha buyum olish kerak? | Bitta chamadon yetarli | Ikkita | Ko'p | Hech narsa
+Q: Hujjat va pulni qayerga solish kerak? | Doim o'zingiz bilan bo'ladigan sumkaga | Chamadonga | Mehmonxonaga | Cho'ntakka
+Q: Ko'chada nima qilmaslik kerak? | Pulni ko'rsatmaslik | Sayr qilmaslik | Suratga olmaslik | Gaplashmaslik
+Q: Suv haqida nima deyiladi? | Kran suvini ichmang | Ko'p iching | Faqat issiq | Sovutib iching
+Q: Nega mahalliy tilda bir necha so'z o'rganish kerak? | Odamlarga yoqadi | Majburiy | Arzonroq bo'ladi | Chegirma beradi
+=== 217
+T: First day at work | Ishdagi birinchi kun
+S: Today is my first day at a new job.
+S: I came to the office before everyone and I was very nervous.
+S: The director introduced me to my colleagues and showed me my desk.
+S: They gave me a computer, a pass and a work schedule.
+S: We work from nine to six, and lunch is at one.
+S: A colleague explained how to use the program.
+S: By lunch I already understood the main tasks.
+S: In the evening the director asked how I was, and I said everything was fine.
+Q: Bugun mening qanaqa kunim? | Yangi ishdagi birinchi kun | Oxirgi kun | Dam olish kuni | Imtihon kuni
+Q: Idoraga qachon keldim? | Hammadan oldin | Hammadan keyin | Vaqtida | Tushda
+Q: Direktor nima qildi? | Hamkasblar bilan tanishtirdi va stolimni ko'rsatdi | Ishdan haydadi | Maosh berdi | Ta'til berdi
+Q: Menga nimalar berishdi? | Kompyuter, ruxsatnoma va jadval | Telefon va mashina | Kitob va ruchka | Uniforma
+Q: Ish vaqti qanday? | To'qqizdan oltigacha | Sakkizdan beshgacha | O'ndan yettigacha | Kechasi
+Q: Hamkasb nimani tushuntirdi? | Dasturdan qanday foydalanish | Uyga qanday borish | Qayerda ovqatlanish | Maosh qancha
+Q: Tushlikka kelib nimani tushundim? | Asosiy vazifalarni | Hech narsani | Faqat ismlarni | Jadvalni
+Q: Kechqurun direktor nimani so'radi? | Ahvolim qanday ekanini | Qachon ketishimni | Nima yeganimni | Kim ekanimni
+=== 224
+T: Work and tiredness | Ish va charchoq
+S: Lately I work a lot and sleep little.
+S: Every day I get up at six and come home only at nine in the evening.
+S: My head often hurts and I feel weak.
+S: The doctor said I need to rest more.
+S: Now I try to go to bed before eleven.
+S: At weekends I walk in the fresh air and do not think about work.
+S: I also started doing sport and drinking more water.
+S: A month later I felt much better.
+Q: Yaqinda qanday ishlayapman? | Ko'p ishlayman, kam uxlayman | Kam ishlayman | Ko'p uxlayman | Ishlamayman
+Q: Men soat nechada turaman? | Oltida | Yettida | Beshda | Sakkizda
+Q: Uyga qachon qaytaman? | Kechqurun to'qqizda | Oltida | Yettida | O'nda
+Q: Menda nima bor? | Bosh og'rig'i va holsizlik | Isitma | Yo'tal | Tish og'rig'i
+Q: Shifokor nima dedi? | Ko'proq dam olish kerak | Ko'proq ishlash kerak | Dori ichish kerak | Safarga chiqish kerak
+Q: Endi soat nechagacha yotishga harakat qilaman? | O'n birgacha | O'n ikkigacha | To'qqizgacha | Ikkigacha
+Q: Dam olish kunlari nima qilaman? | Toza havoda sayr qilaman | Ishlayman | Uxlayman | Televizor ko'raman
+Q: Bir oydan keyin qanday his qildim? | Ancha yaxshi | Yomon | Xuddi shunday | Charchagan
+=== 231
+T: At the doctor's | Shifokor huzurida
+S: Yesterday I had a temperature and went to the clinic.
+S: At the desk they gave me a ticket for the therapist.
+S: The doctor asked, "What is the problem?"
+S: "I have a sore throat and I have been coughing for three days."
+S: He listened to my lungs and measured my blood pressure.
+S: "It is nothing serious, just a cold," said the doctor.
+S: He wrote a prescription and advised me to drink more warm tea.
+S: At the pharmacy I bought tablets and cough syrup.
+Q: Kecha nima bo'ldi? | Haroratim ko'tarildi | Yiqildim | Qo'lim sindi | Tishim og'ridi
+Q: Qayerga bordim? | Poliklinikaga | Dorixonaga | Kasalxonaga | Ishga
+Q: Registraturada menga nima berishdi? | Terapevtga talon | Retsept | Dori | Ma'lumotnoma
+Q: Shifokor nimani so'radi? | Muammo nimada | Necha yoshdasiz | Qayerda ishlaysiz | Ismingiz
+Q: Mening shikoyatim? | Tomog'im og'riydi va uch kundan beri yo'talaman | Boshim og'riydi | Qornim og'riydi | Oyog'im og'riydi
+Q: Shifokor nimani tekshirdi? | O'pka va qon bosimini | Qo'lni | Ko'zni | Tishni
+Q: Tashxis nima edi? | Oddiy shamollash | Jiddiy kasallik | Gripp | Allergiya
+Q: Dorixonadan nima sotib oldim? | Tabletka va yo'tal siropi | Ukol | Vitamin | Malham
+=== 238
+T: My opinion | Mening fikrim
+S: Many people think that money makes a person happy.
+S: I do not quite agree with this.
+S: Of course, money is needed, but real happiness is in something else.
+S: I think that the main things are family and health.
+S: When I was small, I dreamed of becoming rich.
+S: Now I understand that it is more important to do what you love.
+S: Next year I am going to change my job.
+S: I hope that the new job will bring me joy.
+S: Of course, I am a little afraid, but I believe that everything will work out.
+Q: Ko'pchilik nima deb o'ylaydi? | Pul odamni baxtli qiladi | Sog'liq muhim | Oila muhim | Do'stlik muhim
+Q: Men bunga qanday qarayman? | To'liq qo'shilmayman | Butunlay qo'shilaman | Befarqman | Bilmayman
+Q: Chinakam baxt nimada? | Boshqa narsada | Pulda | Mashinada | Uyda
+Q: Menimcha, eng muhimi nima? | Oila va sog'liq | Pul va uy | Mashina va ish | Shon-shuhrat
+Q: Bolaligimda nimani orzu qilardim? | Boy bo'lishni | Shifokor bo'lishni | Uchuvchi bo'lishni | Rassom bo'lishni
+Q: Hozir nima muhim deb bilaman? | Sevimli ish bilan shug'ullanish | Ko'p pul topish | Ko'p dam olish | Ko'p sayohat qilish
+Q: Kelasi yil nima qilmoqchiman? | Ishni almashtirmoqchiman | Ko'chib o'tmoqchiman | O'qimoqchiman | Uylanmoqchiman
+Q: Yangi ishdan nimani umid qilaman? | Quvonch olib kelishini | Ko'p pul | Qulaylik | Mashhurlik
+=== 245
+T: How I spent my holiday | Ta'tilni qanday o'tkazdim
+S: Last year my family and I went on holiday to Turkey.
+S: We flew early in the morning and by lunchtime we were already at the hotel.
+S: For the first days we swam in the sea and sunbathed on the beach.
+S: Then we went on tours and saw ancient cities.
+S: The children were delighted with the water park.
+S: Every evening we had dinner in different restaurants.
+S: Of course, there were a few problems: once our suitcase got lost.
+S: But a day later it was found and brought to the hotel.
+S: Next year we want to go to the mountains to rest from the heat.
+Q: O'tgan yili oila bilan qayerga bordik? | Turkiyaga | Misrga | Italiyaga | Ispaniyaga
+Q: Qachon uchdik? | Ertalab erta | Kechqurun | Tunda | Tushdan keyin
+Q: Dastlabki kunlari nima qildik? | Dengizda cho'mildik va qumda toblandik | Ekskursiyaga bordik | Do'konlarga bordik | Uxladik
+Q: Keyin nimani ko'rdik? | Qadimiy shaharlarni | Zamonaviy binolarni | Muzeylarni | Bog'larni
+Q: Bolalar nimadan xursand bo'ldi? | Akvapark | Dengiz | Bozor | Muzey
+Q: Kechqurunlari nima qildik? | Turli restoranlarda ovqatlandik | Uyda ovqatlandik | Kinoga bordik | Uxladik
+Q: Qanday noqulaylik yuz berdi? | Chamadonimiz yo'qoldi | Pasport yo'qoldi | Kasal bo'ldik | Poyezdga kechikdik
+Q: Kelasi yil qayerga bormoqchimiz? | Tog'larga | Dengizga | Xorijga | Qishloqqa
+=== 252
+T: At the bank | Bankda
+S: Yesterday the bank phoned me and told me about a mistake.
+S: I went straight to the branch to find out everything.
+S: The employee asked for my passport and card number.
+S: She checked the data and said that too much money had been taken from my account.
+S: "Do not worry, we will return the money within three days," she added.
+S: I also asked her to connect mobile banking.
+S: She explained how to download the app and log in.
+S: Now I can pay bills and transfer money by phone.
+S: It is very convenient and saves time.
+Q: Kecha menga kim qo'ng'iroq qildi? | Bankdan | Dorixonadan | Maktabdan | Do'stim
+Q: Qo'ng'iroq nima haqida edi? | Xato haqida | Kredit | Narxlar | Yangi karta
+Q: Men darhol nima qildim? | Bank bo'limiga bordim | Qo'ng'iroq qildim | Xat yozdim | Kutdim
+Q: Xodima nimani so'radi? | Pasport va karta raqamini | Manzilni | Telefonni | Ishlash joyini
+Q: Nima aniqlandi? | Hisobdan ortiqcha summa yechilgan | Pul yetmaydi | Karta yopilgan | Pasport eskirgan
+Q: Pul qachon qaytariladi? | Uch kun ichida | Ertaga | Haftada | Oyda
+Q: Men yana nimani so'radim? | Mobil bankni ulashni | Kredit olishni | Kartani yopishni | Hisobni yopishni
+Q: Endi nima qila olaman? | Telefon orqali to'lov qilib, pul o'tkazaman | Faqat naqd to'layman | Bankka boraman | Karta yo'q
+=== 259
+T: Which is better? | Qaysi yaxshiroq?
+S: My brother and I argued for a long time about which phone to buy.
+S: The first phone is more expensive, but it has more memory and a better camera.
+S: The second is cheaper, but its battery lasts longer.
+S: My brother said that quality is more important than price.
+S: I thought that you should not pay too much for useless functions.
+S: In the shop the assistant showed us one more model.
+S: It was not as expensive as the first and not as simple as the second.
+S: In the end we chose it and were satisfied.
+Q: Biz nima haqida bahslashdik? | Qaysi telefon yaxshiroq | Qaysi mashina yaxshiroq | Qaysi kompyuter | Qaysi uy
+Q: Birinchi telefonning ustunligi nima? | Xotira ko'p va kamera yaxshi | Arzon | Batareya uzoq | Yengil
+Q: Ikkinchi telefon nimasi bilan yaxshi? | Batareyasi uzoq ushlaydi | Kamerasi | Rangi | Xotirasi
+Q: Akam nimani muhimroq deb hisoblaydi? | Sifatni | Narxni | Rangni | Hajmni
+Q: Men nima deb o'ylayman? | Keraksiz funksiyalar uchun ko'p to'lamaslik kerak | Eng qimmatini olish kerak | Eng arzonini olish kerak | Telefon kerak emas
+Q: Do'konda sotuvchi nima ko'rsatdi? | Yana bir model | Aksessuarlar | Chegirma | Kafolat
+Q: Uchinchi model qanday edi? | Birinchisidan arzon, ikkinchisidan murakkabroq | Eng qimmat | Eng arzon | Eng oddiy
+Q: Oxirida nima bo'ldi? | Uchinchisini tanlab, mamnun bo'ldik | Hech narsa olmadik | Birinchisini oldik | Ikkinchisini oldik
+=== 266
+T: Favourite sport | Sevimli sport
+S: In our town many people do sport.
+S: My brother has played football for ten years and plays for the local team.
+S: He trains three times a week and is very proud of his success.
+S: My sister prefers swimming: she goes to the pool in the evenings.
+S: My father loves chess and often plays with friends in the park.
+S: As for me, I am interested in cycling and photography.
+S: On Sundays I ride outside the city and take pictures of nature.
+S: Sport not only makes us healthy, but also brings people together.
+Q: Shahrimizda odamlar nima bilan shug'ullanadi? | Sport | Savdo | Dehqonchilik | San'at
+Q: Akam qancha vaqtdan beri futbol o'ynaydi? | O'n yildan | Besh yildan | Ikki yildan | Yigirma yildan
+Q: Akam haftada necha marta mashq qiladi? | Uch marta | Ikki marta | Har kuni | Bir marta
+Q: Singlim nimani afzal ko'radi? | Suzishni | Yugurishni | Tennisni | Raqsni
+Q: Dadam qanday o'yinni yaxshi ko'radi? | Shaxmat | Futbol | Voleybol | Tennis
+Q: Dadam qayerda o'ynaydi? | Bog'da, do'stlari bilan | Uyda | Klubda | Maktabda
+Q: Men nimalarga qiziqaman? | Velosiped va suratga olishga | Futbol va suzishga | Shaxmat va kitoblarga | Musiqa va raqsga
+Q: Sport haqida nima deyiladi? | Sog'liqni mustahkamlaydi va odamlarni birlashtiradi | Faqat vaqt oladi | Qimmat mashg'ulot | Faqat yoshlar uchun
+=== 273
+T: Cooking pilaf | Palov pishiramiz
+S: Pilaf is the main dish on our festive table.
+S: First you need to cut the meat, carrots and onions.
+S: Pour oil into a big pot and fry the onions until they are golden.
+S: Then add the meat and carrots and fry for another twenty minutes.
+S: After that add salt and spices and pour in hot water.
+S: When the water has boiled away, put the washed rice on top.
+S: Cover the pot with a lid and cook the pilaf on a low heat.
+S: Before serving, mix it carefully and put it on a big plate.
+Q: Palov qanday taom? | Bayram dasturxonining asosiy taomi | Kundalik taom | Shirinlik | Salat
+Q: Avval nima qilinadi? | Go'sht, sabzi va piyoz to'g'raladi | Guruch yuviladi | Suv qaynatiladi | Yog' solinadi
+Q: Piyoz nima rangga kirguncha qovuriladi? | Tilla rang | Qora | Oq | Qizil
+Q: Go'sht va sabzini qancha qovuriladi? | Yigirma daqiqa | Besh daqiqa | Bir soat | Ikki daqiqa
+Q: Tuz va ziravorlardan keyin nima quyiladi? | Issiq suv | Sovuq suv | Sut | Yog'
+Q: Guruch qachon solinadi? | Suv qaynab bo'lgach | Eng boshida | Go'shtdan oldin | Piyozdan keyin
+Q: Qozon nima bilan yopiladi? | Qopqoq bilan | Sochiq bilan | Likopcha bilan | Yopilmaydi
+Q: Dasturxonga qanday tortiladi? | Aralashtirib, katta laganga solinadi | Likopchalarga | Qozonda | Kosada
+=== 280
+T: At the restaurant | Restoranda
+S: "Good evening! Do you have a table booked?" asked the waiter.
+S: "Yes, under the name Karimov, for four," I answered.
+S: They took us to a table by the window and gave us the menu.
+S: "What do you recommend?" asked my wife.
+S: "Today we have very tasty fish and our special salad," said the waiter.
+S: We ordered fish, salad and two teas.
+S: When they brought the bill, I noticed an extra dish on it.
+S: The waiter said sorry, corrected the bill, and we left him a tip.
+Q: Ofitsiant nima so'radi? | Stol band qilinganmi | Nima ichasiz | Necha kishisiz | Qachon ketasiz
+Q: Stol qaysi familiyaga band qilingan edi? | Karimov | Aliyev | Ivanov | Rahimov
+Q: Necha kishiga stol band qilingan? | To'rt kishiga | Ikki kishiga | Olti kishiga | Uch kishiga
+Q: Bizni qayerga o'tqazishdi? | Deraza oldiga | Eshik oldiga | Terrasaga | Burchakka
+Q: Rafiqam nimani so'radi? | Nima tavsiya qilasiz | Narxi qancha | Nima yangilik | Qachon tayyor bo'ladi
+Q: Ofitsiant nimani tavsiya qildi? | Baliq va maxsus salat | Sho'rva | Go'sht | Shirinlik
+Q: Hisobda nima xato chiqdi? | Ortiqcha taom yozilgan | Narx noto'g'ri | Summa kam | Sana xato
+Q: Oxirida nima qildik? | Choy puli qoldirdik | Shikoyat qildik | Kelishmadik | Qaytib ketdik
+=== 287
+T: Navruz | Navro'z
+S: Navruz is one of the most popular holidays in our country.
+S: It is celebrated on the twenty-first of March, when nature wakes up after winter.
+S: A few days before the holiday women prepare sumalak, a sweet dish made from young wheat.
+S: People clean their houses, decorate their yards and put on national clothes.
+S: On this day it is a custom to forgive and to visit relatives.
+S: On the squares there are concerts, fairs and horse games.
+S: Children wait for presents and happily take part in the games.
+S: This tradition has passed from generation to generation for more than two thousand years.
+Q: Navro'z qanday bayram? | Eng sevimli bayramlardan biri | Yangi yil | Diniy bayram | Mehnat bayrami
+Q: Navro'z qachon nishonlanadi? | Yigirma birinchi martda | Birinchi yanvarda | Sakkizinchi martda | Birinchi mayda
+Q: Bu paytda tabiatda nima bo'ladi? | Qishdan keyin uyg'onadi | Qor yog'adi | Barglar to'kiladi | Quruqlik bo'ladi
+Q: Bayramdan oldin ayollar nima tayyorlaydi? | Sumalak | Palov | Somsa | Halva
+Q: Sumalak nimadan tayyorlanadi? | Unib chiqqan bug'doydan | Guruchdan | Arpadan | Makkajo'xoridan
+Q: Odamlar bayramga qanday tayyorlanadi? | Uylarni tozalab, hovlilarni bezashadi | Sayohatga chiqishadi | Ishlashadi | Uxlashadi
+Q: Bu kuni nima odat bo'lgan? | Gina-kuduratlarni kechirish va qarindoshlarni ko'rish | Pul yig'ish | Kitob o'qish | Sayohat
+Q: Bu an'ana qancha vaqtdan beri davom etadi? | Ikki ming yildan ortiq | Yuz yil | Besh yuz yil | O'n yil
+=== 301
+T: My daily routine | Mening kun tartibim
+S: I wake up at half past six and go to wash at once.
+S: Then I do exercises, have breakfast and get ready for work.
+S: At eight I leave home and take the bus.
+S: At work I meet clients and answer letters.
+S: At one o'clock I have a lunch break and we have lunch as a team.
+S: I come home at about six in the evening.
+S: In the evening I cook dinner, help the children with homework and read a little.
+S: I go to bed at eleven to get enough sleep.
+Q: Soat nechada uyg'onaman? | Olti o'ttizda | Yettida | Beshda | Sakkizda
+Q: Uyg'ongach darhol nima qilaman? | Yuvinaman | Nonushta qilaman | Yuguraman | Uxlayman
+Q: Ishga qanday boraman? | Avtobusda | Mashinada | Piyoda | Metroda
+Q: Ishda nima qilaman? | Mijozlar bilan uchrashaman va xatlarga javob beraman | Hisobot yozaman | Mashina haydayman | O'qiyman
+Q: Tushlik tanaffusi qachon? | Kunduzi birda | O'n ikkida | Ikkida | Uchda
+Q: Uyga qachon qaytaman? | Taxminan kechqurun oltida | Beshda | Yettida | Sakkizda
+Q: Kechqurun nima qilaman? | Kechki ovqat tayyorlayman, bolalarga yordam beraman | Kinoga boraman | Sport qilaman | Uxlayman
+Q: Soat nechada uxlayman? | O'n birda | O'nda | O'n ikkida | To'qqizda
+=== 308
+T: At the market | Bozorda
+S: On Saturday morning I go to the market for food.
+S: It is always noisy there and smells of spices and fresh bread.
+S: I come to the stall and ask, "How much are the tomatoes?"
+S: "Five thousand a kilo," the seller answers.
+S: "That is expensive. Can I have a discount?" I say.
+S: He smiles and agrees to sell them for four thousand.
+S: I buy tomatoes, cucumbers, herbs and a little grapes.
+S: The seller puts everything in a bag and wishes me a good day.
+Q: Shanba kuni ertalab qayerga boraman? | Bozorga | Do'konga | Parkka | Ishga
+Q: Bozorda nima hidi keladi? | Ziravor va yangi non | Baliq | Gul | Mevalar
+Q: Men nimani so'rayman? | Pomidor narxini | Bodring narxini | Non narxini | Go'sht narxini
+Q: Sotuvchi qancha deydi? | Kilosi besh ming | Uch ming | Yetti ming | Ikki ming
+Q: Men nima deyman? | Qimmat, chegirma bo'ladimi | Arzon | Yetarli | Olmayman
+Q: Sotuvchi nima qiladi? | Kilosiga to'rt ming deb rozi bo'ladi | Rad etadi | G'azablanadi | Narxni oshiradi
+Q: Men nimalarni sotib olaman? | Pomidor, bodring, ko'kat va ozgina uzum | Go'sht | Non | Meva
+Q: Sotuvchi oxirida nima qiladi? | Hammasini paketga solib, yaxshi kun tilaydi | Pul sanaydi | Hech narsa demaydi | Chek beradi
+=== 315
+T: At the clothes shop | Kiyim do'konida
+S: I need to buy a winter jacket, so I went into a clothes shop.
+S: The assistant came up to me and asked what size I needed.
+S: "Forty-eight," I answered and chose a dark blue jacket.
+S: I tried it on, but it turned out to be too big for me.
+S: "Do you have a smaller size?" I asked.
+S: The assistant brought another jacket, and it fitted perfectly.
+S: I paid at the till and got a receipt in case I needed to exchange it.
+S: At home I saw that the jacket looks even better than in the shop.
+Q: Men nimani sotib olmoqchiman? | Qishki kurtka | Poyabzal | Shim | Ko'ylak
+Q: Maslahatchi nimani so'radi? | Qanday razmer kerak | Qanday rang | Qancha pul | Qaysi brend
+Q: Men qaysi razmerni aytdim? | Qirq sakkizinchi | O'ttiz oltinchi | Ellikinchi | Qirq ikkinchi
+Q: Men qanday kurtkani tanladim? | To'q ko'k | Qora | Qizil | Yashil
+Q: Kurtka nimasi bilan mos kelmadi? | Menga katta edi | Kichik edi | Qimmat edi | Rangi yoqmadi
+Q: Men nimani so'radim? | Kichikroq razmer bormi | Boshqa rang bormi | Arzonroq bormi | Chegirma bormi
+Q: Ikkinchi kurtka qanday edi? | Mukammal mos tushdi | Yana katta | Yana kichik | Yomon
+Q: Nima uchun chek oldim? | Almashtirish uchun | Hisobot uchun | Kafolat uchun | Esdalik uchun
+=== 322
+T: At the airport | Aeroportda
+S: We came to the airport three hours before the flight.
+S: First we had to check in and hand in our luggage.
+S: The woman checked our passports and gave us boarding passes.
+S: "The flight to Istanbul is delayed by forty minutes," they announced.
+S: We went through the control and into a duty-free shop.
+S: Then we found our gate and sat down to wait.
+S: At last they announced boarding, and we got on the plane.
+S: Four hours later we landed safely in Istanbul.
+Q: Aeroportga qachon keldik? | Uchishdan uch soat oldin | Bir soat oldin | Besh soat oldin | Ikki soat oldin
+Q: Avval nima qilish kerak edi? | Ro'yxatdan o'tib, yukni topshirish | Pasport olish | Bilet olish | Do'konga borish
+Q: Xodima nima qildi? | Pasportlarni tekshirib, chiptalarni berdi | Yukni oldi | Kutishni so'radi | Chiptalarni oldi
+Q: Qayerga reys kechikdi? | Istanbulga | Moskvaga | Dubayga | Parijga
+Q: Reys qancha kechikdi? | Qirq daqiqa | Yigirma daqiqa | Bir soat | Ikki soat
+Q: Nazoratdan keyin nima qildik? | Bojsiz savdo do'koniga kirdik | Ovqatlandik | Uxladik | Samolyotga chiqdik
+Q: Keyin nima qildik? | Chiqish eshigini topib, kutib o'tirdik | Taksi oldik | Mehmonxonaga bordik | Uyga qaytdik
+Q: Samolyot qancha uchdi? | To'rt soat | Ikki soat | Olti soat | Bir soat
+=== 329
+T: Who to be? | Kim bo'lish kerak?
+S: When I was a child, I wanted to become a doctor.
+S: My father works as an engineer, and my mother is a teacher.
+S: At school I liked maths and physics best.
+S: After university I started working as a programmer.
+S: This job is interesting because it is always changing.
+S: My friend became a cook and opened a small restaurant.
+S: My sister chose to be a designer and works in a big company.
+S: The main thing is to find a job that brings joy and benefit.
+Q: Bolaligimda kim bo'lishni xohlardim? | Shifokor | Muhandis | O'qituvchi | Uchuvchi
+Q: Dadam kim bo'lib ishlaydi? | Muhandis | Shifokor | Haydovchi | Quruvchi
+Q: Onam kim? | O'qituvchi | Shifokor | Hamshira | Oshpaz
+Q: Maktabda menga qaysi fanlar ko'proq yoqardi? | Matematika va fizika | Tarix va adabiyot | Kimyo | Ingliz tili
+Q: Universitetdan keyin kim bo'ldim? | Dasturchi | Shifokor | Dizayner | Oshpaz
+Q: Nega bu kasb qiziq? | Doim o'zgarib turadi | Pul ko'p | Yengil | Ish kam
+Q: Do'stim kim bo'ldi? | Oshpaz, restoran ochdi | Shifokor | Dasturchi | Haydovchi
+Q: Eng muhimi nima? | Quvonch va foyda keltiradigan ishni topish | Ko'p pul topish | Mashhur bo'lish | Dam olish
+=== 336
+T: What kind of person is he? | U qanday odam?
+S: My neighbour Alisher is a very kind and helpful person.
+S: He is always ready to help if anyone has problems.
+S: Alisher is tall, broad-shouldered, with dark hair and kind eyes.
+S: Although he looks strict, he likes to joke and laugh.
+S: His wife, on the contrary, is calm and shy.
+S: She likes reading books and rarely goes out.
+S: Their children are clever and polite, and they respect older people.
+S: We are very lucky to have such neighbours.
+Q: Qo'shnimning ismi nima? | Alisher | Aziz | Akmal | Anvar
+Q: U qanday odam? | Mehribon va xushmuomala | Qattiqqo'l | Xudbin | Dangasa
+Q: U qachon yordam beradi? | Birovning muammosi bo'lganda | Hech qachon | Faqat do'stlarga | Pul bersa
+Q: Alisher qanday ko'rinishga ega? | Baland bo'yli, yelkasi keng, qora sochli | Past bo'yli | Oqarib ketgan | Semiz
+Q: Qattiq ko'rinishiga qaramay u nimani yoqtiradi? | Hazil qilish va kulish | Jim o'tirish | Ishlash | Gaplashmaslik
+Q: Uning rafiqasi qanday? | Xotirjam va uyatchan | Shovqinli | G'azabli | Jasur
+Q: U nimani yoqtiradi? | Kitob o'qishni | Raqsga tushishni | Sayr qilishni | Pishirishni
+Q: Bolalari haqida nima deyiladi? | Aqlli va xushmuomala, kattalarni hurmat qiladi | Shovqinchi | Yomon | Dangasa
+=== 343
+T: Our pets | Uy hayvonlarimiz
+S: A cat called Murka and a dog called Rex live in our house.
+S: The cat sleeps all day on the sofa and does not like noise.
+S: The dog, on the contrary, is very active and walks every morning with my brother.
+S: The children love feeding the animals and playing with them in the yard.
+S: Once Murka brought a little kitten into the house.
+S: We did not know where it came from, but we decided to keep it.
+S: Now the kitten has grown and has become the favourite of the whole family.
+S: Animals teach children to care about others.
+Q: Uyimizda qaysi hayvonlar yashaydi? | Mushuk va it | Qush va baliq | Quyon | Ot
+Q: Murka kun bo'yi nima qiladi? | Divanda uxlaydi | O'ynaydi | Ovlaydi | Yuradi
+Q: Rex qanday it? | Juda faol, har tong sayr qiladi | Dangasa | Jahldor | Qo'rqoq
+Q: Rex bilan kim sayr qiladi? | Akam | Dadam | Singlim | Men
+Q: Bolalar nimani yaxshi ko'radi? | Hayvonlarni boqish va o'ynash | Rasm chizish | Sayr | Kitob
+Q: Murka bir kuni nima qildi? | Uyga kichkina mushukcha olib keldi | Yo'qoldi | Kasal bo'ldi | Qochib ketdi
+Q: Biz nima qaror qildik? | Uni olib qolishga | Berib yuborishga | Tashlashga | Sotishga
+Q: Hayvonlar bolalarga nimani o'rgatadi? | Boshqalarga g'amxo'rlik qilishni | Qo'rqishni | Yugurishni | Gaplashishni
+=== 350
+T: Repairing the flat | Kvartirani ta'mirlash
+S: We decided to redecorate our flat.
+S: First we took out the furniture and took down the old wallpaper.
+S: Then the workers made the walls smooth and painted the ceiling.
+S: In the bathroom we put in new tiles, and in the kitchen we changed the sink.
+S: The hardest thing was to choose the colour of the walls and the right furniture.
+S: My wife wanted light shades, and I suggested something darker.
+S: The repair took almost two months, and we were tired of the dust and noise.
+S: But now the flat has become spacious, bright and cosy.
+Q: Biz nimani qilishga qaror qildik? | Kvartirani ta'mirlash | Ko'chish | Sotish | Sotib olish
+Q: Avval nima qildik? | Mebelni chiqarib, eski oboylarni oldik | Devor bo'yadik | Pol yotqizdik | Eshik o'rnatdik
+Q: Ishchilar nima qildi? | Devorlarni tekislab, shiftni bo'yadi | Pol yotqizdi | Mebel keltirdi | Deraza o'rnatdi
+Q: Hammomda nima qildik? | Yangi kafel yotqizdik | Vanna almashtirdik | Devor bo'yadik | Oyna osdik
+Q: Oshxonada nimani almashtirdik? | Rakovinani | Plitani | Stolni | Eshikni
+Q: Eng qiyini nima edi? | Devor rangi va mos mebelni tanlash | Ishchi topish | Pul topish | Vaqt topish
+Q: Xotinim qanday ranglarni xohladi? | Och ranglarni | To'q ranglarni | Qora | Qizil
+Q: Ta'mir qancha davom etdi? | Deyarli ikki oy | Bir hafta | Bir yil | Uch kun
+=== 294
+T: Have you ever...? | Hech... qilganmisiz?
+S: Have you ever been to the mountains? I have never been there.
+S: My friend has just come back from a trip to the north.
+S: He has already seen the lake and has taken many photos.
+S: I have not read his story yet, but he promised to send it.
+S: Has he ever been abroad? Yes, he has visited three countries.
+S: I have never flown in a plane, but I would like to try.
+S: We have just decided to go to the sea next summer.
+S: I have already looked for a hotel, but I have not booked it yet.
+Q: Men tog'larga bordimmi? | Yo'q, hech qachon | Ha, ko'p | Ha, bir marta | Bilmayman
+Q: Do'stim hozirgina nimadan qaytdi? | Shimolga safardan | Dengizdan | Ishdan | Maktabdan
+Q: U nimani ko'rib bo'ldi? | Ko'lni va ko'p suratga oldi | Tog'ni | Dengizni | Shaharni
+Q: Men nimani hali o'qimaganman? | Uning hikoyasini | Kitobni | Xatni | Gazetani
+Q: U chet elda bo'lganmi? | Ha, uch mamlakatda | Yo'q | Bitta | Ikkita
+Q: Men nimani hech qachon qilmaganman? | Samolyotda uchmaganman | Sayohat qilmaganman | Suzmaganman | O'qimaganman
+Q: Biz nimaga qaror qildik? | Kelasi yoz dengizga borishga | Tog'ga | Chet elga | Qishloqqa
+Q: Men nimani qilib bo'ldim? | Mehmonxona qidirdim, lekin hali band qilmadim | Band qildim | Hech narsa | Sotib oldim
+=== 357
+T: The best and the biggest | Eng yaxshi va eng katta
+S: Our city has the biggest market in the country.
+S: It is also the oldest and the most colourful place to shop.
+S: The cheapest fruit is sold at the end of the street.
+S: The most expensive goods are in the main hall.
+S: My friend says the best tea in town is in a small cafe near the gate.
+S: I think the most beautiful building here is the old library.
+S: The tallest tower is in the new part of the city.
+S: In my opinion, the happiest people are those who love their work.
+Q: Mamlakatdagi eng katta nima? | Bozor | Kutubxona | Minora | Kafe
+Q: Bozor yana qanday? | Eng qadimiy va eng rang-barang | Eng yangi | Eng kichik | Eng tinch
+Q: Eng arzon meva qayerda? | Ko'chaning oxirida | Asosiy zalda | Darvoza yonida | Markazda
+Q: Eng qimmat tovarlar qayerda? | Asosiy zalda | Ko'cha oxirida | Kichik kafeda | Yangi qismda
+Q: Do'stim eng yaxshi choy haqida nima deydi? | Darvoza yonidagi kichik kafeda | Bozorda | Uyda | Restoranda
+Q: Menimcha eng chiroyli bino qaysi? | Eski kutubxona | Minora | Bozor | Kafe
+Q: Eng baland minora qayerda? | Shaharning yangi qismida | Markazda | Eski qismida | Bozorda
+Q: Menimcha, kimlar eng baxtli? | Ishini yaxshi ko'radiganlar | Boylar | Yoshlar | Mashhurlar
