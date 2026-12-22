@@ -14,13 +14,13 @@ cd /home/claude/trener && [ "$(git branch --show-current)" = "ertak" ]
 git add reading.json tools/reading && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "$MSG
 
 $TRL" || true
-git -c push.negotiate=true push -q origin ertak 2>&1 | tail -1
+git push -q origin ertak 2>&1 | tail -1
 if [ -f /home/claude/reading_src/out/reading_en.json ]; then
   cd /home/claude/trening_ingilish && [ "$(git branch --show-current)" = "audio-tez" ]
   cp /home/claude/reading_src/out/reading_en.json reading.json
   git add reading.json && git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "$MSG
 
 $TRL" || true
-  git -c push.negotiate=true push -q origin audio-tez 2>&1 | tail -1
+  git push -q origin audio-tez 2>&1 | tail -1
 fi
 echo OK
