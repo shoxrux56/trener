@@ -10,3 +10,4 @@ Qoida: o'tilgan so'z >= 85%, W: bilan lug'atda yo'q so'zlar, 8 savol (to'g'ri ja
 - ru B2: 26/26
 - ru C1: 24/45 (441..602)
 - ru C1: 45/45 (RU TUGADI: 107)
+- en A1: 6/6, en A2: 13/13

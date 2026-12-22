@@ -1,0 +1,2 @@
+tom=Tom; anna=Anna; paris=Parij
+cooler=salqinroq; wet=ho'l; grey=kulrang; coats=paltolar; boxes=qutilar; colours=ranglar; girls=qizlar; boys=o'g'il bolalar; kilometres=kilometr; kilos=kilo; bicycle=velosiped; ground=yer; cannot=qila olmaydi; buys=sotib oladi; reads=o'qiydi; tennis=tennis
