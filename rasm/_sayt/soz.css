@@ -198,5 +198,12 @@ html.sz-on,html.sz-on body{overflow:hidden}
 @keyframes szHint{0%,100%{transform:translateY(0)}20%{transform:translateY(34px) scale(.94)}40%{transform:translateY(0)}60%{transform:translateY(-34px) scale(.94)}80%{transform:translateY(0)}}
 
 /* rasmlar o'z asl o'lchamida (kattalashtirilmaydi) */
-#sz .sz-pic,#sz .sz-bigpic,#sz .sz-tf .cd,#sz .sz-pc,#sz .sz-fi{display:flex;align-items:center;justify-content:center}
+#sz .sz-pic,#sz .sz-bigpic,#sz .sz-tf .cd,#sz .sz-pc,#sz .sz-fi{display:flex;flex-direction:column;align-items:center;justify-content:center}
 #sz .sz-pic img,#sz .sz-bigpic img,#sz .sz-tf .cd img,#sz .sz-pc img,#sz .sz-fi img,#sz .sz-mc .fr img,#sz .sz-bm .sz-pic img{width:auto;height:auto;max-width:100%;max-height:100%}
+
+/* rasmlar suzib turadi */
+@keyframes szBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+#sz .sz-pic img,#sz .sz-bigpic img,#sz .sz-tf .cd img,#sz .sz-pc img,.dr-pic img{animation:szBob 2.8s ease-in-out infinite}
+#sz .sz-pic:nth-child(2) img,#sz .sz-pc:nth-child(2) img{animation-delay:-.7s}
+#sz .sz-pic:nth-child(3) img,#sz .sz-pc:nth-child(3) img{animation-delay:-1.4s}
+#sz .sz-pic:nth-child(4) img,#sz .sz-pc:nth-child(4) img{animation-delay:-2.1s}
