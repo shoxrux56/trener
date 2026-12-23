@@ -81,9 +81,8 @@
   function start(n) {
     var ws = sessWords(n); if (!ws.length) return;
     SZ.rev = false; SZ.idx = n; SZ.pool = ws; SZ.cur = ws;
-    var A = ws.slice(0, 5), B = ws.slice(5), q = [], k1 = ["pp", "lp", "pw", "tf", "pp"], k2 = ["lp", "pw", "pp", "tf", "pw"];
-    A.forEach(function (w) { q.push({ t: "in", w: w }); }); ex(shuf(A), k1).forEach(function (x) { q.push(x); });
-    B.forEach(function (w) { q.push({ t: "in", w: w }); }); ex(shuf(B), k2).forEach(function (x) { q.push(x); });
+    var q = [{ t: "ov", w: ws[0] }], k1 = ["pp", "lp", "pw", "tf", "pp"], k2 = ["lp", "pw", "pp", "tf", "pw"];
+    ex(shuf(ws), k1).forEach(function (x) { q.push(x); }); ex(shuf(ws), k2).forEach(function (x) { q.push(x); });
     review(ws).forEach(function (x) { q.push(x); });
     go(q, ws);
   }
@@ -95,7 +94,7 @@
   function startTimer() { stopTimer(); SZ.tm = setInterval(function () { if (SZ.pause || SZ.fin) return; SZ.tl = Math.max(0, TIME - Math.floor((Date.now() - SZ.t0 - (SZ.paused || 0)) / 1000)); tick(); }, 500); SZ.paused = 0; }
   function stopTimer() { clearInterval(SZ.tm); SZ.tm = 0; }
   function tick() { var t = $("sztm"), r = $("szrg"); if (t) t.textContent = ("0" + Math.floor(SZ.tl / 60)).slice(-2) + ":" + ("0" + (SZ.tl % 60)).slice(-2); if (r) r.style.strokeDashoffset = String(94.2 * (1 - SZ.tl / TIME)); }
-  var COL = { in: "teal", pp: "teal", pw: "teal", lp: "orange", tf: "blue", mt: "green", sp: "pink" };
+  var COL = { ov: "teal", in: "teal", pp: "teal", pw: "teal", lp: "orange", tf: "blue", mt: "green", sp: "pink" };
   function show() {
     if (SZ.i >= SZ.q.length) return end();
     var s = SZ.q[SZ.i]; SZ.lock = false; SZ.cur1 = s;
@@ -103,7 +102,7 @@
     frame('<div class="sz-top"><button class="sz-pz" id="szpz" aria-label="Pauza"><i></i><i></i></button><div class="sz-tm"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" id="szrg"/></svg><b id="sztm"></b></div></div>' +
       '<div class="sz-combo" id="szcb"></div><div class="sz-body" id="szbd"></div><div class="sz-bot"><span class="up">' + esc(lab) + '</span><b>' + (SZ.i + 1) + '/' + SZ.q.length + '</b><div class="bar"><i style="width:' + pct + '%"></i></div></div><div class="sz-fb" id="szfb"></div>', "c-" + COL[s.t]);
     tick(); $("szpz").onclick = pause; comboShow(false);
-    ({ in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
+    ({ ov: exOv, in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
   }
   function comboShow(pop) { var c = $("szcb"); if (!c) return; c.textContent = SZ.combo >= 3 ? "🔥 " + SZ.combo : ""; c.classList.toggle("pop", !!pop && SZ.combo >= 3); }
   function pause() {
@@ -143,6 +142,14 @@
   function opts4(w) { return shuf([w].concat(others(w, 3))); }
 
   /* ---- mashq turlari ---- */
+  function exOv(s) {
+    var ws = SZ.cur;
+    $("szbd").innerHTML = '<div class="sz-ov"><div class="sz-ovh">Bugungi ' + ws.length + ' ta yangi so\'z</div><div class="sz-ovg">' + ws.map(function (w, i) { return '<button class="sz-ovc" data-i="' + i + '">' + img(w) + '<b>' + esc(tw(w)) + '</b><small>' + esc(w.uz) + '</small></button>'; }).join("") + '</div><div class="sz-two"><button class="kn" id="szall">🔊 Hammasini eshitish</button><button class="ln2" id="szgo2">Boshlash ▶</button></div></div>';
+    var run = 0;
+    [].forEach.call(document.querySelectorAll(".sz-ovc"), function (b) { b.onclick = function () { run++; say(ws[+b.dataset.i]); b.classList.add("tap"); setTimeout(function () { b.classList.remove("tap"); }, 400); }; });
+    $("szall").onclick = function () { var my = ++run, i = 0; (function nx() { if (my !== run || i >= ws.length || !$("szall")) return; var b = document.querySelectorAll(".sz-ovc")[i]; if (b) b.classList.add("tap"); var p = say(ws[i]); setTimeout(function () { if (b) b.classList.remove("tap"); i++; nx(); }, 1700); })(); };
+    $("szgo2").onclick = function () { if (SZ.lock) return; SZ.lock = true; run++; next(); };
+  }
   function exIn(s) {
     var w = s.w; $("szbd").innerHTML = '<div class="sz-in"><div class="sz-new">YANGI SO\'Z</div><div class="mid"><button class="pic" id="szpic">' + img(w) + '</button><div class="w">' + esc(tw(w)) + '</div><div class="u">' + esc(w.uz) + '</div><button class="sz-sp2" id="szsp2" aria-label="Eshitish">🔊 Eshitish</button></div>' +
       '<div class="sz-two"><button class="kn" id="szh">✓ Bilaman</button><button class="ln2" id="szl">📖 O\'rganaman</button></div></div>';
