@@ -196,3 +196,7 @@ html.sz-on,html.sz-on body{overflow:hidden}
 
 .dr-card.hint{animation:szHint 2.6s ease-in-out .5s 2}
 @keyframes szHint{0%,100%{transform:translateY(0)}20%{transform:translateY(34px) scale(.94)}40%{transform:translateY(0)}60%{transform:translateY(-34px) scale(.94)}80%{transform:translateY(0)}}
+
+/* rasmlar o'z asl o'lchamida (kattalashtirilmaydi) */
+#sz .sz-pic,#sz .sz-bigpic,#sz .sz-tf .cd,#sz .sz-pc,#sz .sz-fi{display:flex;align-items:center;justify-content:center}
+#sz .sz-pic img,#sz .sz-bigpic img,#sz .sz-tf .cd img,#sz .sz-pc img,#sz .sz-fi img,#sz .sz-mc .fr img,#sz .sz-bm .sz-pic img{width:auto;height:auto;max-width:100%;max-height:100%}
