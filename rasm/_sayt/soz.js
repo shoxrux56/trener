@@ -101,7 +101,7 @@
     var s = SZ.q[SZ.i]; SZ.lock = false; SZ.cur1 = s;
     var pct = Math.round(100 * SZ.i / SZ.q.length), lab = SZ.rev ? "Takrorlash" : (SZ.idx + 1) + "-dars";
     frame('<div class="sz-top"><button class="sz-pz" id="szpz" aria-label="Pauza"><i></i><i></i></button><div class="sz-tm"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" id="szrg"/></svg><b id="sztm"></b></div></div>' +
-      '<div class="sz-combo" id="szcb"></div><div class="sz-body" id="szbd"></div><div class="sz-bot"><span class="up">⌃ ' + esc(lab) + '</span><b>' + (SZ.i + 1) + '/' + SZ.q.length + '</b><div class="bar"><i style="width:' + pct + '%"></i></div></div><div class="sz-fb" id="szfb"></div>', "c-" + COL[s.t]);
+      '<div class="sz-combo" id="szcb"></div><div class="sz-body" id="szbd"></div><div class="sz-bot"><span class="up">' + esc(lab) + '</span><b>' + (SZ.i + 1) + '/' + SZ.q.length + '</b><div class="bar"><i style="width:' + pct + '%"></i></div></div><div class="sz-fb" id="szfb"></div>', "c-" + COL[s.t]);
     tick(); $("szpz").onclick = pause; comboShow(false);
     ({ in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
   }
@@ -144,11 +144,10 @@
 
   /* ---- mashq turlari ---- */
   function exIn(s) {
-    var w = s.w; $("szbd").innerHTML = '<div class="sz-in"><div class="side"><button class="sz-rd" id="szh" aria-label="Bilaman"><svg viewBox="0 0 24 24"><path d="M3 12s3.6 5 9 5 9-5 9-5M5 15l-2 3M10 17l-.8 3M14 17l.8 3M19 15l2 3"/></svg></button><span>YASHIRISH · bilaman</span><i class="ln"></i></div>' +
-      '<div class="mid"><button class="pic" id="szpic">' + img(w) + '</button><div class="w">' + esc(tw(w)) + '</div><div class="u">' + esc(w.uz) + '</div></div>' +
-      '<div class="side"><i class="ln"></i><button class="sz-rd big" id="szl" aria-label="O\'rganish"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.2c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5v.5M15 9.5v.5"/></svg></button><span>O\'RGANISH</span></div></div>';
+    var w = s.w; $("szbd").innerHTML = '<div class="sz-in"><div class="sz-new">YANGI SO\'Z</div><div class="mid"><button class="pic" id="szpic">' + img(w) + '</button><div class="w">' + esc(tw(w)) + '</div><div class="u">' + esc(w.uz) + '</div><button class="sz-sp2" id="szsp2" aria-label="Eshitish">🔊 Eshitish</button></div>' +
+      '<div class="sz-two"><button class="kn" id="szh">✓ Bilaman</button><button class="ln2" id="szl">📖 O\'rganaman</button></div></div>';
     var go1 = function (known) { if (SZ.lock) return; SZ.lock = true; var r = (SZ.st.w || (SZ.st.w = {})); if (known) { r[w.id] = [3, Date.now() + 7 * 864e5]; SZ.known[w.id] = 1; SZ.q = SZ.q.filter(function (x, i) { return i <= SZ.i || x.w !== w || x.t === "in"; }); } else if (!r[w.id]) r[w.id] = [0, Date.now() + 864e5]; save(); next(); };
-    $("szh").onclick = function () { go1(true); }; $("szl").onclick = function () { go1(false); }; $("szpic").onclick = function () { say(w); };
+    $("szh").onclick = function () { go1(true); }; $("szl").onclick = function () { go1(false); }; $("szpic").onclick = function () { say(w); }; $("szsp2").onclick = function () { say(w); };
     var y0 = null; var b = $("szbd"); b.ontouchstart = function (e) { y0 = e.touches[0].clientY; }; b.ontouchend = function (e) { if (y0 == null) return; var dy = e.changedTouches[0].clientY - y0; y0 = null; if (dy < -70) go1(true); else if (dy > 70) go1(false); };
     say(w);
   }
