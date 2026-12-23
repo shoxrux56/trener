@@ -159,3 +159,20 @@ html.sz-on,html.sz-on body{overflow:hidden}
 .sz-mc .fr{background:#fff;color:#2b2140;transform:rotateY(180deg);padding:6px;text-align:center;font-size:17px;line-height:1.1}.sz-mc .fr img{width:78%;height:78%;object-fit:contain}
 .sz-mc.open .bk,.sz-mc.good .bk{transform:rotateY(180deg)}.sz-mc.open .fr,.sz-mc.good .fr{transform:none}
 .sz-mc.good .fr{background:#dcfce7;box-shadow:0 0 0 3px #22c55e}
+
+/* rasmli tanlash (namuna): 4 rasm + o'zbekcha nomi, o'rtada so'z */
+.sz-pcw{position:relative;flex:1;width:100%;min-height:0;display:flex}
+.sz-pcg{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px 10px;align-items:center;justify-items:center;padding:6px 0 4px}
+.sz-pc{border:0;background:none;color:#fff;display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px;border-radius:20px;width:100%;max-width:190px;font-family:inherit}
+.sz-pc img{width:min(32vw,130px);height:min(32vw,130px);max-height:17vh;object-fit:contain;filter:drop-shadow(0 4px 5px rgba(0,0,0,.22))}
+.sz-pc small{font-weight:800;font-size:15px;opacity:.95}.sz-pc:active{transform:scale(.95)}
+.sz-pc.good{background:rgba(220,252,231,.95);color:#14532d;box-shadow:0 0 0 4px rgba(34,197,94,.55)}.sz-pc.bad{background:rgba(253,231,195,.95);color:#78350f;animation:szShake .38s}
+.sz-pcm{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:36px;font-weight:900;pointer-events:auto;text-shadow:0 2px 8px rgba(0,0,0,.2)}
+/* aylanali juftlash (namuna): juftlangan aylanalar yo'qoladi */
+.sz-mt.sz-bm{max-width:none;height:100%;align-content:center}
+.sz-bm .col{justify-content:space-around;align-items:center;gap:6px;min-height:min(58vh,520px)}
+.sz-bm .sz-op,.sz-bm .sz-pic{width:min(27vw,104px);height:min(27vw,104px);border-radius:50%;background:transparent;border:3px solid #fff;padding:8px;aspect-ratio:auto;font-size:17px;font-weight:900;color:#fff;box-shadow:none;transition:transform .25s,opacity .3s,background .15s}
+.sz-bm .sz-pic img{width:100%;height:100%}
+.sz-mt.sz-bm button.sel{background:rgba(255,255,255,.9);color:#2b2140!important;transform:scale(1.06)}
+.sz-mt.sz-bm button.good{opacity:0;transform:scale(.2);pointer-events:none;border-color:transparent}
+.sz-mt.sz-bm button.bad{border-color:#fcd34d;animation:szShake .38s}

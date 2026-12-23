@@ -74,14 +74,14 @@
     q.push({ t: "mt", ws: m1 });
     ex(shuf(ws).slice(0, 3), ["sp"]).forEach(function (x) { q.push(x); });
     ex(shuf(ws).slice(0, 3), ["lp", "pw", "lp"]).forEach(function (x) { q.push(x); });
-    if (m2.length >= 3) q.push({ t: "mt", ws: m2 });
+    if (m2.length >= 3) q.push({ t: "bm", ws: m2 });
     ex(shuf(ws).slice(0, 2), ["tf"]).forEach(function (x) { q.push(x); });
     return q;
   }
   function start(n) {
     var ws = sessWords(n); if (!ws.length) return;
     SZ.rev = false; SZ.idx = n; SZ.pool = ws; SZ.cur = ws;
-    var q = [], K = [["pp", "fl", "pw"], ["lp", "pw", "tf"], ["fl", "pp", "sp"], ["lp", "tf", "fl"]];
+    var q = [], K = [["pc", "fl", "pw"], ["lp", "pw", "tf"], ["fl", "pc", "sp"], ["lp", "tf", "pc"]];
     ws.forEach(function (w, i) {          // har so'z: kartochka → "O'rganaman" bosilsa 3 ta qisqa mashq → keyingi so'z
       q.push({ t: "in", w: w });
       K[i % 4].forEach(function (t) { if (t === "sp" && !spellable(w)) t = "pw"; q.push({ t: t, w: w }); });
@@ -98,7 +98,7 @@
   function startTimer() { stopTimer(); SZ.tm = setInterval(function () { if (SZ.pause || SZ.fin) return; SZ.tl = Math.max(0, TIME - Math.floor((Date.now() - SZ.t0 - (SZ.paused || 0)) / 1000)); tick(); }, 500); SZ.paused = 0; }
   function stopTimer() { clearInterval(SZ.tm); SZ.tm = 0; }
   function tick() { var t = $("sztm"), r = $("szrg"); if (t) t.textContent = ("0" + Math.floor(SZ.tl / 60)).slice(-2) + ":" + ("0" + (SZ.tl % 60)).slice(-2); if (r) r.style.strokeDashoffset = String(94.2 * (1 - SZ.tl / TIME)); }
-  var COL = { fl: "pink", mm: "blue", ov: "teal", in: "teal", pp: "teal", pw: "teal", lp: "orange", tf: "blue", mt: "green", sp: "pink" };
+  var COL = { pc: "teal", bm: "green", fl: "pink", mm: "blue", ov: "teal", in: "teal", pp: "teal", pw: "teal", lp: "orange", tf: "blue", mt: "green", sp: "pink" };
   function show() {
     if (SZ.i >= SZ.q.length) return end();
     var s = SZ.q[SZ.i]; SZ.lock = false; SZ.cur1 = s;
@@ -106,7 +106,7 @@
     frame('<div class="sz-top"><button class="sz-pz" id="szpz" aria-label="Pauza"><i></i><i></i></button><div class="sz-tm"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" id="szrg"/></svg><b id="sztm"></b></div></div>' +
       '<div class="sz-combo" id="szcb"></div><div class="sz-body" id="szbd"></div><div class="sz-bot"><span class="up">' + esc(lab) + '</span><b>' + (SZ.i + 1) + '/' + SZ.q.length + '</b><div class="bar"><i style="width:' + pct + '%"></i></div></div><div class="sz-fb" id="szfb"></div>', "c-" + COL[s.t]);
     tick(); $("szpz").onclick = pause; comboShow(false);
-    ({ fl: exFL, mm: exMM, ov: exOv, in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
+    ({ pc: exPC, bm: exBM, fl: exFL, mm: exMM, ov: exOv, in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
   }
   function comboShow(pop) { var c = $("szcb"); if (!c) return; c.textContent = SZ.combo >= 3 ? "🔥 " + SZ.combo : ""; c.classList.toggle("pop", !!pop && SZ.combo >= 3); }
   function pause() {
@@ -212,6 +212,41 @@
     c.onclick = function (e) { var b = e.target.closest && e.target.closest(".sz-fi"); if (b) end(b.dataset.ok === "1", b); };
     var g0 = c.querySelector('.sz-fi[data-ok="1"]'); if (g0) g0.addEventListener("animationend", function () { end(false, null); });
     setTimeout(function () { say(w); }, 250);
+  }
+  function exBM(s) {
+    var ws = s.ws, L = shuf(ws), R = shuf(ws), sel = null, left = ws.length, bad = {}, errs = 0;
+    var off = function () { return Math.round(Math.random() * 26 - 13); };
+    $("szbd").innerHTML = '<div class="sz-mt sz-bm"><div class="col">' + L.map(function (w) { return '<button class="sz-op" style="margin-left:' + off() + 'px" data-id="' + w.id + '" data-s="w">' + esc(tw(w)) + '</button>'; }).join("") + '</div><div class="col">' + R.map(function (w) { return '<button class="sz-pic sm" style="margin-left:' + off() + 'px" data-id="' + w.id + '" data-s="p">' + img(w) + '</button>'; }).join("") + '</div></div>';
+    var c = $("szbd"); c.onclick = function (e) {
+      var b = e.target.closest && e.target.closest("button"); if (!b || b.classList.contains("good") || SZ.lock) return;
+      if (b.dataset.s === "w") say(SZ.by[b.dataset.id]);
+      if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove("sel"); sel = b; b.classList.add("sel"); return; }
+      var ok = sel.dataset.id === b.dataset.id, a = sel; sel.classList.remove("sel"); sel = null;
+      if (ok) { a.classList.add("good"); b.classList.add("good"); if (--left === 0) fin(); }
+      else { errs++; bad[a.dataset.id] = bad[b.dataset.id] = 1; vib(40); [a, b].forEach(function (x) { x.classList.add("bad"); setTimeout(function () { x.classList.remove("bad"); }, 450); }); }
+    };
+    function fin() {
+      SZ.lock = true; var all = errs <= 1; SZ.tot++; if (all) { SZ.ok++; SZ.combo++; SZ.mx = Math.max(SZ.mx, SZ.combo); } else SZ.combo = 0;
+      ws.forEach(function (w) { mark(w, !bad[w.id]); }); save(); comboShow(all);
+      var f = $("szfb"); f.className = "sz-fb show " + (all ? "good" : "bad"); f.innerHTML = '<b>' + (all ? pick(OKS) : pick(BADS)) + '</b><span>' + ws.map(function (w) { return esc(tw(w)) + " — " + esc(w.uz); }).join(" · ") + '</span>';
+      setTimeout(function () { if (!SZ.fin) next(); }, all ? 1100 : 1800);
+    }
+  }
+  function exFL(s) {          // 🎈 tushayotgan rasmlar: eshitib to'g'risini ushlang
+    var w = s.w, o = opts4(w), ci = Math.floor(Math.random() * 4);
+    $("szbd").innerHTML = '<div class="sz-q"><div class="sz-cap">Eshiting va to\'g\'ri rasmni ushlang!</div>' + spBtn() + '</div><div class="sz-fall" id="szfa">' + o.map(function (x, i) { return '<button class="sz-fi" data-ok="' + (x.id === w.id ? 1 : 0) + '" style="left:' + (2 + i * 24.5) + '%;animation-delay:' + ((i + (x.id === w.id ? 0 : 1)) * 0.7).toFixed(1) + 's">' + img(x) + '</button>'; }).join("") + '</div>';
+    bindSp(w); var c = $("szfa"), end = function (ok, b) {
+      if (SZ.lock) return; if (b) b.classList.add(ok ? "good" : "bad"); [].forEach.call(c.querySelectorAll(".sz-fi"), function (x) { x.style.animationPlayState = "paused"; x.disabled = true; });
+      var g = c.querySelector('.sz-fi[data-ok="1"]'); if (!ok && g) g.classList.add("good"); done(ok, w, ok ? "" : b ? "" : "Qochirib yubordingiz");
+    };
+    c.onclick = function (e) { var b = e.target.closest && e.target.closest(".sz-fi"); if (b) end(b.dataset.ok === "1", b); };
+    var g0 = c.querySelector('.sz-fi[data-ok="1"]'); if (g0) g0.addEventListener("animationend", function () { end(false, null); });
+    setTimeout(function () { say(w); }, 250);
+  }
+  function exPC(s) {          // 4 ta rasm (tagida o'zbekcha nomi), o'rtada so'z: mosini tanlang
+    var w = s.w, o = opts4(w);
+    $("szbd").innerHTML = '<div class="sz-pcw"><div class="sz-pcg">' + o.map(function (x) { return '<button class="sz-pc" data-ok="' + (x.id === w.id ? 1 : 0) + '">' + img(x) + '<small>' + esc(x.uz) + '</small></button>'; }).join("") + '</div><div class="sz-pcm" id="szpcm">' + esc(tw(w)) + '</div></div>';
+    $("szpcm").onclick = function () { say(w); }; choose(".sz-pc", w, function (b) { return b.dataset.ok === "1"; }); say(w);
   }
   function exMM(s) {          // 🃏 xotira: rasm va so'z juftini toping
     var ws = s.ws, cards = shuf(ws.map(function (w) { return { id: w.id, k: "p" }; }).concat(ws.map(function (w) { return { id: w.id, k: "w" }; }))), open = [], left = ws.length, errs = 0, bad = {}, busy = false;
