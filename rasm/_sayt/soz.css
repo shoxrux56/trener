@@ -207,3 +207,7 @@ html.sz-on,html.sz-on body{overflow:hidden}
 #sz .sz-pic:nth-child(2) img,#sz .sz-pc:nth-child(2) img{animation-delay:-.7s}
 #sz .sz-pic:nth-child(3) img,#sz .sz-pc:nth-child(3) img{animation-delay:-1.4s}
 #sz .sz-pic:nth-child(4) img,#sz .sz-pc:nth-child(4) img{animation-delay:-2.1s}
+
+/* rasm o'lchami: asl 128px dan kattalashmasin (xira bo'lmasin) */
+#sz .sz-pic img,#sz .sz-pc img,#sz .sz-fi img,#sz .sz-mc .fr img,#sz .sz-bm .sz-pic img{max-width:min(100%,92px);max-height:min(100%,92px)}
+#sz .sz-bigpic img,#sz .sz-tf .cd img,.dr-pic img{max-width:min(100%,108px);max-height:min(100%,108px)}
