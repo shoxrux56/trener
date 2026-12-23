@@ -132,3 +132,30 @@ html.sz-on,html.sz-on body{overflow:hidden}
 .sz-ovc b{font-size:15px;text-align:left;align-self:end}.sz-ovc small{text-align:left;align-self:start;font-size:12px}
 .sz-ovh{font-size:17px;margin:0 0 6px}
 .sz-ovc b{word-break:normal;overflow-wrap:anywhere;font-size:14px;hyphens:auto}.sz-ovc{grid-template-columns:40px minmax(0,1fr)}.sz-ovc img{width:40px;height:40px}
+
+/* kartochka: namuna dizayni (ko'z / kulgich, chiziq va nuqta, yozuv o'ng tomonda) */
+.sz-in .sz-new,.sz-sp2,.sz-in .sz-two{display:none}
+.sz-in .side{position:relative;width:100%;flex:0 0 auto}
+.sz-in .side span{position:absolute;right:4px;top:50%;margin-top:-14px;text-align:right;font-weight:900;font-size:13px;letter-spacing:.1em;line-height:1.1}
+.sz-in .side span small{display:block;font-weight:700;font-size:11px;letter-spacing:0;opacity:.8;text-transform:none}
+.sz-in .side:first-child span{top:29px;margin-top:-14px}.sz-in .side:last-child span{top:auto;bottom:21px;margin-top:0}
+.sz-in .ln{position:relative;height:clamp(24px,7vh,52px)}
+.sz-in .ln::after{content:"";position:absolute;left:50%;margin-left:-5px;width:10px;height:10px;border-radius:50%;background:#fff}
+.sz-in .ln.up::after{animation:szDotU 1.6s ease-in-out infinite}.sz-in .ln.dn::after{animation:szDotD 1.6s ease-in-out infinite}
+@keyframes szDotU{0%{top:75%;opacity:0}30%{opacity:1}100%{top:0;opacity:0}}@keyframes szDotD{0%{top:0;opacity:0}30%{opacity:1}100%{top:75%;opacity:0}}
+.sz-in .mid{min-height:0}.sz-in .w{font-size:38px}.sz-in .u{font-size:20px}
+.sz-in .sz-rd{width:clamp(44px,8vh,64px);height:clamp(44px,8vh,64px)}.sz-in .sz-rd.big{width:clamp(56px,11vh,84px);height:clamp(56px,11vh,84px)}
+/* 🎈 tushayotgan rasmlar */
+.sz-fall{position:relative;flex:1;min-height:220px;width:100%;overflow:hidden;border-radius:20px;background:rgba(255,255,255,.1)}
+.sz-fi{position:absolute;top:-80px;width:23%;aspect-ratio:1;border:2px solid rgba(255,255,255,.55);border-radius:20px;background:rgba(255,255,255,.28);padding:6px;animation:szFall 6.4s linear forwards}
+.sz-fi img{width:100%;height:100%;object-fit:contain}
+.sz-fi.good{background:#dcfce7;border-color:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.5)}.sz-fi.bad{background:#fde7c3;border-color:#f59e0b}
+@keyframes szFall{from{top:-80px}to{top:calc(100% - 4px)}}
+/* 🃏 xotira o'yini */
+.sz-mm{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;align-content:center;flex:1}
+.sz-mc{aspect-ratio:1;border:0;border-radius:18px;position:relative;background:none;padding:0;perspective:600px}
+.sz-mc .bk,.sz-mc .fr{position:absolute;inset:0;border-radius:18px;display:flex;align-items:center;justify-content:center;backface-visibility:hidden;transition:transform .35s}
+.sz-mc .bk{background:rgba(255,255,255,.3);border:2px solid rgba(255,255,255,.6);font-size:34px;font-weight:900;color:#fff}
+.sz-mc .fr{background:#fff;color:#2b2140;transform:rotateY(180deg);padding:6px;text-align:center;font-size:17px;line-height:1.1}.sz-mc .fr img{width:78%;height:78%;object-fit:contain}
+.sz-mc.open .bk,.sz-mc.good .bk{transform:rotateY(180deg)}.sz-mc.open .fr,.sz-mc.good .fr{transform:none}
+.sz-mc.good .fr{background:#dcfce7;box-shadow:0 0 0 3px #22c55e}
