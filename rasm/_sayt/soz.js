@@ -154,13 +154,34 @@
     $("szall").onclick = function () { var my = ++run, i = 0; (function nx() { if (my !== run || i >= ws.length || !$("szall")) return; var b = document.querySelectorAll(".sz-ovc")[i]; if (b) b.classList.add("tap"); var p = say(ws[i]); setTimeout(function () { if (b) b.classList.remove("tap"); i++; nx(); }, 1700); })(); };
     $("szgo2").onclick = function () { if (SZ.lock) return; SZ.lock = true; run++; next(); };
   }
-  function exIn(s) {
-    var w = s.w; $("szbd").innerHTML = '<div class="sz-in"><div class="side"><button class="sz-rd" id="szh" aria-label="Bilaman"><svg viewBox="0 0 24 24"><path d="M3 12s3.6 5 9 5 9-5 9-5M5 15l-2 3M10 17l-.8 3M14 17l.8 3M19 15l2 3"/></svg></button><span>YASHIRISH<small>bilaman</small></span><i class="ln up"></i></div>' +
-      '<div class="mid"><button class="pic" id="szpic">' + img(w) + '</button><div class="w">' + esc(tw(w)) + '</div><div class="u">' + esc(w.uz) + '</div></div>' +
-      '<div class="side"><i class="ln dn"></i><button class="sz-rd big" id="szl" aria-label="O\'rganish"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.2c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5v.5M15 9.5v.5"/></svg></button><span>O\'RGANISH<small>o\'rganaman</small></span></div></div>';
+  function exIn(s) {          // kartochkani barmoq bilan YASHIRISH (tepa) yoki O'RGANISH (past) tomonga sudrab olib boriladi
+    var w = s.w;
+    $("szbd").innerHTML = '<div class="dr"><div class="dr-row"><button class="dr-b" id="szh" aria-label="Yashirish"><svg viewBox="0 0 24 24"><path d="M3 12s3.6 5 9 5 9-5 9-5M5 15l-2 3M10 17l-.8 3M14 17l.8 3M19 15l2 3"/></svg></button><span class="dr-t">YASHIRISH</span></div><i class="dr-ln up"></i>' +
+      '<div class="dr-card" id="szcard"><div class="dr-pic">' + img(w) + '</div><div class="dr-w">' + esc(tw(w)) + '</div><div class="dr-u">' + esc(w.uz) + '</div></div>' +
+      '<i class="dr-ln dn"></i><div class="dr-row"><button class="dr-b big" id="szl" aria-label="O\'rganish"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.2c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5v.5M15 9.5v.5"/></svg></button><span class="dr-t">O\'RGANISH</span></div></div>';
     var go1 = function (known) { if (SZ.lock) return; SZ.lock = true; var r = (SZ.st.w || (SZ.st.w = {})); if (known) { r[w.id] = [3, Date.now() + 7 * 864e5]; SZ.known[w.id] = 1; SZ.q = SZ.q.filter(function (x, i) { return i <= SZ.i || x.w !== w || x.t === "in"; }); } else if (!r[w.id]) r[w.id] = [0, Date.now() + 864e5]; save(); next(); };
-    $("szh").onclick = function () { go1(true); }; $("szl").onclick = function () { go1(false); }; $("szpic").onclick = function () { say(w); };
-    var y0 = null; var b = $("szbd"); b.ontouchstart = function (e) { y0 = e.touches[0].clientY; }; b.ontouchend = function (e) { if (y0 == null) return; var dy = e.changedTouches[0].clientY - y0; y0 = null; if (dy < -70) go1(true); else if (dy > 70) go1(false); };
+    var card = $("szcard"), bh = $("szh"), bl = $("szl"), y0 = null, dy = 0, lim = [0, 0], thr = 0, moved = false;
+    var fly = function (known) {          // kartochka (rasmi bilan) tugma tomon uchib boradi
+      var tb = (known ? bh : bl).getBoundingClientRect(), cb = card.getBoundingClientRect();
+      card.style.transition = "transform .28s ease-in, opacity .28s"; card.style.transform = "translateY(" + ((tb.top + tb.height / 2) - (cb.top + cb.height / 2)) + "px) scale(.25)"; card.style.opacity = "0"; vib(15);
+      setTimeout(function () { go1(known); }, 260);
+    };
+    card.onpointerdown = function (e) {
+      if (SZ.lock) return; y0 = e.clientY; dy = 0; moved = false; card.style.transition = "none"; try { card.setPointerCapture(e.pointerId); } catch (x) {}
+      var cb = card.getBoundingClientRect(), hb = bh.getBoundingClientRect(), lb = bl.getBoundingClientRect();
+      lim = [(hb.top + hb.height / 2) - (cb.top + cb.height / 2), (lb.top + lb.height / 2) - (cb.top + cb.height / 2)]; thr = Math.min(70, Math.abs(lim[0]) * 0.5, lim[1] * 0.5);
+    };
+    card.onpointermove = function (e) {
+      if (y0 == null) return; dy = Math.max(lim[0], Math.min(lim[1], e.clientY - y0)); if (Math.abs(dy) > 6) moved = true;
+      card.style.transform = "translateY(" + dy + "px) scale(" + (1 - Math.min(0.35, Math.abs(dy) / 500)).toFixed(3) + ")";
+      bh.classList.toggle("hot", dy < -thr); bl.classList.toggle("hot", dy > thr);
+    };
+    card.onpointerup = card.onpointercancel = function () {
+      if (y0 == null) return; y0 = null; bh.classList.remove("hot"); bl.classList.remove("hot");
+      if (dy < -thr && moved) return fly(true); if (dy > thr && moved) return fly(false);
+      card.style.transition = "transform .25s cubic-bezier(.2,1.4,.4,1)"; card.style.transform = ""; if (!moved) say(w);
+    };
+    bh.onclick = function () { fly(true); }; bl.onclick = function () { fly(false); };
     say(w);
   }
   function exPP(s) {
