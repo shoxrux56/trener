@@ -157,7 +157,7 @@
   function exIn(s) {          // kartochkani barmoq bilan YASHIRISH (tepa) yoki O'RGANISH (past) tomonga sudrab olib boriladi
     var w = s.w;
     $("szbd").innerHTML = '<div class="dr"><div class="dr-row"><button class="dr-b" id="szh" aria-label="Yashirish"><svg viewBox="0 0 24 24"><path d="M3 12s3.6 5 9 5 9-5 9-5M5 15l-2 3M10 17l-.8 3M14 17l.8 3M19 15l2 3"/></svg></button><span class="dr-t">YASHIRISH</span></div><i class="dr-ln up"></i>' +
-      '<div class="dr-card" id="szcard"><div class="dr-pic">' + img(w) + '</div><div class="dr-w">' + esc(tw(w)) + '</div><div class="dr-u">' + esc(w.uz) + '</div></div>' +
+      '<div class="dr-card hint" id="szcard"><div class="dr-pic">' + img(w) + '</div><div class="dr-w">' + esc(tw(w)) + '</div><div class="dr-u">' + esc(w.uz) + '</div></div>' +
       '<i class="dr-ln dn"></i><div class="dr-row"><button class="dr-b big" id="szl" aria-label="O\'rganish"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.2c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5v.5M15 9.5v.5"/></svg></button><span class="dr-t">O\'RGANISH</span></div></div>';
     var go1 = function (known) { if (SZ.lock) return; SZ.lock = true; var r = (SZ.st.w || (SZ.st.w = {})); if (known) { r[w.id] = [3, Date.now() + 7 * 864e5]; SZ.known[w.id] = 1; SZ.q = SZ.q.filter(function (x, i) { return i <= SZ.i || x.w !== w || x.t === "in"; }); } else if (!r[w.id]) r[w.id] = [0, Date.now() + 864e5]; save(); next(); };
     var card = $("szcard"), bh = $("szh"), bl = $("szl"), y0 = null, dy = 0, lim = [0, 0], thr = 0, moved = false;
@@ -167,7 +167,7 @@
       setTimeout(function () { go1(known); }, 260);
     };
     card.onpointerdown = function (e) {
-      if (SZ.lock) return; y0 = e.clientY; dy = 0; moved = false; card.style.transition = "none"; try { card.setPointerCapture(e.pointerId); } catch (x) {}
+      if (SZ.lock) return; card.classList.remove("hint"); y0 = e.clientY; dy = 0; moved = false; card.style.transition = "none"; try { card.setPointerCapture(e.pointerId); } catch (x) {}
       var cb = card.getBoundingClientRect(), hb = bh.getBoundingClientRect(), lb = bl.getBoundingClientRect();
       lim = [(hb.top + hb.height / 2) - (cb.top + cb.height / 2), (lb.top + lb.height / 2) - (cb.top + cb.height / 2)]; thr = Math.min(70, Math.abs(lim[0]) * 0.5, lim[1] * 0.5);
     };
