@@ -1,7 +1,7 @@
 /* 🖼 So'z darsi: rasmli so'zlar, 5 xil rangli mashq, tezkor ketma-ket. index.html dan Soz.open({...}) bilan ochiladi. */
 (function () {
   var SZ = { C: null, W: [], by: {}, st: {}, ov: null, q: [], i: 0, ok: 0, tot: 0, combo: 0, mx: 0, t0: 0, tl: 300, tm: 0, au: {}, pl: null, again: {}, pool: [], idx: -1, rev: false, fin: false, pause: false, xp: 0, lock: false, sess: [] };
-  var PER = 10, TIME = 300, DAYS = [1, 1, 3, 7, 14, 30];
+  var PER = 5, TIME = 300, DAYS = [1, 1, 3, 7, 14, 30];
   var OKS = ["Ofarin!", "To'g'ri!", "Zo'r!", "Aynan shu!", "Barakalla!", "Juda yaxshi!"], BADS = ["Hechqisi yo'q!", "Deyarli!", "Eslab qol!", "Yana uchratamiz!"];
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -119,10 +119,11 @@
   function mark(w, ok) { var r = (SZ.st.w || (SZ.st.w = {}))[w.id] || [0, 0], box = ok ? Math.min(5, r[1] ? r[0] + 1 : 1) : 0; SZ.st.w[w.id] = [box, Date.now() + DAYS[box] * 864e5]; }
   function fb(ok, w, note) {
     var f = $("szfb"); if (!f) return;
+    var i0 = SZ.i, go1 = function () { if (SZ.i !== i0 || SZ.fin) return; next(); };
+    if (!ok) { setTimeout(go1, 1500); return; }          // xato: oyna chiqmaydi, to'g'ri javob yashil bo'lib turadi
     f.className = "sz-fb show " + (ok ? "good" : "bad");
     f.innerHTML = '<b>' + (ok ? pick(OKS) : pick(BADS)) + '</b><span>' + esc(tw(w)) + ' — ' + esc(w.uz) + '</span>' + (note ? '<em>' + note + '</em>' : "") + (ok ? "" : '<button class="sz-b" id="sznx">Davom ▶</button>');
-    var i0 = SZ.i, go1 = function () { if (SZ.i !== i0 || SZ.fin) return; next(); };
-    if (ok) setTimeout(go1, 1000); else { $("sznx").onclick = go1; f.onclick = go1; }
+    setTimeout(go1, 1000);
   }
   function done(ok, w, note) {
     if (SZ.lock) return; SZ.lock = true; SZ.tot++;
@@ -267,7 +268,19 @@
   function exPC(s) {          // 4 ta rasm (tagida o'zbekcha nomi), o'rtada so'z: mosini tanlang
     var w = s.w, o = opts4(w);
     $("szbd").innerHTML = '<div class="sz-pcw"><div class="sz-pcg">' + o.map(function (x) { return '<button class="sz-pc" data-ok="' + (x.id === w.id ? 1 : 0) + '">' + img(x) + '<small>' + esc(x.uz) + '</small></button>'; }).join("") + '</div><div class="sz-pcm" id="szpcm">' + esc(tw(w)) + '</div></div>';
-    $("szpcm").onclick = function () { say(w); }; choose(".sz-pc", w, function (b) { return b.dataset.ok === "1"; }); say(w);
+    choose(".sz-pc", w, function (b) { return b.dataset.ok === "1"; }); say(w);
+    var m = $("szpcm"), x0 = 0, y0 = 0, on = false, mv = false, hit = function (e) { var r = null; [].forEach.call(document.querySelectorAll("#szbd .sz-pc"), function (b) { var q = b.getBoundingClientRect(); if (e.clientX >= q.left && e.clientX <= q.right && e.clientY >= q.top && e.clientY <= q.bottom) r = b; }); return r; };
+    m.onpointerdown = function (e) { if (SZ.lock) return; on = true; mv = false; x0 = e.clientX; y0 = e.clientY; m.style.transition = "none"; try { m.setPointerCapture(e.pointerId); } catch (x) {} };
+    m.onpointermove = function (e) {
+      if (!on) return; var dx = e.clientX - x0, dy = e.clientY - y0; if (Math.abs(dx) + Math.abs(dy) > 8) mv = true;
+      m.style.transform = "translate(" + dx + "px," + dy + "px) scale(1.08)"; var h = hit(e);
+      [].forEach.call(document.querySelectorAll("#szbd .sz-pc"), function (b) { b.classList.toggle("hot", b === h); });
+    };
+    m.onpointerup = m.onpointercancel = function (e) {
+      if (!on) return; on = false; var h = mv ? hit(e) : null; [].forEach.call(document.querySelectorAll("#szbd .sz-pc"), function (b) { b.classList.remove("hot"); });
+      if (h && !SZ.lock) { m.style.opacity = "0"; h.click(); return; }
+      m.style.transition = "transform .25s cubic-bezier(.2,1.4,.4,1)"; m.style.transform = ""; if (!mv) say(w);
+    };
   }
   function exMM(s) {          // 🃏 xotira: rasm va so'z juftini toping
     var ws = s.ws, cards = shuf(ws.map(function (w) { return { id: w.id, k: "p" }; }).concat(ws.map(function (w) { return { id: w.id, k: "w" }; }))), open = [], left = ws.length, errs = 0, bad = {}, busy = false;
