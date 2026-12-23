@@ -81,8 +81,11 @@
   function start(n) {
     var ws = sessWords(n); if (!ws.length) return;
     SZ.rev = false; SZ.idx = n; SZ.pool = ws; SZ.cur = ws;
-    var q = [{ t: "ov", w: ws[0] }], k1 = ["pp", "lp", "pw", "tf", "pp"], k2 = ["lp", "pw", "pp", "tf", "pw"];
-    ex(shuf(ws), k1).forEach(function (x) { q.push(x); }); ex(shuf(ws), k2).forEach(function (x) { q.push(x); });
+    var q = [], K = [["pp", "lp", "pw"], ["lp", "pw", "tf"], ["pw", "pp", "sp"], ["lp", "tf", "pp"]];
+    ws.forEach(function (w, i) {          // har so'z: kartochka → "O'rganaman" bosilsa 3 ta qisqa mashq → keyingi so'z
+      q.push({ t: "in", w: w });
+      K[i % 4].forEach(function (t) { if (t === "sp" && !spellable(w)) t = "pw"; q.push({ t: t, w: w }); });
+    });
     review(ws).forEach(function (x) { q.push(x); });
     go(q, ws);
   }
