@@ -1,0 +1,239 @@
+/* 🖼 So'z darsi: rasmli so'zlar, 5 xil rangli mashq, tezkor ketma-ket. index.html dan Soz.open({...}) bilan ochiladi. */
+(function () {
+  var SZ = { C: null, W: [], by: {}, st: {}, ov: null, q: [], i: 0, ok: 0, tot: 0, combo: 0, mx: 0, t0: 0, tl: 300, tm: 0, au: {}, pl: null, again: {}, pool: [], idx: -1, rev: false, fin: false, pause: false, xp: 0, lock: false, sess: [] };
+  var PER = 10, TIME = 300, DAYS = [1, 1, 3, 7, 14, 30];
+  var OKS = ["Ofarin!", "To'g'ri!", "Zo'r!", "Aynan shu!", "Barakalla!", "Juda yaxshi!"], BADS = ["Hechqisi yo'q!", "Deyarli!", "Eslab qol!", "Yana uchratamiz!"];
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function shuf(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function tw(w) { return SZ.C.en ? w.en : w.ru; }
+  function img(w) { return '<img src="soz/rasm/' + w.id + '.webp" alt="" draggable="false">'; }
+  function key() { return "sz:" + (SZ.C.en ? "en" : "ru") + ":" + (SZ.C.uid || ""); }
+  function load() { try { return JSON.parse(localStorage.getItem(key()) || "{}"); } catch (e) { return {}; } }
+  function save() { try { localStorage.setItem(key(), JSON.stringify(SZ.st)); } catch (e) {} }
+  function spellable(w) { var t = tw(w); return /^[^\s\-]{3,9}$/.test(t); }
+  function vib(n) { try { if (navigator.vibrate) navigator.vibrate(n); } catch (e) {} }
+
+  /* ---- ovoz ---- */
+  function say(w) {
+    var t = tw(w);
+    if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t);
+    return SZ.au[t].then(function (b64) {
+      if (!b64) return;
+      try { if (SZ.pl) SZ.pl.pause(); SZ.pl = new Audio(SZ.C.aSrc(b64)); var p = SZ.pl.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+    });
+  }
+  function preload(ws) { var i = 0; (function nx() { if (i >= ws.length || !SZ.ov || SZ.ov.style.display === "none") return; var t = tw(ws[i++]); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t); SZ.au[t].then(nx, nx); })(); }
+
+  /* ---- bosh ekran ---- */
+  function unlocked() { return Math.min(Math.ceil(SZ.W.length / PER), Math.floor((SZ.C.done || 0) / 2) + 1); }
+  function sessWords(n) { return SZ.W.slice(n * PER, n * PER + PER); }
+  function dueWords() { var now = Date.now(), a = []; for (var id in (SZ.st.w || {})) { var r = SZ.st.w[id]; if (r[1] <= now && SZ.by[id]) a.push([r[1], SZ.by[id]]); } a.sort(function (x, y) { return x[0] - y[0]; }); return a.map(function (x) { return x[1]; }); }
+  function learned() { return Object.keys(SZ.st.w || {}).length; }
+  function frame(inner, cls) { var ov = SZ.ov; ov.className = cls || "c-home"; ov.innerHTML = inner; }
+  function home() {
+    stopTimer(); SZ.fin = false;
+    var un = unlocked(), n = Math.ceil(SZ.W.length / PER), ss = SZ.st.s || {}, nextI = -1, h = "";
+    for (var i = 0; i < un; i++) if (!ss[i]) { nextI = i; break; }
+    var due = dueWords();
+    h += '<div class="sz-hd"><button class="sz-x" id="szx" aria-label="Yopish">✕</button><div><h2>So\'z darsi</h2><small>' + learned() + ' / ' + SZ.W.length + ' so\'z o\'rganildi</small></div></div><div class="sz-sc">';
+    if (due.length >= 4) h += '<button class="sz-card rev" id="szrev"><span class="pv">' + due.slice(0, 3).map(img).join("") + '</span><b>🔁 Takrorlash</b><small>' + Math.min(10, due.length) + ' ta so\'z eslatish vaqti keldi</small></button>';
+    h += '<button class="sz-card alb" id="szalb"><span class="pv">' + shuf(Object.keys(SZ.st.w || {})).slice(0, 3).map(function (id) { return SZ.by[id] ? img(SZ.by[id]) : ""; }).join("") + '</span><b>📒 So\'z albomi</b><small>Yig\'ilgan rasmlar</small></button>';
+    for (var k = 0; k < n; k++) {
+      var open = k < un, d = ss[k], ws = sessWords(k);
+      h += '<button class="sz-card ' + (open ? (k === nextI ? "now" : "ok") : "lock") + '" data-k="' + k + '"' + (open ? "" : " disabled") + '><span class="pv">' + ws.slice(0, 3).map(img).join("") + '</span><b>' + (k + 1) + '-dars · ' + ws.length + ' so\'z</b><small>' +
+        (!open ? "🔒 yana " + (2 * (k + 1) - 1 - (SZ.C.done || 0)) + " ta dars tugating" : d ? "✅ " + d[0] + "/" + d[1] + " to'g'ri" : "▶ Boshlash") + '</small></button>';
+    }
+    h += '</div>';
+    frame(h, "c-home");
+    $("szx").onclick = close;
+    var r = $("szrev"); if (r) r.onclick = function () { startRev(due.slice(0, 10)); };
+    $("szalb").onclick = album;
+    [].forEach.call(SZ.ov.querySelectorAll(".sz-card[data-k]:not(.lock)"), function (b) { b.onclick = function () { start(+b.dataset.k); }; });
+    var cur = SZ.ov.querySelector(".sz-card.now"); if (cur) setTimeout(function () { try { cur.scrollIntoView({ block: "center" }); } catch (e) {} }, 30);
+  }
+  function album() {
+    var due = dueWords(), h = '<div class="sz-hd"><button class="sz-x" id="szx">←</button><div><h2>📒 So\'z albomi</h2><small>' + learned() + ' / ' + SZ.W.length + '</small></div></div><div class="sz-sc">' + (due.length >= 4 ? '<button class="sz-card rev" id="szrev"><span class="pv">' + due.slice(0, 3).map(img).join("") + '</span><b>🔁 Takrorlash</b><small>' + Math.min(10, due.length) + " ta so\'z eslatish vaqti keldi</small></button>" : "") + '<div class="sz-alb">';
+    SZ.W.forEach(function (w) { var on = SZ.st.w && SZ.st.w[w.id]; h += '<button class="al' + (on ? " on" : "") + '" data-id="' + w.id + '">' + img(w) + '<b>' + (on ? esc(tw(w)) : "?") + '</b><small>' + (on ? esc(w.uz) : "") + '</small></button>'; });
+    frame(h + '</div></div>', "c-home");
+    $("szx").onclick = SZ.C.view === "album" ? close : home;
+    var rv = $("szrev"); if (rv) rv.onclick = function () { startRev(due.slice(0, 10)); };
+    SZ.ov.querySelector(".sz-alb").onclick = function (e) { var b = e.target.closest && e.target.closest(".al.on"); if (b) { b.classList.add("tap"); setTimeout(function () { b.classList.remove("tap"); }, 300); say(SZ.by[b.dataset.id]); } };
+  }
+
+  /* ---- sessiya ---- */
+  function others(w, n) {
+    var seen = {}, out = [], p = shuf(SZ.pool).concat(shuf(SZ.W)); seen[w.id] = 1; seen[w.uz] = 1;
+    for (var i = 0; i < p.length && out.length < n; i++) { var x = p[i]; if (!seen[x.id] && !seen[x.uz]) { seen[x.id] = 1; seen[x.uz] = 1; out.push(x); } }
+    return out;
+  }
+  function ex(ws, kinds) { return ws.map(function (w, i) { var t = kinds[i % kinds.length]; if (t === "sp" && !spellable(w)) t = "pw"; return { t: t, w: w }; }); }
+  function review(ws, extra) {
+    var a = shuf(ws), q = [], m1 = a.slice(0, 4), m2 = a.slice(4, 8);
+    q.push({ t: "mt", ws: m1 });
+    ex(shuf(ws).slice(0, 3), ["sp"]).forEach(function (x) { q.push(x); });
+    ex(shuf(ws).slice(0, 3), ["lp", "pw", "lp"]).forEach(function (x) { q.push(x); });
+    if (m2.length >= 3) q.push({ t: "mt", ws: m2 });
+    ex(shuf(ws).slice(0, 2), ["tf"]).forEach(function (x) { q.push(x); });
+    return q;
+  }
+  function start(n) {
+    var ws = sessWords(n); if (!ws.length) return;
+    SZ.rev = false; SZ.idx = n; SZ.pool = ws; SZ.cur = ws;
+    var A = ws.slice(0, 5), B = ws.slice(5), q = [], k1 = ["pp", "lp", "pw", "tf", "pp"], k2 = ["lp", "pw", "pp", "tf", "pw"];
+    A.forEach(function (w) { q.push({ t: "in", w: w }); }); ex(shuf(A), k1).forEach(function (x) { q.push(x); });
+    B.forEach(function (w) { q.push({ t: "in", w: w }); }); ex(shuf(B), k2).forEach(function (x) { q.push(x); });
+    review(ws).forEach(function (x) { q.push(x); });
+    go(q, ws);
+  }
+  function startRev(ws) { if (ws.length < 4) return; SZ.rev = true; SZ.idx = -1; SZ.pool = ws; SZ.cur = ws; var q = review(ws); review(shuf(ws)).slice(0, 4).forEach(function (x) { q.push(x); }); go(q, ws); }
+  function go(q, ws) {
+    SZ.q = q; SZ.i = 0; SZ.ok = 0; SZ.tot = 0; SZ.combo = 0; SZ.mx = 0; SZ.again = {}; SZ.fin = false; SZ.pause = false; SZ.xp = 0; SZ.lock = false; SZ.known = {};
+    SZ.t0 = Date.now(); SZ.tl = TIME; startTimer(); preload(ws); show();
+  }
+  function startTimer() { stopTimer(); SZ.tm = setInterval(function () { if (SZ.pause || SZ.fin) return; SZ.tl = Math.max(0, TIME - Math.floor((Date.now() - SZ.t0 - (SZ.paused || 0)) / 1000)); tick(); }, 500); SZ.paused = 0; }
+  function stopTimer() { clearInterval(SZ.tm); SZ.tm = 0; }
+  function tick() { var t = $("sztm"), r = $("szrg"); if (t) t.textContent = ("0" + Math.floor(SZ.tl / 60)).slice(-2) + ":" + ("0" + (SZ.tl % 60)).slice(-2); if (r) r.style.strokeDashoffset = String(94.2 * (1 - SZ.tl / TIME)); }
+  var COL = { in: "teal", pp: "teal", pw: "teal", lp: "orange", tf: "blue", mt: "green", sp: "pink" };
+  function show() {
+    if (SZ.i >= SZ.q.length) return end();
+    var s = SZ.q[SZ.i]; SZ.lock = false; SZ.cur1 = s;
+    var pct = Math.round(100 * SZ.i / SZ.q.length), lab = SZ.rev ? "Takrorlash" : (SZ.idx + 1) + "-dars";
+    frame('<div class="sz-top"><button class="sz-pz" id="szpz" aria-label="Pauza"><i></i><i></i></button><div class="sz-tm"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" id="szrg"/></svg><b id="sztm"></b></div></div>' +
+      '<div class="sz-combo" id="szcb"></div><div class="sz-body" id="szbd"></div><div class="sz-bot"><span class="up">⌃ ' + esc(lab) + '</span><b>' + (SZ.i + 1) + '/' + SZ.q.length + '</b><div class="bar"><i style="width:' + pct + '%"></i></div></div><div class="sz-fb" id="szfb"></div>', "c-" + COL[s.t]);
+    tick(); $("szpz").onclick = pause; comboShow(false);
+    ({ in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
+  }
+  function comboShow(pop) { var c = $("szcb"); if (!c) return; c.textContent = SZ.combo >= 3 ? "🔥 " + SZ.combo : ""; c.classList.toggle("pop", !!pop && SZ.combo >= 3); }
+  function pause() {
+    SZ.pause = true; var t0 = Date.now(), p = document.createElement("div"); p.className = "sz-pa";
+    p.innerHTML = '<div><h3>Pauza</h3><button class="sz-b" id="szgo">Davom etish ▶</button><button class="sz-b ghost" id="szq">Chiqish</button></div>'; SZ.ov.appendChild(p);
+    $("szgo").onclick = function () { SZ.paused += Date.now() - t0; SZ.pause = false; p.remove(); };
+    $("szq").onclick = function () { SZ.pause = false; stopTimer(); if (SZ.C.k != null || SZ.C.view === "album") close(); else home(); };
+  }
+  function next() { var c = $("szbd"); if (c) c.classList.add("out"); setTimeout(function () { SZ.i++; show(); }, 170); }
+  function mark(w, ok) { var r = (SZ.st.w || (SZ.st.w = {}))[w.id] || [0, 0], box = ok ? Math.min(5, r[1] ? r[0] + 1 : 1) : 0; SZ.st.w[w.id] = [box, Date.now() + DAYS[box] * 864e5]; }
+  function fb(ok, w, note) {
+    var f = $("szfb"); if (!f) return;
+    f.className = "sz-fb show " + (ok ? "good" : "bad");
+    f.innerHTML = '<b>' + (ok ? pick(OKS) : pick(BADS)) + '</b><span>' + esc(tw(w)) + ' — ' + esc(w.uz) + '</span>' + (note ? '<em>' + note + '</em>' : "") + (ok ? "" : '<button class="sz-b" id="sznx">Davom ▶</button>');
+    var i0 = SZ.i, go1 = function () { if (SZ.i !== i0 || SZ.fin) return; next(); };
+    if (ok) setTimeout(go1, 1000); else { $("sznx").onclick = go1; f.onclick = go1; }
+  }
+  function done(ok, w, note) {
+    if (SZ.lock) return; SZ.lock = true; SZ.tot++;
+    if (ok) { SZ.ok++; SZ.combo++; SZ.mx = Math.max(SZ.mx, SZ.combo); } else { SZ.combo = 0; vib(60); }
+    mark(w, ok); save(); comboShow(ok);
+    if (!ok && !SZ.again[w.id]) { SZ.again[w.id] = 1; var kinds = ["pp", "pw", "lp"].concat(spellable(w) ? ["sp"] : []), t = pick(kinds); SZ.q.splice(Math.min(SZ.q.length, SZ.i + 4), 0, { t: t, w: w }); }
+    say(w); fb(ok, w, note);
+  }
+  function choose(sel, w, okFn) {
+    var c = $("szbd"); if (!c) return;
+    c.onclick = function (e) {
+      var b = e.target.closest && e.target.closest(sel); if (!b || SZ.lock) return;
+      var ok = okFn(b); b.classList.add(ok ? "good" : "bad");
+      if (!ok) { var g = c.querySelector(sel + '[data-ok="1"]'); if (g) g.classList.add("good"); }
+      [].forEach.call(c.querySelectorAll(sel), function (x) { x.disabled = true; });
+      done(ok, w);
+    };
+  }
+  function spBtn() { return '<button class="sz-sp" id="szsp" aria-label="Eshitish">🔊</button>'; }
+  function bindSp(w) { var s = $("szsp"); if (s) s.onclick = function () { say(w); }; }
+  function opts4(w) { return shuf([w].concat(others(w, 3))); }
+
+  /* ---- mashq turlari ---- */
+  function exIn(s) {
+    var w = s.w; $("szbd").innerHTML = '<div class="sz-in"><div class="side"><button class="sz-rd" id="szh" aria-label="Bilaman"><svg viewBox="0 0 24 24"><path d="M3 12s3.6 5 9 5 9-5 9-5M5 15l-2 3M10 17l-.8 3M14 17l.8 3M19 15l2 3"/></svg></button><span>YASHIRISH · bilaman</span><i class="ln"></i></div>' +
+      '<div class="mid"><button class="pic" id="szpic">' + img(w) + '</button><div class="w">' + esc(tw(w)) + '</div><div class="u">' + esc(w.uz) + '</div></div>' +
+      '<div class="side"><i class="ln"></i><button class="sz-rd big" id="szl" aria-label="O\'rganish"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.2c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2M9 9.5v.5M15 9.5v.5"/></svg></button><span>O\'RGANISH</span></div></div>';
+    var go1 = function (known) { if (SZ.lock) return; SZ.lock = true; var r = (SZ.st.w || (SZ.st.w = {})); if (known) { r[w.id] = [3, Date.now() + 7 * 864e5]; SZ.known[w.id] = 1; SZ.q = SZ.q.filter(function (x, i) { return i <= SZ.i || x.w !== w || x.t === "in"; }); } else if (!r[w.id]) r[w.id] = [0, Date.now() + 864e5]; save(); next(); };
+    $("szh").onclick = function () { go1(true); }; $("szl").onclick = function () { go1(false); }; $("szpic").onclick = function () { say(w); };
+    var y0 = null; var b = $("szbd"); b.ontouchstart = function (e) { y0 = e.touches[0].clientY; }; b.ontouchend = function (e) { if (y0 == null) return; var dy = e.changedTouches[0].clientY - y0; y0 = null; if (dy < -70) go1(true); else if (dy > 70) go1(false); };
+    say(w);
+  }
+  function exPP(s) {
+    var w = s.w, o = opts4(w);
+    $("szbd").innerHTML = '<div class="sz-q"><div class="sz-w">' + esc(tw(w)) + '</div>' + spBtn() + '</div><div class="sz-g4">' + o.map(function (x) { return '<button class="sz-pic" data-ok="' + (x.id === w.id ? 1 : 0) + '">' + img(x) + '</button>'; }).join("") + '</div>';
+    bindSp(w); choose(".sz-pic", w, function (b) { return b.dataset.ok === "1"; }); say(w);
+  }
+  function exLP(s) {
+    var w = s.w, o = opts4(w);
+    $("szbd").innerHTML = '<div class="sz-q big">' + spBtn() + '<div class="sz-cap">Eshiting va to\'g\'ri rasmni tanlang</div></div><div class="sz-g4">' + o.map(function (x) { return '<button class="sz-pic" data-ok="' + (x.id === w.id ? 1 : 0) + '">' + img(x) + '</button>'; }).join("") + '</div>';
+    bindSp(w); choose(".sz-pic", w, function (b) { return b.dataset.ok === "1"; }); setTimeout(function () { say(w); }, 250);
+  }
+  function exPW(s) {
+    var w = s.w, o = opts4(w);
+    $("szbd").innerHTML = '<div class="sz-q"><div class="sz-bigpic">' + img(w) + '</div>' + spBtn() + '</div><div class="sz-lst">' + o.map(function (x) { return '<button class="sz-op" data-ok="' + (x.id === w.id ? 1 : 0) + '">' + esc(tw(x)) + '</button>'; }).join("") + '</div>';
+    bindSp(w); choose(".sz-op", w, function (b) { return b.dataset.ok === "1"; });
+  }
+  function exTF(s) {
+    var w = s.w, same = Math.random() < 0.5, sh = same ? w : others(w, 1)[0] || w;
+    $("szbd").innerHTML = '<div class="sz-tf"><div class="cd">' + img(w) + '<small>' + esc(w.uz) + '</small><b>' + esc(tw(sh)) + '</b></div></div><div class="sz-yn"><button class="no" id="szno" aria-label="Noto\'g\'ri">✕</button><span>yoki</span><button class="yes" id="szye" aria-label="To\'g\'ri">✓</button></div>';
+    var f = function (yes, b) { if (SZ.lock) return; var ok = yes === (sh.id === w.id); b.classList.add(ok ? "good" : "bad"); done(ok, w, ok ? "" : sh.id === w.id ? "Bu to'g'ri juftlik edi" : "Aslida: " + esc(tw(sh)) + " boshqa narsa"); };
+    $("szno").onclick = function () { f(false, this); }; $("szye").onclick = function () { f(true, this); };
+  }
+  function exMT(s) {
+    var ws = s.ws, L = shuf(ws), R = shuf(ws), sel = null, left = ws.length, bad = {}, errs = 0;
+    $("szbd").innerHTML = '<div class="sz-cap top">Mos juftlarni toping!</div><div class="sz-mt"><div class="col">' + L.map(function (w) { return '<button class="sz-op" data-id="' + w.id + '" data-s="w">' + esc(tw(w)) + '</button>'; }).join("") + '</div><div class="col">' + R.map(function (w) { return '<button class="sz-pic sm" data-id="' + w.id + '" data-s="p">' + img(w) + '</button>'; }).join("") + '</div></div>';
+    var c = $("szbd"); c.onclick = function (e) {
+      var b = e.target.closest && e.target.closest("button"); if (!b || b.classList.contains("good") || SZ.lock) return;
+      if (b.dataset.s === "w") say(SZ.by[b.dataset.id]);
+      if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove("sel"); sel = b; b.classList.add("sel"); return; }
+      var ok = sel.dataset.id === b.dataset.id, a = sel; sel.classList.remove("sel"); sel = null;
+      if (ok) { a.classList.add("good"); b.classList.add("good"); if (--left === 0) fin(); }
+      else { errs++; bad[a.dataset.id] = bad[b.dataset.id] = 1; vib(40); [a, b].forEach(function (x) { x.classList.add("bad"); setTimeout(function () { x.classList.remove("bad"); }, 450); }); }
+    };
+    function fin() {
+      SZ.lock = true; var all = errs <= 1; SZ.tot++; if (all) { SZ.ok++; SZ.combo++; SZ.mx = Math.max(SZ.mx, SZ.combo); } else SZ.combo = 0;
+      ws.forEach(function (w) { mark(w, !bad[w.id]); }); save(); comboShow(all);
+      var f = $("szfb"); f.className = "sz-fb show " + (all ? "good" : "bad"); f.innerHTML = '<b>' + (all ? pick(OKS) : pick(BADS)) + '</b><span>' + ws.map(function (w) { return esc(tw(w)) + " — " + esc(w.uz); }).join(" · ") + '</span>';
+      setTimeout(function () { if (!SZ.fin) next(); }, all ? 1100 : 1800);
+    }
+  }
+  function exSP(s) {
+    var w = s.w, word = tw(w).toLowerCase(), L = word.split(""), ch = L.map(function (c, i) { return { c: c, j: i }; }), sh = shuf(ch), put = [], tries = 0;
+    if (sh.map(function (x) { return x.c; }).join("") === word) sh.reverse();
+    $("szbd").innerHTML = '<div class="sz-cap top">Harflarni to\'g\'ri tartibda terib chiqing!</div><div class="sz-q"><div class="sz-bigpic sm">' + img(w) + '</div><div class="sz-cap">' + esc(w.uz) + '</div></div><div class="sz-slots" id="szsl"></div><div class="sz-chs" id="szch"></div>';
+    function draw() {
+      $("szsl").innerHTML = L.map(function (_, k) { var p = put[k]; return '<button class="sl' + (p != null ? " on" : "") + '" data-k="' + k + '">' + (p != null ? esc(sh[p].c) : "") + '</button>'; }).join("");
+      $("szch").innerHTML = sh.map(function (x, j) { return '<button class="ch' + (put.indexOf(j) >= 0 ? " used" : "") + '" data-j="' + j + '">' + esc(x.c) + '</button>'; }).join("");
+    }
+    draw();
+    $("szbd").onclick = function (e) {
+      if (SZ.lock) return; var b = e.target.closest && e.target.closest("button"); if (!b) return;
+      if (b.classList.contains("ch") && !b.classList.contains("used")) { var k = 0; while (put[k] != null && k < L.length) k++; if (k < L.length) { put[k] = +b.dataset.j; draw(); check(); } }
+      else if (b.classList.contains("sl") && put[+b.dataset.k] != null) { put[+b.dataset.k] = null; draw(); }
+    };
+    function check() {
+      for (var k = 0; k < L.length; k++) if (put[k] == null) return;
+      var got = put.map(function (p) { return sh[p].c; }).join(""), sl = $("szsl");
+      if (got === word) { sl.classList.add("good"); done(true, w); }
+      else if (++tries < 2) { sl.classList.add("bad"); vib(40); setTimeout(function () { put = []; draw(); sl.classList.remove("bad"); }, 520); }
+      else { sl.classList.add("bad"); put = []; L.forEach(function (_, k) { for (var j = 0; j < sh.length; j++) if (sh[j].c === L[k] && put.indexOf(j) < 0) { put[k] = j; break; } }); draw(); $("szsl").classList.add("bad"); done(false, w); }
+    }
+  }
+
+  /* ---- tugash ---- */
+  function end() {
+    SZ.fin = true; stopTimer(); var n = SZ.tot, ok = SZ.ok, pc = n ? ok / n : 0, ms = Date.now() - SZ.t0, ws = SZ.cur, bonus = !SZ.rev && ms <= TIME * 1000 && pc >= 0.6;
+    if (!SZ.rev) { var ss = SZ.st.s || (SZ.st.s = {}); ss[SZ.idx] = [ok, n]; } save();
+    var msg = pc >= 0.85 ? "Ajoyib natija!" : pc >= 0.55 ? "Yaxshi ketyapsan!" : "Xatolar o'zi qaytib keladi.";
+    frame('<div class="sz-end"><div class="big">' + ok + '<small>/' + n + '</small></div><div class="msg">' + msg + '</div><div class="chips"><span>⏱ ' + Math.floor(ms / 60000) + ":" + ("0" + Math.floor(ms / 1000) % 60).slice(-2) + '</span><span>🔥 ' + SZ.mx + '</span>' + (bonus ? '<span>⚡ tezlik</span>' : "") + '<span id="szxp">+… XP</span></div>' +
+      '<div class="sz-alb mini">' + ws.map(function (w) { return '<div class="al on">' + img(w) + '<b>' + esc(tw(w)) + '</b><small>' + esc(w.uz) + '</small></div>'; }).join("") + '</div><button class="sz-b" id="szok">Davom etish ▶</button></div>', "c-end");
+    $("szok").onclick = function () { if (SZ.C.k != null) { close(); if (SZ.C.onDone) SZ.C.onDone(); } else if (SZ.C.view === "album") album(); else home(); };
+    var id = SZ.rev ? "r" + new Date().toISOString().slice(0, 10).replace(/-/g, "") : "s" + SZ.idx + (SZ.C.en ? "e" : "r");
+    fetch("soz/done", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ token: SZ.C.token, id: id, n: n, s: ok, ms: ms }) }).then(function (r) { return r.json(); }).then(function (j) { var x = $("szxp"); if (x) x.textContent = "+" + (j && j.xp != null && !j.old ? j.xp : 0) + " XP"; }).catch(function () { var x = $("szxp"); if (x) x.textContent = ""; });
+  }
+  function close() { stopTimer(); try { if (SZ.pl) SZ.pl.pause(); } catch (e) {} if (SZ.ov) { SZ.ov.style.display = "none"; SZ.ov.innerHTML = ""; } document.documentElement.classList.remove("sz-on"); }
+  function open(C) {
+    SZ.C = C; SZ.st = load();
+    var ov = $("sz"); if (!ov) { ov = document.createElement("div"); ov.id = "sz"; document.body.appendChild(ov); } SZ.ov = ov;
+    ov.style.display = "flex"; document.documentElement.classList.add("sz-on");
+    var run = function () { SZ.fin = false; if (C.k != null) start(C.k); else if (C.view === "album") album(); else home(); };
+    if (SZ.W.length) return run();
+    ov.className = "c-home"; ov.innerHTML = '<div class="sz-load">Yuklanmoqda…</div>';
+    fetch("soz/soz.json?v=1").then(function (r) { return r.json(); }).then(function (a) { SZ.W = a; SZ.by = {}; a.forEach(function (w) { SZ.by[w.id] = w; }); run(); }).catch(function () { ov.innerHTML = '<div class="sz-load">Hozir ochilmadi.<br><button class="sz-b" id="szx2">Yopish</button></div>'; $("szx2").onclick = close; });
+  }
+  window.Soz = { open: open, close: close };
+})();
