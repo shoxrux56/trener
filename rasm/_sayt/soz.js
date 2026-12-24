@@ -24,6 +24,9 @@
       try { if (SZ.pl) SZ.pl.pause(); SZ.pl = new Audio(SZ.C.aSrc(b64)); var p = SZ.pl.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
     });
   }
+  function play(b64) { return new Promise(function (res) { if (!b64) return res(); try { if (SZ.pl) SZ.pl.pause(); var a = SZ.pl = new Audio(SZ.C.aSrc(b64)); a.onended = a.onerror = function () { res(); }; var p = a.play(); if (p && p.catch) p.catch(function () { res(); }); } catch (e) { res(); } }); }
+  function sayUz(w) { var t = w.uz; if (!t || !SZ.C.sayu) return Promise.resolve(); var k = "uz:" + t; if (!SZ.au[k]) SZ.au[k] = SZ.C.sayu(t); return SZ.au[k]; }
+  function sayBoth(w) { var t = tw(w); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t); var u = sayUz(w); return SZ.au[t].then(play).then(function () { return u; }).then(play); }
   function preload(ws) { var i = 0; (function nx() { if (i >= ws.length || !SZ.ov || SZ.ov.style.display === "none") return; var t = tw(ws[i++]); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t); SZ.au[t].then(nx, nx); })(); }
 
   /* ---- bosh ekran ---- */
@@ -151,8 +154,8 @@
     var ws = SZ.cur;
     $("szbd").innerHTML = '<div class="sz-ov"><div class="sz-ovh">Bugungi ' + ws.length + ' ta yangi so\'z</div><div class="sz-ovg">' + ws.map(function (w, i) { return '<button class="sz-ovc" data-i="' + i + '">' + img(w) + '<b>' + esc(tw(w)) + '</b><small>' + esc(w.uz) + '</small></button>'; }).join("") + '</div><div class="sz-two"><button class="kn" id="szall">🔊 Hammasini eshitish</button><button class="ln2" id="szgo2">Boshlash ▶</button></div></div>';
     var run = 0;
-    [].forEach.call(document.querySelectorAll(".sz-ovc"), function (b) { b.onclick = function () { run++; say(ws[+b.dataset.i]); b.classList.add("tap"); setTimeout(function () { b.classList.remove("tap"); }, 400); }; });
-    $("szall").onclick = function () { var my = ++run, i = 0; (function nx() { if (my !== run || i >= ws.length || !$("szall")) return; var b = document.querySelectorAll(".sz-ovc")[i]; if (b) b.classList.add("tap"); var p = say(ws[i]); setTimeout(function () { if (b) b.classList.remove("tap"); i++; nx(); }, 1700); })(); };
+    [].forEach.call(document.querySelectorAll(".sz-ovc"), function (b) { b.onclick = function () { run++; sayBoth(ws[+b.dataset.i]); b.classList.add("tap"); setTimeout(function () { b.classList.remove("tap"); }, 400); }; });
+    $("szall").onclick = function () { var my = ++run, i = 0; (function nx() { if (my !== run || i >= ws.length || !$("szall")) return; var b = document.querySelectorAll(".sz-ovc")[i]; if (b) b.classList.add("tap"); var p = sayBoth(ws[i]); p.then(function () { if (b) b.classList.remove("tap"); i++; setTimeout(nx, 300); }); })(); };
     $("szgo2").onclick = function () { if (SZ.lock) return; SZ.lock = true; run++; next(); };
   }
   function exIn(s) {          // kartochkani barmoq bilan YASHIRISH (tepa) yoki O'RGANISH (past) tomonga sudrab olib boriladi
