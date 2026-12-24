@@ -81,13 +81,13 @@
   function start(n) {
     var ws = sessWords(n); if (!ws.length) return;
     SZ.rev = false; SZ.idx = n; SZ.pool = ws; SZ.cur = ws;
-    var q = [], K = [["pc", "fl", "pw"], ["lp", "pw", "tf"], ["fl", "pc", "sp"], ["lp", "tf", "pc"]];
-    ws.forEach(function (w, i) {          // har so'z: kartochka → "O'rganaman" bosilsa 3 ta qisqa mashq → keyingi so'z
+    var q = [], K = [["pc", "fl"], ["lp", "pw"], ["fl", "pc"], ["lp", "tf"]];
+    ws.forEach(function (w, i) {          // har so'z: kartochka → "O'rganaman" bosilsa 2 ta qisqa mashq → keyingi so'z
       q.push({ t: "in", w: w });
-      K[i % 4].forEach(function (t) { if (t === "sp" && !spellable(w)) t = "pw"; q.push({ t: t, w: w }); });
-      if (i % 3 === 2 || i === ws.length - 1) q.push({ t: "mm", ws: ws.slice(Math.max(0, i - 2), i + 1).length >= 2 ? ws.slice(Math.max(0, i - 2), i + 1) : ws.slice(-3) });          // 🃏 har 3 so'zdan keyin xotira o'yini
+      K[i % 4].forEach(function (t) { q.push({ t: t, w: w }); });
     });
-    review(ws).forEach(function (x) { q.push(x); });
+    if (ws.length >= 3) q.push({ t: "mm", ws: ws.slice(0, 3) });          // 🃏 oxirida bitta xotira o'yini
+    if (ws.length >= 4) q.push({ t: "mt", ws: shuf(ws).slice(0, 4) });
     go(q, ws);
   }
   function startRev(ws) { if (ws.length < 4) return; SZ.rev = true; SZ.idx = -1; SZ.pool = ws; SZ.cur = ws; var q = review(ws); review(shuf(ws)).slice(0, 4).forEach(function (x) { q.push(x); }); go(q, ws); }
@@ -324,7 +324,7 @@
 
   /* ---- tugash ---- */
   function end() {
-    SZ.fin = true; stopTimer(); var n = SZ.tot, ok = SZ.ok, pc = n ? ok / n : 0, ms = Date.now() - SZ.t0, ws = SZ.cur, bonus = !SZ.rev && ms <= TIME * 1000 && pc >= 0.6;
+    SZ.fin = true; stopTimer(); var n = SZ.tot, ok = SZ.ok, pc = n ? ok / n : 0, ms = Date.now() - SZ.t0, ws = SZ.cur, bonus = !SZ.rev && pc >= 0.6;
     if (!SZ.rev) { var ss = SZ.st.s || (SZ.st.s = {}); ss[SZ.idx] = [ok, n]; } save();
     var msg = pc >= 0.85 ? "Ajoyib natija!" : pc >= 0.55 ? "Yaxshi ketyapsan!" : "Xatolar o'zi qaytib keladi.";
     frame('<div class="sz-end"><div class="big">' + ok + '<small>/' + n + '</small></div><div class="msg">' + msg + '</div><div class="chips"><span>⏱ ' + Math.floor(ms / 60000) + ":" + ("0" + Math.floor(ms / 1000) % 60).slice(-2) + '</span><span>🔥 ' + SZ.mx + '</span>' + (bonus ? '<span>⚡ tezlik</span>' : "") + '<span id="szxp">+… XP</span></div>' +
