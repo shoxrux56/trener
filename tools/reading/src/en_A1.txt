@@ -1,0 +1,102 @@
+=== 7
+T: Hello, I am Tom | Salom, men Tomman
+S: Hello! My name is Tom.
+S: I am from London.
+S: I am a student.
+S: This is my friend Anna.
+S: She is from Paris.
+S: We are happy to meet you.
+S: Nice to meet you, too!
+Q: Mening ismim nima? | Tom | Anna | Jon | Piter
+Q: Tom qayerdan? | Londondan | Parijdan | Berlindan | Rimdan
+Q: Tom kim? | Talaba | O'qituvchi | Shifokor | Haydovchi
+Q: Tomning do'sti kim? | Anna | Mari | Kate | Sara
+Q: Anna qayerdan? | Parijdan | Londondan | Madriddan | Rimdan
+Q: Ular nima deydi? | Biz tanishganimizdan xursandmiz | Xayr | Rahmat | Kechirasiz
+Q: Tom Annaga nima deydi? | Siz bilan tanishganimdan xursandman | Salom | Ketaman | Yo'q
+Q: Matn nima haqida? | Tanishuv | Ovqat | Ish | Sayohat
+=== 14
+T: My family | Mening oilam
+S: I have a big family.
+S: My mother is a teacher and my father is a driver.
+S: I have one brother and one sister.
+S: My brother is ten years old.
+S: My sister is very small.
+S: We live in a big house.
+S: I love my family.
+Q: Mening oilam qanday? | Katta | Kichik | Boy | Yomon
+Q: Onam kim? | O'qituvchi | Shifokor | Haydovchi | Hamshira
+Q: Dadam kim? | Haydovchi | O'qituvchi | Shifokor | Oshpaz
+Q: Mening nechta akam bor? | Bitta | Ikkita | Uchta | Yo'q
+Q: Akam necha yoshda? | O'n | Besh | Yetti | O'n ikki
+Q: Singlim qanday? | Juda kichik | Katta | Baland | Yosh emas
+Q: Biz qayerda yashaymiz? | Katta uyda | Kichik uyda | Kvartirada | Qishloqda
+Q: Men oilamni qanday ko'raman? | Yaxshi ko'raman | Yoqtirmayman | Bilmayman | Qo'rqaman
+=== 21
+T: At the shop | Do'konda
+S: I go to the shop.
+S: I want some bread and milk.
+S: The bread is one dollar.
+S: The milk is two dollars.
+S: I take an apple, too.
+S: How much is it all?
+S: It is four dollars. Thank you!
+Q: Men qayerga boraman? | Do'konga | Maktabga | Bog'ga | Uyga
+Q: Nima xohlayman? | Non va sut | Go'sht va baliq | Meva | Choy
+Q: Non qancha? | Bir dollar | Ikki dollar | Uch dollar | Besh dollar
+Q: Sut qancha? | Ikki dollar | Bir dollar | Uch dollar | Besh dollar
+Q: Yana nima olaman? | Olma | Banan | Sabzi | Tuxum
+Q: Men nimani so'rayman? | Hammasi qancha | Qayerda | Qachon | Nima
+Q: Hammasi qancha? | To'rt dollar | Uch dollar | Besh dollar | Olti dollar
+Q: Men oxirida nima deyman? | Rahmat | Xayr | Kechirasiz | Salom
+=== 28
+T: By bus | Avtobusda
+S: I go to work by bus.
+S: The bus stop is near my house.
+S: The bus comes at eight o'clock.
+S: It is a big red bus.
+S: I buy a ticket and sit near the window.
+S: The ride is twenty minutes.
+S: I get off at the station.
+Q: Men ishga qanday boraman? | Avtobusda | Mashinada | Piyoda | Poyezdda
+Q: Bekat qayerda? | Uyim yonida | Uzoqda | Maktab yonida | Bozorda
+Q: Avtobus soat nechada keladi? | Sakkizda | Yettida | To'qqizda | O'nda
+Q: Avtobus qanday? | Katta qizil | Kichik ko'k | Sariq | Eski
+Q: Men nima olaman? | Chipta | Gazeta | Suv | Xarita
+Q: Men qayerga o'tiraman? | Deraza yoniga | Eshik oldiga | Orqaga | Oldinga
+Q: Yo'l qancha davom etadi? | Yigirma daqiqa | Ellik daqiqa | Besh daqiqa | Bir soat
+Q: Men qayerda tushaman? | Vokzalda | Maktabda | Uyda | Bozorda
+=== 35
+T: My day | Mening kunim
+S: I get up at seven o'clock.
+S: I have breakfast with my family.
+S: Then I go to school.
+S: After school I play football with my friends.
+S: In the evening I eat dinner and watch TV.
+S: I go to bed at ten o'clock.
+S: I like my day.
+Q: Men soat nechada turaman? | Yettida | Oltida | Sakkizda | To'qqizda
+Q: Nonushtani kim bilan qilaman? | Oilam bilan | Do'stlar bilan | Yolg'iz | Ustoz bilan
+Q: Keyin qayerga boraman? | Maktabga | Ishga | Bozorga | Uyga
+Q: Maktabdan keyin nima qilaman? | Do'stlar bilan futbol o'ynayman | Dars qilaman | Uxlayman | Kitob o'qiyman
+Q: Kechqurun nima qilaman? | Ovqatlanib, televizor ko'raman | Sayr qilaman | O'ynayman | Ishlayman
+Q: Soat nechada yotaman? | O'nda | To'qqizda | O'n birda | Sakkizda
+Q: Men kunimni qanday ko'raman? | Yaxshi ko'raman | Yomon ko'raman | Zerikarli | Charchagan
+Q: Matn nima haqida? | Mening kunim | Sayohat | Maktab | Do'konlar
+=== 42
+T: The weekend | Dam olish kunlari
+S: On Saturday I get up late.
+S: My friends and I go to the park.
+S: We play games and eat ice cream.
+S: On Sunday we visit my grandmother.
+S: She cooks a big lunch for us.
+S: In the afternoon we watch a film.
+S: Next week is school again, but I am happy.
+Q: Shanba kuni qanday turaman? | Kech | Erta | Juda erta | Turmayman
+Q: Do'stlar bilan qayerga boraman? | Bog'ga | Kinoga | Maktabga | Bozorga
+Q: Biz nima qilamiz? | O'ynab, muzqaymoq yeymiz | Ishlaymiz | O'qiymiz | Uxlaymiz
+Q: Yakshanba kuni kimnikiga boramiz? | Buvimnikiga | Do'stnikiga | Tog'amnikiga | Ustozniki
+Q: Buvim nima qiladi? | Katta tushlik tayyorlaydi | Dam oladi | Uxlaydi | O'qiydi
+Q: Tushdan keyin nima qilamiz? | Film ko'ramiz | Sayr qilamiz | Uxlaymiz | O'ynaymiz
+Q: Kelasi hafta nima? | Yana maktab | Ta'til | Sayohat | Bayram
+Q: Men qanday his qilaman? | Xursand | Xafa | Charchagan | Qo'rqqan

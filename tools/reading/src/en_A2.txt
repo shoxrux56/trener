@@ -1,0 +1,221 @@
+=== 49
+T: A sunny day | Quyoshli kun
+S: Today the weather is warm and sunny.
+S: There are no clouds in the sky.
+S: I want to go to the park with my friends.
+S: We take a ball and some water.
+S: The trees are green and the flowers are beautiful.
+S: In the evening it gets cooler.
+S: We walk home and talk about our day.
+Q: Bugun ob-havo qanday? | Iliq va quyoshli | Sovuq va yomg'irli | Shamolli | Qorli
+Q: Osmonda nima yo'q? | Bulutlar | Quyosh | Oy | Yulduzlar
+Q: Men qayerga bormoqchiman? | Bog'ga | Maktabga | Do'konga | Uyga
+Q: Biz nima olamiz? | To'p va suv | Kitob | Ovqat | Kiyim
+Q: Daraxtlar va gullar qanday? | Yashil va chiroyli | Quruq | Eski | Sariq
+Q: Kechqurun nima bo'ladi? | Salqinlashadi | Isiydi | Yomg'ir yog'adi | Qor yog'adi
+Q: Uyga qanday qaytamiz? | Piyoda | Avtobusda | Mashinada | Poyezdda
+Q: Yo'lda nima qilamiz? | Kunimiz haqida gaplashamiz | Kuylaymiz | Yugurib boramiz | Uxlaymiz
+=== 56
+T: Rainy city | Yomg'irli shahar
+S: It rains a lot in my city in autumn.
+S: The streets are wet and the sky is grey.
+S: People carry umbrellas and wear warm coats.
+S: I live in a small flat near the centre.
+S: From my window I can see the river and many old houses.
+S: When it rains, I stay at home and drink hot tea.
+S: I like to read books and listen to the rain.
+Q: Shahrimda kuzda nima bo'ladi? | Ko'p yomg'ir yog'adi | Qor yog'adi | Quruq | Issiq
+Q: Ko'chalar qanday? | Ho'l | Quruq | Toza | Bo'sh
+Q: Odamlar nimalar olib yuradi? | Soyabon | Sumka | Kitob | Telefon
+Q: Men qayerda yashayman? | Markaz yaqinidagi kichik kvartirada | Katta uyda | Qishloqda | Mehmonxonada
+Q: Derazadan nimani ko'raman? | Daryo va eski uylar | Tog'lar | Dengiz | Bog'
+Q: Yomg'irda nima qilaman? | Uyda qolib issiq choy ichaman | Sayr qilaman | O'ynayman | Ishlayman
+Q: Menga nima yoqadi? | Kitob o'qish va yomg'ir ovozini tinglash | Futbol | Kino | Raqs
+Q: Osmon qanday rangda? | Kulrang | Ko'k | Qora | Oq
+=== 63
+T: My new flat | Mening yangi kvartiram
+S: I have a new flat in the city.
+S: It has two bedrooms, a kitchen and a small bathroom.
+S: The living room is big and bright.
+S: Please sit down and make yourself at home.
+S: You must take off your shoes, because the floor is new.
+S: Can you help me carry the boxes?
+S: Let us put the table near the window.
+Q: Menda nima yangi? | Kvartira | Mashina | Telefon | Ish
+Q: Kvartirada nechta yotoqxona bor? | Ikkita | Bitta | Uchta | To'rtta
+Q: Mehmonxona qanday? | Katta va yorug' | Kichik | Qorong'i | Tor
+Q: Mehmonga nima deyman? | O'tiring va o'zingizni uyingizdagidek his qiling | Ketinglar | Kutib turing | Jim turing
+Q: Nega poyabzalni yechish kerak? | Pol yangi | Sovuq | Iflos | Qorong'i
+Q: Men nimani so'rayman? | Qutilarni ko'tarishga yordam berishni | Ovqat tayyorlashni | Tozalashni | Ketishni
+Q: Stolni qayerga qo'yamiz? | Deraza yoniga | Eshik oldiga | Burchakka | Oshxonaga
+Q: Matn nima haqida? | Yangi kvartira | Eski uy | Mashina | Maktab
+=== 70
+T: Please help me | Iltimos, yordam bering
+S: Excuse me, can you help me, please?
+S: I need to find the post office.
+S: Go straight and turn left at the bank.
+S: Do not turn right, because it is a long way.
+S: The post office is next to the big shop.
+S: Please be careful, there is a lot of traffic.
+S: Thank you very much for your help!
+Q: Men nimani so'rayman? | Yordam | Pul | Vaqt | Ovqat
+Q: Nimani topishim kerak? | Pochtani | Bankni | Do'konni | Maktabni
+Q: Qayerga to'g'ri borish kerak? | To'g'ri, keyin bankdan chapga | O'ngga | Orqaga | Chapga
+Q: Nega o'ngga burilmaslik kerak? | Yo'l uzoq | Yopiq | Xavfli | Qorong'i
+Q: Pochta qayerda? | Katta do'kon yonida | Bank yonida | Maktab yonida | Bekatda
+Q: Nimadan ehtiyot bo'lish kerak? | Transport ko'pligidan | Iflos yo'ldan | Itlardan | Qordan
+Q: Men oxirida nima deyman? | Yordamingiz uchun katta rahmat | Xayr | Yo'q | Kechirasiz
+Q: Matn nima haqida? | Yo'l so'rash | Ovqat | Maktab | Ish
+=== 77
+T: What do you wear? | Nima kiyasiz?
+S: What do you wear to school?
+S: I wear a white shirt, black trousers and comfortable shoes.
+S: Who is that tall girl in the red dress?
+S: She is my sister. She likes bright colours.
+S: Where do you buy your clothes?
+S: I buy them in a small shop near my house.
+S: Why do you wear a hat? Because it is cold today.
+Q: Maktabga nima kiyaman? | Oq ko'ylak, qora shim va qulay poyabzal | Forma | Qizil kostyum | Sport kiyim
+Q: Qizil ko'ylakdagi qiz kim? | Singlim | Do'stim | Opam | Onam
+Q: Singlim qanday ranglarni yoqtiradi? | Yorqin | To'q | Qora | Oq
+Q: Kiyimlarni qayerdan olaman? | Uyim yonidagi kichik do'kondan | Bozordan | Internetdan | Katta do'kondan
+Q: Singlim qanday ko'rinadi? | Baland bo'yli | Past bo'yli | Semiz | Yosh
+Q: Nega shapka kiyaman? | Bugun sovuq | Chiroyli | Quyosh | Odat
+Q: Qiz qaysi rangdagi ko'ylak kiygan? | Qizil | Ko'k | Oq | Qora
+Q: Matn nima haqida? | Kiyim | Ob-havo | Oila | Do'kon
+=== 84
+T: Nice to meet you | Tanishganimdan xursandman
+S: Hi! How are you today?
+S: I am fine, thanks. And you?
+S: Not bad. What are you doing here?
+S: I am waiting for my friend. We are going to the cinema.
+S: That sounds great! Enjoy the film.
+S: Thanks! See you later.
+S: Bye! Have a nice day!
+Q: Birinchi savol nima? | Bugun ahvolingiz qalay | Qayerga borasiz | Ismingiz nima | Soat necha
+Q: Men qanday javob beraman? | Yaxshi, rahmat | Yomon | Charchadim | Bilmayman
+Q: Suhbatdosh nima so'raydi? | Bu yerda nima qilyapsiz | Kim siz | Qayerdansiz | Qachon ketasiz
+Q: Men kimni kutyapman? | Do'stimni | Onamni | Ustozimni | Hech kimni
+Q: Biz qayerga boramiz? | Kinoga | Teatrga | Bozorga | Maktabga
+Q: Suhbatdosh nima deydi? | Zo'r! Filmdan zavqlaning | Yomon | Qiziq emas | Bormang
+Q: Men nima deyman? | Rahmat! Keyin ko'rishamiz | Yo'q | Kechirasiz | Kutib turing
+Q: Ular qanday xayrlashadi? | Yaxshi kun tilab | Jimgina | Hech narsa demay | Qo'l siltab
+=== 91
+T: Can I help you? | Sizga yordam bera olamanmi?
+S: Good morning! Can I help you?
+S: Yes, please. I would like a cup of coffee.
+S: Anything else?
+S: Yes, a piece of cake, please.
+S: Here you are. That is five dollars.
+S: Can I pay by card?
+S: Of course. Enjoy your meal!
+Q: Sotuvchi nima deydi? | Sizga yordam bera olamanmi | Xush kelibsiz | Nima yeysiz | Kim siz
+Q: Men nima buyurtma beraman? | Bir choy qahva | Choy | Sharbat | Suv
+Q: Yana nima so'rayman? | Bir bo'lak tort | Non | Pirog | Muzqaymoq
+Q: Hammasi qancha? | Besh dollar | To'rt dollar | Olti dollar | Uch dollar
+Q: Men nima so'rayman? | Karta bilan to'lasam bo'ladimi | Naqd | Chegirma | Chek
+Q: Sotuvchi nima deydi? | Albatta, yoqimli ishtaha | Yo'q | Kuting | Kechirasiz
+Q: Men qayerda edim? | Kafeda | Do'konda | Bankda | Uyda
+Q: Matn nima haqida? | Kafeda buyurtma | Maktab | Bozor | Ish
+=== 98
+T: How many? | Nechta?
+S: There are twenty students in my class.
+S: Ten of them are girls and ten are boys.
+S: My school is five kilometres from my home.
+S: The bag is very heavy: it is three kilos.
+S: A small bottle of water costs two dollars.
+S: I have fifty books at home.
+S: A lot of them are old, but I love them.
+Q: Sinfda nechta o'quvchi bor? | Yigirma | O'n | O'ttiz | O'n besh
+Q: Qancha qiz bola? | O'n | Besh | Yigirma | Yo'q
+Q: Maktab uydan qancha uzoqlikda? | Besh kilometr | Bir kilometr | O'n kilometr | Ikki kilometr
+Q: Sumka qancha og'irlikda? | Uch kilo | Besh kilo | Bir kilo | Ikki kilo
+Q: Kichik shisha suv qancha turadi? | Ikki dollar | Bir dollar | Besh dollar | O'n dollar
+Q: Menda nechta kitob bor? | Ellik | Yigirma | Yuz | O'n
+Q: Kitoblar qanday? | Ko'pi eski | Hammasi yangi | Yirtilgan | Qimmat
+Q: Kitoblarga munosabatim qanday? | Ularni yaxshi ko'raman | Yoqtirmayman | Sotaman | Beraman
+=== 105
+T: Emergency | Favqulodda holat
+S: Help! There is an accident on the road!
+S: A car hit a bicycle, and a boy is on the ground.
+S: Call an ambulance! Quick!
+S: Stay calm and do not move him.
+S: Is he okay? He cannot speak.
+S: The ambulance arrives in ten minutes.
+S: The doctor takes him to the hospital.
+Q: Nima yuz berdi? | Yo'lda baxtsiz hodisa | Yong'in | Urush | O'g'irlik
+Q: Nima bo'ldi? | Mashina velosipedga urildi | Mashinalar to'qnashdi | Piyoda yiqildi | Avtobus to'xtadi
+Q: Kim yerda? | Bir bola | Haydovchi | Qari | Ayol
+Q: Nima qilish kerak? | Tez yordam chaqirish | Qochish | Kutish | Surish
+Q: Bolaga nima qilmaslik kerak? | Qimirlatmaslik | Gaplashmaslik | Qarashmaslik | Yordam bermaslik
+Q: Bola nima qila olmaydi? | Gapira olmaydi | Yura olmaydi | Eshita olmaydi | Ko'ra olmaydi
+Q: Tez yordam qachon keladi? | O'n daqiqada | Bir soatda | Besh daqiqada | Hozir
+Q: Shifokor nima qiladi? | Bolani kasalxonaga olib boradi | Dori beradi | Uyga yuboradi | Ketadi
+=== 112
+T: A busy teacher | Band o'qituvchi
+S: My mother is a teacher.
+S: She works at a school near our house.
+S: She starts work at eight and finishes at four.
+S: Every day she teaches English and checks the tests.
+S: After work she goes to the market and buys fresh food.
+S: In the evening she cooks dinner and reads a book.
+S: She sleeps late on Sundays and smiles a lot.
+Q: Onam kim? | O'qituvchi | Shifokor | Oshpaz | Haydovchi
+Q: U qayerda ishlaydi? | Uyimiz yaqinidagi maktabda | Uzoq maktabda | Idorada | Do'konda
+Q: Ish soat nechadan nechagacha? | Sakkizdan to'rtgacha | Yettidan beshgacha | To'qqizdan oltigacha | Sakkizdan oltigacha
+Q: Har kuni nima o'qitadi? | Ingliz tili | Matematika | Tarix | Fizika
+Q: Ishdan keyin qayerga boradi? | Bozorga | Do'stlarnikiga | Sayrga | Kinoga
+Q: Kechqurun nima qiladi? | Kechki ovqat tayyorlab, kitob o'qiydi | Uxlaydi | Televizor ko'radi | Ishlaydi
+Q: Yakshanba kuni nima qiladi? | Kech uxlaydi va ko'p kuladi | Ishlaydi | Sayr qiladi | O'qiydi
+Q: Matn nima haqida? | Band o'qituvchi | Maktab | Bozor | Oila
+=== 119
+T: Do you like it? | Yoqadimi?
+S: Do you like tea or coffee?
+S: I like tea, but my father likes coffee.
+S: Does your sister play tennis?
+S: Yes, she does. She plays every Saturday.
+S: Do your friends live near you?
+S: No, they do not. They live in another city.
+S: Does your brother work? No, he does not. He studies at university.
+Q: Birinchi savol nima haqida? | Choy yoki qahva | Non yoki go'sht | Sut | Suv
+Q: Men nimani yoqtiraman? | Choy | Qahva | Sut | Sharbat
+Q: Dadam nimani yoqtiradi? | Qahva | Choy | Sut | Suv
+Q: Singlim nima o'ynaydi? | Tennis | Futbol | Voleybol | Basketbol
+Q: U qachon o'ynaydi? | Har shanba | Har kuni | Yakshanba | Dushanba
+Q: Do'stlarim qayerda yashaydi? | Boshqa shaharda | Yonimda | Qishloqda | Chet elda
+Q: Akam ishlaydimi? | Yo'q, universitetda o'qiydi | Ha | Ishsiz | Maktabda o'qiydi
+Q: Matn nima haqida? | Odatlar haqidagi savollar | Sayohat | Ob-havo | Oila
+=== 126
+T: Right now | Hozir
+S: It is Sunday morning, and I am sitting in the kitchen.
+S: My mother is cooking breakfast and my father is reading a newspaper.
+S: My brother is watching TV in the living room.
+S: Outside it is raining, so we are not going to the park.
+S: What are you doing now? I am writing to my friend.
+S: The dog is sleeping near the door.
+S: Everybody is happy and quiet.
+Q: Hozir qaysi kun? | Yakshanba ertalab | Shanba | Dushanba | Juma
+Q: Men qayerda o'tiribman? | Oshxonada | Mehmonxonada | Bog'da | Xonada
+Q: Onam nima qilyapti? | Nonushta tayyorlayapti | Gazeta o'qiyapti | Televizor ko'ryapti | Uxlayapti
+Q: Dadam nima qilyapti? | Gazeta o'qiyapti | Ovqat pishiryapti | Televizor ko'ryapti | Uxlayapti
+Q: Akam nima qilyapti? | Mehmonxonada televizor ko'ryapti | Uxlayapti | O'qiyapti | Yozyapti
+Q: Tashqarida nima? | Yomg'ir yog'yapti | Quyosh | Shamol | Qor
+Q: Men kimga yozyapman? | Do'stimga | Onamga | Ustozimga | Hech kimga
+Q: It qayerda uxlayapti? | Eshik yonida | Divanda | Bog'da | Karavotda
+=== 133
+T: Is there? Can I? | Bormi? Mumkinmi?
+S: Is there a bank near here?
+S: Yes, there is one on the next street.
+S: Are there any good cafes in this area?
+S: There are two, but there is no cinema.
+S: I have a small problem: I do not have any money with me.
+S: Can I use your phone, please?
+S: You can, but you must be quick.
+Q: Birinchi savol nima? | Yaqin atrofda bank bormi | Kafe bormi | Kino bormi | Maktab bormi
+Q: Bank qayerda? | Keyingi ko'chada | Shu yerda | Uzoqda | Burchakda
+Q: Bu atrofda nechta yaxshi kafe bor? | Ikkita | Bitta | Uchta | Yo'q
+Q: Nima yo'q? | Kinoteatr | Kafe | Bank | Maktab
+Q: Mening muammom nima? | Yonimda pul yo'q | Telefon yo'q | Kalit yo'q | Hujjat yo'q
+Q: Men nimani so'rayman? | Telefoningizdan foydalansam bo'ladimi | Pul | Yo'l | Vaqt
+Q: Javob nima? | Bo'ladi, lekin tez bo'ling | Yo'q | Kuting | Ertaga
+Q: Matn nima haqida? | Atrofdagi joylar va yordam | Sayohat | Ob-havo | Oila
