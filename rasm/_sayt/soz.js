@@ -106,9 +106,9 @@
     if (SZ.i >= SZ.q.length) return end();
     var s = SZ.q[SZ.i]; SZ.lock = false; SZ.cur1 = s;
     var pct = Math.round(100 * SZ.i / SZ.q.length), lab = SZ.rev ? "Takrorlash" : (SZ.idx + 1) + "-dars";
-    frame('<div class="sz-top"><button class="sz-pz" id="szpz" aria-label="Pauza"><i></i><i></i></button><div class="sz-tm"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" id="szrg"/></svg><b id="sztm"></b></div></div>' +
+    frame('<div class="sz-top"><button class="sz-pz" id="szpz" aria-label="Orqaga"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><div class="sz-tm"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" class="bg"/><circle cx="18" cy="18" r="15" class="fg" id="szrg"/></svg><b id="sztm"></b></div></div>' +
       '<div class="sz-combo" id="szcb"></div><div class="sz-body" id="szbd"></div><div class="sz-bot"><span class="up">' + esc(lab) + '</span><b>' + (SZ.i + 1) + '/' + SZ.q.length + '</b><div class="bar"><i style="width:' + pct + '%"></i></div></div><div class="sz-fb" id="szfb"></div>', "c-" + COL[s.t]);
-    tick(); $("szpz").onclick = pause; comboShow(false);
+    tick(); $("szpz").onclick = function () { SZ.pause = false; stopTimer(); try { if (SZ.pl) SZ.pl.pause(); } catch (e) {} if (SZ.C.k != null || SZ.C.view === "album") close(); else home(); }; comboShow(false);
     ({ pc: exPC, bm: exBM, fl: exFL, mm: exMM, ov: exOv, in: exIn, pp: exPP, pw: exPW, lp: exLP, tf: exTF, mt: exMT, sp: exSP })[s.t](s);
   }
   function comboShow(pop) { var c = $("szcb"); if (!c) return; c.textContent = SZ.combo >= 3 ? "🔥 " + SZ.combo : ""; c.classList.toggle("pop", !!pop && SZ.combo >= 3); }
