@@ -1,0 +1,38 @@
+name: Koala ovozlari ru
+on:
+  push:
+    branches: [ertak]
+    paths: [".github/workflows/koalavoice_ru.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: koalavoice_ru, cancel-in-progress: true}
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: ru, d: gv_ru, p: "num2words"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: O'rnatish
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q numpy
+          pip install -q $(echo '${{ matrix.p }}')
+          if [ "${{ matrix.n }}" = "ru" ]; then pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
+          if [ "${{ matrix.n }}" = "koala" ]; then python -c "import gapiring; gapiring.fetch('edge')"; fi
+      - name: Yozish
+        run: python -u tools/koalavoice_ru.py ${{ matrix.n }}
+      - name: Saqlash
+        if: always()
+        run: |
+          git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
+          git add -A ${{ matrix.d }}; git diff --cached --quiet && exit 0
+          git commit -qm "Ovoz (${{ matrix.n }}): erkak ovozi"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 7; done; exit 1
