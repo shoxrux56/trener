@@ -1,7 +1,7 @@
 """Koala ovozlari: bir marta yoziladi, GitHub'da turadi (serverga yuk tushmaydi).
 kv/<id>.mp3  - koalaning o'zbekcha gaplari: Gapiring modeli, erkak ovozi m1
-gv_<til>/<id>.mp3 - darsdagi rus/ingliz gaplar: erkak ovozi (edge-tts). id = sha1(matn)[:12]"""
-import asyncio, hashlib, json, os, re, subprocess, sys, time, urllib.request
+gv_<til>/<id>.mp3 - darsdagi rus/ingliz gaplar: ochiq modellar, erkak ovozi (Silero eugene, Kokoro am_michael). id = sha1(matn)[:12]"""
+import hashlib, json, os, re, subprocess, sys, time, urllib.request
 import numpy as np
 
 T0 = time.time()
@@ -34,47 +34,63 @@ def koala():
             print("  XATO", t, type(e).__name__, str(e)[:200], flush=True)
 
 
-async def gaplar(lang, url, voice):
-    import edge_tts
+def ru_model():
+    import torch
+    from num2words import num2words
+    torch.set_num_threads(4)
+    urllib.request.urlretrieve("https://models.silero.ai/models/tts/ru/v5_ru.pt", "/tmp/ru.pt")
+    m = torch.package.PackageImporter("/tmp/ru.pt").load_pickle("tts_models", "model")
+    m.to(torch.device("cpu"))
+
+    def say(t):
+        t = re.sub(r"\d+", lambda q: num2words(int(q.group()), lang="ru"), t)
+        t = re.sub(r"[^\u0400-\u04FF\s.,!?;:\-\u2014\u2026]", " ", t)
+        return m.apply_tts(text=re.sub(r"\s+", " ", t).strip(), speaker="eugene", sample_rate=24000, put_accent=True, put_yo=True).numpy(), 24000
+    return say
+
+
+def en_model():
+    from kokoro_onnx import Kokoro
+    R = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+    for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        urllib.request.urlretrieve(R + f, "/tmp/" + f)
+    k = Kokoro("/tmp/kokoro-v1.0.onnx", "/tmp/voices-v1.0.bin")
+    return lambda t: k.create(t, voice="am_michael", speed=0.88, lang="en-us")
+
+
+def gaplar(lang):
+    url = "https://raw.githubusercontent.com/shoxrux56/%s/main/data.js" % {"ru": "trener", "en": "trening_ingilish"}[lang]
     s = urllib.request.urlopen(url, timeout=120).read().decode("utf-8")
     D, _ = json.JSONDecoder().raw_decode(s[s.index("["):])
     d = "gv_" + lang
     os.makedirs(d, exist_ok=True)
-    L = list(dict.fromkeys(i[1] for x in D for i in x["i"]))
-    L = [t for t in L if not os.path.exists("%s/%s.mp3" % (d, sid(t)))]
-    print(lang, len(L), flush=True)
-    sem, ok = asyncio.Semaphore(8), [0, 0]
-
-    async def one(t):
-        async with sem:
-            if time.time() - T0 > 2700:
-                return
-            for k in range(4):
-                try:
-                    b = b""
-                    async for c in edge_tts.Communicate(t, voice, rate="-8%").stream():
-                        if c["type"] == "audio":
-                            b += c["data"]
-                    if len(b) < 800:
-                        raise RuntimeError("bo'sh")
-                    f = "/tmp/%s_%s.mp3" % (lang, sid(t))
-                    open(f, "wb").write(b)
-                    await asyncio.to_thread(mp3, ["-i", f], "%s/%s.mp3" % (d, sid(t)), "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse")
-                    os.remove(f)
-                    ok[0] += 1
-                    return
-                except Exception as e:
-                    await asyncio.sleep(1.5 + 2 * k)
-                    err = e
-            ok[1] += 1
-            if ok[1] < 5:
-                print("  xato", t[:40], str(err)[:120], flush=True)
-    await asyncio.gather(*[one(t) for t in L])
-    print(lang, "yozildi", ok, flush=True)
+    mark = d + "/model.txt"
+    name = {"ru": "silero v5_ru eugene", "en": "kokoro v1.0 am_michael"}[lang]
+    if not os.path.exists(mark) or open(mark).read().strip() != name:      # ovoz almashdi: hammasi bir xil ovozda bo'lsin
+        for f in os.listdir(d):
+            os.remove(os.path.join(d, f))
+        open(mark, "w").write(name + "\n")
+    L = [t for t in dict.fromkeys(i[1] for x in D for i in x["i"]) if not os.path.exists("%s/%s.mp3" % (d, sid(t)))]
+    say, ok, bad = (ru_model if lang == "ru" else en_model)(), 0, 0
+    print(lang, len(L), "model %.0fs" % (time.time() - T0), flush=True)
+    for t in L:
+        if time.time() - T0 > 18000:
+            break
+        try:
+            a, sr = say(t)
+            a = np.asarray(a, dtype=np.float32).reshape(-1)
+            if len(a) < sr * .2:
+                raise RuntimeError("qisqa")
+            (np.clip(a, -1, 1) * 32767).astype("<i2").tofile("/tmp/g.raw")
+            mp3(["-f", "s16le", "-ar", str(sr), "-ac", "1", "-i", "/tmp/g.raw"], "%s/%s.mp3" % (d, sid(t)), "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,loudnorm=I=-16:TP=-1.5")
+            ok += 1
+            if ok % 300 == 0:
+                print(lang, ok, "%.0fs" % (time.time() - T0), flush=True)
+        except Exception as e:
+            bad += 1
+            if bad < 15:
+                print("  XATO", t[:60], repr(e)[:150], flush=True)
+    print(lang, "yozildi", ok, "xato", bad, flush=True)
 
 
-if sys.argv[1:] == ["koala"]:
-    koala()
-else:
-    asyncio.run(gaplar("ru", "https://raw.githubusercontent.com/shoxrux56/trener/main/data.js", "ru-RU-DmitryNeural"))
-    asyncio.run(gaplar("en", "https://raw.githubusercontent.com/shoxrux56/trening_ingilish/main/data.js", "en-US-AndrewNeural"))
+koala() if sys.argv[1] == "koala" else gaplar(sys.argv[1])
