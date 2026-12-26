@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {n: ru, d: gv_ru, p: "num2words"}
+          - {n: ru, d: gv_ru, p: "num2words scipy omegaconf"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
