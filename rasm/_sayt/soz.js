@@ -1,7 +1,7 @@
 /* 🖼 So'z darsi: rasmli so'zlar, 5 xil rangli mashq, tezkor ketma-ket. index.html dan Soz.open({...}) bilan ochiladi. */
 (function () {
   var SZ = { C: null, W: [], by: {}, st: {}, ov: null, q: [], i: 0, ok: 0, tot: 0, combo: 0, mx: 0, t0: 0, tl: 300, tm: 0, au: {}, pl: null, again: {}, pool: [], idx: -1, rev: false, fin: false, pause: false, xp: 0, lock: false, sess: [] };
-  var PER = 5, TIME = 300, DAYS = [1, 1, 3, 7, 14, 30];
+  var PER = 7, TIME = 300, DAYS = [1, 1, 3, 7, 14, 30];
   var OKS = ["Ofarin!", "To'g'ri!", "Zo'r!", "Aynan shu!", "Barakalla!", "Juda yaxshi!"], BADS = ["Hechqisi yo'q!", "Deyarli!", "Eslab qol!", "Yana uchratamiz!"];
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
