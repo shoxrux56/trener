@@ -18,16 +18,16 @@
   /* ---- ovoz ---- */
   function say(w) {
     var t = tw(w);
-    if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t);
+    if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t, w);
     return SZ.au[t].then(function (b64) {
       if (!b64) return;
       try { if (SZ.pl) SZ.pl.pause(); SZ.pl = new Audio(SZ.C.aSrc(b64)); var p = SZ.pl.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
     });
   }
   function play(b64) { return new Promise(function (res) { if (!b64) return res(); try { if (SZ.pl) SZ.pl.pause(); var a = SZ.pl = new Audio(SZ.C.aSrc(b64)); a.onended = a.onerror = function () { res(); }; var p = a.play(); if (p && p.catch) p.catch(function () { res(); }); } catch (e) { res(); } }); }
-  function sayUz(w) { var t = w.uz; if (!t || !SZ.C.sayu) return Promise.resolve(); var k = "uz:" + t; if (!SZ.au[k]) SZ.au[k] = SZ.C.sayu(t); return SZ.au[k]; }
-  function sayBoth(w) { var t = tw(w); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t); var u = sayUz(w); return SZ.au[t].then(play).then(function () { return u; }).then(play); }
-  function preload(ws) { var i = 0; (function nx() { if (i >= ws.length || !SZ.ov || SZ.ov.style.display === "none") return; var t = tw(ws[i++]); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t); SZ.au[t].then(nx, nx); })(); }
+  function sayUz(w) { var t = w.uz; if (!t || !SZ.C.sayu) return Promise.resolve(); var k = "uz:" + t; if (!SZ.au[k]) SZ.au[k] = SZ.C.sayu(t, w); return SZ.au[k]; }
+  function sayBoth(w) { var t = tw(w); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t, w); var u = sayUz(w); return SZ.au[t].then(play).then(function () { return u; }).then(play); }
+  function preload(ws) { var i = 0; (function nx() { if (i >= ws.length || !SZ.ov || SZ.ov.style.display === "none") return; var w = ws[i++], t = tw(w); if (!SZ.au[t]) SZ.au[t] = SZ.C.say(t, w); SZ.au[t].then(nx, nx); })(); }
 
   /* ---- bosh ekran ---- */
   function sozCum(d) { return d <= 0 ? 0 : d <= 45 ? Math.floor(d * 61 / 45) : 61 + d - 45; }
