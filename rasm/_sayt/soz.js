@@ -31,7 +31,8 @@
 
   /* ---- bosh ekran ---- */
   function sozCum(d) { return d <= 0 ? 0 : d <= 45 ? Math.floor(d * 61 / 45) : 61 + d - 45; }
-  function unlocked() { return Math.min(Math.ceil(SZ.W.length / PER), sozCum(SZ.C.done || 0) + 1); }
+  function cumU(d) { return SZ.C.cum ? SZ.C.cum(d) : sozCum(d); }
+  function unlocked() { return Math.min(Math.ceil(SZ.W.length / PER), cumU(SZ.C.done || 0) + 1); }
   function sessWords(n) { return SZ.W.slice(n * PER, n * PER + PER); }
   function dueWords() { var now = Date.now(), a = []; for (var id in (SZ.st.w || {})) { var r = SZ.st.w[id]; if (r[1] <= now && SZ.by[id]) a.push([r[1], SZ.by[id]]); } a.sort(function (x, y) { return x[0] - y[0]; }); return a.map(function (x) { return x[1]; }); }
   function learned() { return Object.keys(SZ.st.w || {}).length; }
@@ -47,7 +48,7 @@
     for (var k = 0; k < n; k++) {
       var open = k < un, d = ss[k], ws = sessWords(k);
       h += '<button class="sz-card ' + (open ? (k === nextI ? "now" : "ok") : "lock") + '" data-k="' + k + '"' + (open ? "" : " disabled") + '><span class="pv">' + ws.slice(0, 3).map(img).join("") + '</span><b>' + (k + 1) + '-dars · ' + ws.length + ' so\'z</b><small>' +
-        (!open ? "🔒 yana " + Math.max(1, k - sozCum(SZ.C.done || 0)) + " ta dars tugating" : d ? "✅ " + d[0] + "/" + d[1] + " to'g'ri" : "▶ Boshlash") + '</small></button>';
+        (!open ? "🔒 yana " + Math.max(1, k - cumU(SZ.C.done || 0)) + " ta dars tugating" : d ? "✅ " + d[0] + "/" + d[1] + " to'g'ri" : "▶ Boshlash") + '</small></button>';
     }
     h += '</div>';
     frame(h, "c-home");
