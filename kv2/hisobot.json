@@ -1,0 +1,450 @@
+{
+"Zo'r!": [
+1.0,
+0.004,
+3.2,
+1,
+"Zor!"
+],
+"Barakalla!": [
+0.95,
+0.0,
+11.8,
+1,
+"Barakallah."
+],
+"Qoyil!": [
+0.6,
+0.0,
+11.3,
+3,
+"Qayin"
+],
+"Topding!": [
+1.0,
+0.0,
+14.8,
+3,
+"Topding!"
+],
+"Ofarin!": [
+0.71,
+0.0,
+11.0,
+4,
+"All farin!"
+],
+"Gap yo'q!": [
+0.83,
+0.0,
+11.3,
+4,
+"GAP yok."
+],
+"Ana shunaqa!": [
+0.89,
+0.014,
+8.7,
+2,
+"Anashunaka"
+],
+"Juda to'g'ri!": [
+0.74,
+0.043,
+7.7,
+4,
+"Djuda tovra."
+],
+"Uchtasi ketma-ket! Qoyil!": [
+0.81,
+0.0,
+12.5,
+1,
+"Uçtas ket maket, kaayil."
+],
+"Oltitasi ketma-ket! Seni to'xtatib bo'lmaydi!": [
+0.9,
+0.0,
+11.5,
+1,
+"Altıtas, ketmaket, seni toxtatib bolmaihdi."
+],
+"To'qqizta! Bunaqasini ko'rmaganman!": [
+0.81,
+0.0,
+15.9,
+3,
+"Tok kista, bu naqasini koruma gammar."
+],
+"To'xta! Mana bu xato!": [
+0.87,
+0.0,
+15.2,
+3,
+"Tohta, manabu hato."
+],
+"E, nimaga bunday?": [
+0.86,
+0.0,
+7.8,
+2,
+"Eee...  Nima ge bunday?"
+],
+"Yo'q-yo'q, mana qara!": [
+0.81,
+0.0,
+15.1,
+2,
+"iyo yo, mana kara"
+],
+"Voy, adashding!": [
+0.82,
+0.0,
+11.3,
+2,
+"Why adashding?"
+],
+"To'xta-to'xta! Mana shu yerda xato qilding!": [
+0.79,
+0.0,
+16.5,
+4,
+"Toghta, toghta.  Mana shui yarda xata kildin."
+],
+"E, nimaga xato qilding? Mana, qara!": [
+0.75,
+0.0,
+11.3,
+0,
+"He? Numa gya hatokal din? Mana kara?"
+],
+"Yo'q-yo'q! Xato mana bu yerda!": [
+0.73,
+0.0,
+11.9,
+3,
+"Yok, yok.  Hatomana bu ibda."
+],
+"Qani, nari tur!": [
+0.91,
+0.0,
+11.5,
+4,
+"Qany, Nari tur."
+],
+"Supurib tashlaymiz!": [
+0.81,
+0.0,
+18.6,
+3,
+"Supuriptaşliyimiz!"
+],
+"Yig'ishtiramiz!": [
+0.67,
+0.0,
+19.8,
+4,
+"I registramas."
+],
+"Buni menga ber!": [
+0.72,
+0.0,
+15.0,
+0,
+"BUNUN ENGIA BIR"
+],
+"Ushladim seni!": [
+0.9,
+0.0,
+17.5,
+0,
+"Uşladım seni."
+],
+"Uchib ket!": [
+0.71,
+0.0,
+17.2,
+1,
+"Uçip ki et."
+],
+"Qolganlaring ham!": [
+0.93,
+0.0,
+20.7,
+4,
+"Kolgan Laringham."
+],
+"Voy, yana xato!": [
+0.73,
+0.0,
+12.3,
+4,
+"Voi yanahata."
+],
+"Yuragim ezilib ketdi!": [
+0.83,
+0.0,
+12.6,
+0,
+"Yuragim ezinip ketti."
+],
+"Voy-voy, suv toshib ketdi!": [
+0.63,
+0.0,
+11.3,
+3,
+"Vay vay, su utanšip ketti."
+],
+"Xayr, xatolar!": [
+0.82,
+0.001,
+14.0,
+1,
+"Hayır, hatolar."
+],
+"Mayli, tushuntiraman.": [
+0.81,
+0.0,
+17.3,
+2,
+"Mayla, tschüntraman."
+],
+"Hammang tush!": [
+0.91,
+0.0,
+15.1,
+1,
+"Hammaing tzus."
+],
+"Gooool!": [
+0.36,
+0.017,
+1.0,
+4,
+"Gool  Goold  Oltuž buldum  Manzarva"
+],
+"Yengil tortdim!": [
+0.81,
+0.0,
+15.1,
+2,
+"Iyengil torttum."
+],
+"Ay-ay-ay!": [
+0.29,
+0.006,
+1.1,
+3,
+"Ay ay ay...  Hmm...  Ay ay...  Numa bouldu?  Sessiz gecken..."
+],
+"Eh, sen-a!": [
+0.83,
+0.0,
+7.8,
+1,
+"E? Siena?"
+],
+"Hech narsa bo'lgani yo'q!": [
+0.76,
+0.006,
+13.7,
+4,
+"Heç nasa vogiani yok."
+],
+"So'zlar joyi almashib qoldi. Mana, to'g'ri tartibi.": [
+0.82,
+0.0,
+14.4,
+3,
+"Sözlar jai almash qaldi.  Mana, doğru tartibi."
+],
+"Tartibi boshqacha edi. Yaxshilab qara!": [
+0.83,
+0.0,
+14.9,
+3,
+"Tartibi boska çayidi.  Yahshilabtara."
+],
+"Birinchi so'zga e'tibor ber, qolgani o'zi keladi.": [
+0.83,
+0.0,
+15.3,
+3,
+"Birinci sözge etibar bir.  Qalgan ozike nadi?"
+],
+"Mana shu so'z bu yerga mos emas edi. O'rniga boshqasi keladi.": [
+0.87,
+0.0,
+15.1,
+2,
+"Manashiussoz bu yerge mas emas edi.  Ornige başqası keladi."
+],
+"Noto'g'ri so'z boshqasi edi. Mana, qara!": [
+0.81,
+0.0,
+14.6,
+4,
+"No, toğru, söz boş kasedi. Mana kara?"
+],
+"Bu yerga boshqa so'z kerak edi. Mana to'g'risi.": [
+0.76,
+0.0,
+16.0,
+4,
+"Buyurge, boshka sos keregiddi.  Mana togısı."
+],
+"Bu so'z bu gapga tushmaydi. Yaxshilab qara!": [
+0.84,
+0.0,
+12.9,
+1,
+"Bu söz bu gapke tushumaydi.  Yaqshidab qara."
+],
+"Bu tarjima to'g'ri edi! Bekorga shubhalanding.": [
+0.82,
+0.0,
+15.3,
+3,
+"Bu tərjima togrede.  Bekargi shukhalan di."
+],
+"Bu tuzoq edi! Ma'nosi boshqacha.": [
+0.8,
+0.0,
+10.9,
+3,
+"Bu tuzaq yedi, manası başqa cha."
+],
+"Bu boshqa gapning ma'nosi edi. To'g'risi mana!": [
+0.88,
+0.0,
+13.7,
+3,
+"O, boshqa gapnin manasi edi.  Tohrisi mana."
+],
+"Ular o'xshab ketadi, lekin to'g'risi mana bu.": [
+0.91,
+0.0,
+12.3,
+0,
+"Ular oqshab ketadi, lekin tohrısı mana bu."
+],
+"Yaxshilab eshit, to'g'risi mana!": [
+0.8,
+0.0,
+16.8,
+3,
+"Yaqshila biish, togrusimana."
+],
+"Qani, boshladik! Yangi gapni eshit.": [
+0.9,
+0.0,
+13.3,
+0,
+"Kanı boşladik. Yangi gapni eşit."
+],
+"Diqqat bilan eshit!": [
+0.71,
+0.0,
+15.3,
+1,
+"Dikkat blan ist."
+],
+"Yana bitta yangi gap!": [
+1.0,
+0.001,
+19.2,
+0,
+"Yana bitta yangi gap."
+],
+"Oxirgi yangi gap! Diqqat bilan eshit.": [
+0.83,
+0.0,
+13.7,
+3,
+"Oh hirgi yangi gap, dikkat bilan ești."
+],
+"Sen podshosan!": [
+0.82,
+0.0,
+12.9,
+3,
+"Senpatsosan."
+],
+"Zo'r ketyapsan!": [
+0.92,
+0.014,
+6.2,
+1,
+"Zorkit yapsan."
+],
+"Ertaga yana urinamiz!": [
+0.89,
+0.0,
+13.1,
+3,
+"IRTAGAYANA URUNAMIZ"
+],
+"Salom!": [
+0.8,
+0.0,
+15.0,
+1,
+"Salam."
+],
+"Bemalol o'yla!": [
+0.86,
+0.0,
+13.0,
+3,
+"B malol oyle."
+],
+"Bu xatoni ko'rishga toqatim yo'q!": [
+0.72,
+0.0,
+14.7,
+2,
+"Bu hatana korishke taqatim yok."
+],
+"Shuncha o'rgatdim-ku!": [
+0.85,
+0.0,
+8.3,
+2,
+"Shun cha orga ettim ku?  Ah!"
+],
+"Yana shu xatomi?!": [
+0.92,
+0.0,
+15.5,
+3,
+"Yana Shuhatomi."
+],
+"To'g'ri!": [
+0.6,
+0.001,
+2.6,
+3,
+"Tohre!"
+],
+"Aynan shu!": [
+1.0,
+0.0,
+12.0,
+3,
+"Aynan Shu"
+],
+"Juda yaxshi!": [
+0.82,
+0.041,
+8.3,
+1,
+"judayashe."
+],
+"Bugun zo'r ishlading! Ertaga kutaman.": [
+0.84,
+0.0,
+14.2,
+0,
+"Bugün zor işledin, erti ge kutaman?"
+]
+}
