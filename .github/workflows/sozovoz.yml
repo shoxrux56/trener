@@ -1,0 +1,40 @@
+name: So'z darsi ovozlari
+on:
+  push:
+    branches: [ertak]
+    paths: [".github/workflows/sozovoz.yml", "tools/soz_royxat.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: sozovoz, cancel-in-progress: true}
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: ru, p: "num2words scipy omegaconf"}
+          - {n: uz, p: "gapiring==0.2.0 tokenizers<1.0"}
+          - {n: en, p: "kokoro-onnx==0.4.9"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: O'rnatish
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q numpy
+          pip install -q $(echo '${{ matrix.p }}')
+          if [ "${{ matrix.n }}" = "ru" ]; then pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
+          if [ "${{ matrix.n }}" = "uz" ]; then python -c "import gapiring; gapiring.fetch('edge')"; fi
+      - name: Yozish
+        run: python -u tools/sozovoz.py ${{ matrix.n }}
+      - name: Saqlash
+        if: always()
+        run: |
+          git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
+          git add sz; git diff --cached --quiet && exit 0
+          git commit -qm "So'z ovozi (${{ matrix.n }}): erkak ovozi"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 7; done; exit 1
