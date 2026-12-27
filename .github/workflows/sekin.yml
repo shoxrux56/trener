@@ -1,0 +1,43 @@
+name: Sekin ovozlar
+on:
+  push:
+    branches: [ertak]
+    paths: [".github/workflows/sekin.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: sekin, cancel-in-progress: true}
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: koala, l: uz, d: kv2, p: "gapiring==0.2.0 tokenizers<1.0 faster-whisper"}
+          - {n: gap, l: ru, d: gs_ru, p: "num2words scipy omegaconf"}
+          - {n: gap, l: en, d: gs_en, p: "kokoro-onnx==0.4.9"}
+          - {n: soz, l: ru, d: so, p: "num2words scipy omegaconf"}
+          - {n: soz, l: en, d: so, p: "kokoro-onnx==0.4.9"}
+          - {n: soz, l: uz, d: so, p: "gapiring==0.2.0 tokenizers<1.0"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: O'rnatish
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q numpy
+          pip install -q $(echo '${{ matrix.p }}')
+          if [ "${{ matrix.l }}" = "ru" ]; then pip install -q torch --index-url https://download.pytorch.org/whl/cpu; fi
+          if [ "${{ matrix.l }}" = "uz" ]; then python -c "import gapiring; gapiring.fetch('large')"; fi
+      - name: Yozish
+        run: python -u tools/sekin.py ${{ matrix.n }} ${{ matrix.l }}
+      - name: Saqlash
+        if: always()
+        run: |
+          git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
+          git add ${{ matrix.d }} xato 2>/dev/null || git add ${{ matrix.d }} || true; git diff --cached --quiet && exit 0
+          git commit -qm "Sekin ovoz (${{ matrix.n }} ${{ matrix.l }}): erkak ovozi"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 7; done; exit 1
