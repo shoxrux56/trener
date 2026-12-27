@@ -1,0 +1,26 @@
+name: Soz ovozini tozalash
+on:
+  push:
+    branches: [ertak]
+    paths: [".github/workflows/so_tozala.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: so_tozala, cancel-in-progress: true}
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Tozalash
+        run: |
+          git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q numpy
+          python -u tools/so_tozala.py
+          git add so; git diff --cached --quiet && exit 0
+          git commit -qm "So'z ovozlari: ortiqcha tovushlar kesildi"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 7; done; exit 1
