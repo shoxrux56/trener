@@ -1,0 +1,33 @@
+name: Tabiiy ovoz
+on:
+  push:
+    branches: [ertak]
+    paths: [".github/workflows/tabiiy.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: tabiiy, cancel-in-progress: true}
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: {l: [ru, en]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Yozish
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q "edge-tts>=7.2"
+          python -u tools/tabiiy.py ${{ matrix.l }}
+      - name: Saqlash
+        if: always()
+        run: |
+          git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
+          rm -f ta_${{ matrix.l }}/*.tmp namuna/*.tmp
+          for d in ta_${{ matrix.l }} ta_${{ matrix.l }}.json namuna xato; do [ -e "$d" ] && git add "$d"; done; git diff --cached --quiet && exit 0
+          git commit -qm "Tabiiy ovoz: ${{ matrix.l }}"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 9; done; exit 1
