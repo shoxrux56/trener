@@ -10,10 +10,10 @@ concurrency: {group: tabiiy, cancel-in-progress: true}
 jobs:
   ovoz:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 175
     strategy:
       fail-fast: false
-      matrix: {l: [ru, en]}
+      matrix: {l: [ru, en], b: [0, 1, 2, 3, 4]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,12 +22,24 @@ jobs:
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
           pip install -q "edge-tts>=7.2"
-          python -u tools/tabiiy.py ${{ matrix.l }}
+          python -u tools/tabiiy.py ${{ matrix.l }} ${{ matrix.b }} 5
       - name: Saqlash
         if: always()
         run: |
           git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
-          rm -f ta_${{ matrix.l }}/*.tmp namuna/*.tmp
-          for d in ta_${{ matrix.l }} ta_${{ matrix.l }}.json namuna xato; do [ -e "$d" ] && git add "$d"; done; git diff --cached --quiet && exit 0
-          git commit -qm "Tabiiy ovoz: ${{ matrix.l }}"
-          for i in 1 2 3 4 5 6; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 9; done; exit 1
+          rm -f ta_${{ matrix.l }}/*.tmp; git add ta_${{ matrix.l }}; [ -e ta_${{ matrix.l }}_b${{ matrix.b }}.json ] && git add ta_${{ matrix.l }}_b${{ matrix.b }}.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Tabiiy ovoz: ${{ matrix.l }} ${{ matrix.b }}"; git checkout -q -- . ; git clean -fdq
+          for i in $(seq 1 15); do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep $((RANDOM % 15 + 4)); done; exit 1
+  jam:
+    needs: ovoz
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: ertak}
+      - run: |
+          git config user.name "rumiyo-ovoz"; git config user.email "actions@users.noreply.github.com"
+          python3 tools/tabiiy.py ru jam; python3 tools/tabiiy.py en jam
+          git add -A ta_ru.json ta_en.json; git add -u; git diff --cached --quiet && exit 0
+          git commit -qm "Tabiiy ovoz: so'z vaqtlari"; for i in 1 2 3 4 5 6; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 9; done; exit 1
