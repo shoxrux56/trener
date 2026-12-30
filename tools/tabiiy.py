@@ -9,11 +9,12 @@ except ImportError:
 lg = sys.argv[1]
 BO, NB = (sys.argv[2], 1) if sys.argv[2:] == ["jam"] else (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1)      # nechanchi bo'lak, jami bo'lak
 T0 = time.time()
-OV = {"ru": ("ru-RU-DmitryNeural", "-16%"), "en": ("en-US-AndrewNeural", "-14%")}[lg]
+OV = {"ru": ("ru-RU-DmitryNeural", "-16%"), "en": ("en-US-AndrewNeural", "-36%")}[lg]
+VER = {"ru": 1, "en": 2}[lg]      # tezlik yoki ovoz o'zgarsa oshiriladi: hammasi qayta yoziladi
 sid = lambda t: hashlib.sha1(t.encode("utf-8")).hexdigest()[:12]
 D, J = "ta_" + lg, "ta_%s.json" % lg
 norm = lambda w: re.sub(r"[^\w]", "", w.lower().replace("ё", "е"))
-bad = []
+bad, qayta = [], False
 
 
 async def yoz(t, dst, ovoz=OV[0], tezlik=OV[1]):
@@ -27,7 +28,7 @@ async def yoz(t, dst, ovoz=OV[0], tezlik=OV[1]):
                     W.append((c["text"], c["offset"] // 10000, c["duration"] // 10000))
             if len(b) < 1500:
                 raise RuntimeError("bo'sh")
-            if os.path.exists(dst):      # ovozi bor: faqat so'z vaqtlari kerak
+            if os.path.exists(dst) and not qayta:      # ovozi bor: faqat so'z vaqtlari kerak
                 return moslash(t, W)
             tmp = dst + ".tmp"
             open(tmp, "wb").write(b)
@@ -63,10 +64,14 @@ def moslash(t, W):
 
 
 async def main():
+    global qayta
     os.makedirs(D, exist_ok=True)
     s = urllib.request.urlopen("https://raw.githubusercontent.com/shoxrux56/%s/main/data.js" % {"ru": "trener", "en": "trening_ingilish"}[lg], timeout=120).read().decode("utf-8")
     X, _ = json.JSONDecoder().raw_decode(s[s.index("["):])
     H0 = json.load(open(J)) if os.path.exists(J) else {}
+    qayta = H0.get("_v", 1) != VER
+    if qayta:
+        H0 = {}
     H, P = {}, "%s_b%d.json" % (D, BO)
     L = [t for t in list(dict.fromkeys(i[1] for x in X for i in x["i"]))[BO::NB] if sid(t) not in H0 or not os.path.exists("%s/%s.mp3" % (D, sid(t)))]
     print(D, len(L), flush=True)
@@ -96,6 +101,9 @@ async def main():
 
 if BO == "jam":      # bo'laklar bitta faylga yig'iladi
     H = json.load(open(J)) if os.path.exists(J) else {}
+    if H.get("_v", 1) != VER:
+        H = {}
+    H["_v"] = VER
     for f in glob.glob(D + "_b*.json"):
         H.update(json.load(open(f)))
         os.remove(f)
