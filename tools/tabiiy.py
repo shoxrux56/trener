@@ -66,7 +66,7 @@ def moslash(t, W):
 async def main():
     global qayta
     os.makedirs(D, exist_ok=True)
-    s = urllib.request.urlopen("https://raw.githubusercontent.com/shoxrux56/%s/main/data.js" % {"ru": "trener", "en": "trening_ingilish"}[lg], timeout=120).read().decode("utf-8")
+    s = open({"ru": "data.js", "en": "en/data.js"}[lg], encoding="utf-8").read()      # sayt ishlatadigan darslar (ertak branchi)
     X, _ = json.JSONDecoder().raw_decode(s[s.index("["):])
     H0 = json.load(open(J)) if os.path.exists(J) else {}
     qayta = H0.get("_v", 1) != VER
