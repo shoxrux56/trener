@@ -44,4 +44,4 @@ jobs:
           git add -A ta_ru.json ta_en.json; git add -u; git diff --cached --quiet && exit 0
           git commit -qm "Tabiiy ovoz: so'z vaqtlari"; for i in 1 2 3 4 5 6; do git pull --rebase -q origin ertak && git push -q origin HEAD:ertak && exit 0; sleep 9; done; exit 1
 # v2: inglizcha sekinroq
-# v3: A1-A2 ga yangi gaplar (1-yanvar 2027)
+# v4: A1-A2 ga yangi gaplar (1-yanvar 2027)
